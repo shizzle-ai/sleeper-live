@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-11-29T07:46:57.098Z",
+  "generated_at": "2026-11-29T16:31:48.047Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -1226,7 +1226,7 @@
           "team": "TEN",
           "injury": "IR",
           "status": "Inactive",
-          "depth": 6,
+          "depth": 7,
           "rank": 105
         }
       ],
@@ -2883,10 +2883,10 @@
           "rank": 27
         },
         {
-          "id": "CIN",
-          "name": "Cincinnati Bengals",
+          "id": "SEA",
+          "name": "Seattle Seahawks",
           "pos": "DEF",
-          "team": "CIN",
+          "team": "SEA",
           "injury": null,
           "status": null,
           "depth": null,
@@ -2983,6 +2983,48 @@
     }
   ],
   "recent_transactions": [
+    {
+      "transaction_id": "1432803388126416896",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1795969457230,
+      "adds": [
+        {
+          "player": {
+            "id": "SEA",
+            "name": "Seattle Seahawks",
+            "pos": "DEF",
+            "team": "SEA",
+            "injury": null,
+            "status": null,
+            "depth": null,
+            "rank": null
+          },
+          "roster_id": 12,
+          "team": "Hakuna Mailata"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "id": "CIN",
+            "name": "Cincinnati Bengals",
+            "pos": "DEF",
+            "team": "CIN",
+            "injury": null,
+            "status": null,
+            "depth": null,
+            "rank": null
+          },
+          "roster_id": 12,
+          "team": "Hakuna Mailata"
+        }
+      ],
+      "roster_ids": [
+        12
+      ],
+      "waiver_bid": null
+    },
     {
       "transaction_id": "1432560947225980928",
       "type": "free_agent",
@@ -4252,16 +4294,6 @@
         "rank": null
       },
       {
-        "id": "SEA",
-        "name": "Seattle Seahawks",
-        "pos": "DEF",
-        "team": "SEA",
-        "injury": null,
-        "status": null,
-        "depth": null,
-        "rank": null
-      },
-      {
         "id": "LV",
         "name": "Las Vegas Raiders",
         "pos": "DEF",
@@ -4290,6 +4322,16 @@
         "status": null,
         "depth": null,
         "rank": null
+      },
+      {
+        "id": "CLE",
+        "name": "Cleveland Browns",
+        "pos": "DEF",
+        "team": "CLE",
+        "injury": null,
+        "status": null,
+        "depth": null,
+        "rank": null
       }
     ]
   },
@@ -4303,7 +4345,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 618,
-      "adds": 157599
+      "adds": 158328
     },
     {
       "id": "13322",
@@ -4314,7 +4356,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 630,
-      "adds": 103306
+      "adds": 109543
     },
     {
       "id": "11631",
@@ -4325,18 +4367,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 75,
-      "adds": 92490
-    },
-    {
-      "id": "12496",
-      "name": "Tai Felton",
-      "pos": "WR",
-      "team": "MIN",
-      "injury": null,
-      "status": "Active",
-      "depth": 3,
-      "rank": 693,
-      "adds": 32658
+      "adds": 91535
     },
     {
       "id": "NE",
@@ -4347,29 +4378,18 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 32319
+      "adds": 47201
     },
     {
-      "id": "10218",
-      "name": "Xavier Hutchinson",
+      "id": "12496",
+      "name": "Tai Felton",
       "pos": "WR",
-      "team": "HOU",
+      "team": "MIN",
       "injury": null,
       "status": "Active",
-      "depth": 2,
-      "rank": 679,
-      "adds": 14672
-    },
-    {
-      "id": "6130",
-      "name": "Devin Singletary",
-      "pos": "RB",
-      "team": "NYG",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 660,
-      "adds": 12330
+      "depth": 3,
+      "rank": 693,
+      "adds": 43002
     },
     {
       "id": "11647",
@@ -4380,40 +4400,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 141,
-      "adds": 11970
+      "adds": 20720
     },
     {
-      "id": "12544",
-      "name": "LeQuint Allen Jr.",
-      "pos": "RB",
-      "team": "JAX",
-      "injury": null,
-      "status": "Active",
-      "depth": 3,
-      "rank": 510,
-      "adds": 11604
-    },
-    {
-      "id": "5119",
-      "name": "Jason Sanders",
-      "pos": "K",
-      "team": "NYJ",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 582,
-      "adds": 11310
-    },
-    {
-      "id": "13264",
-      "name": "Dohnte Meyers",
+      "id": "10218",
+      "name": "Xavier Hutchinson",
       "pos": "WR",
-      "team": "CIN",
+      "team": "HOU",
       "injury": null,
       "status": "Active",
-      "depth": 4,
-      "rank": 622,
-      "adds": 11268
+      "depth": 2,
+      "rank": 679,
+      "adds": 20202
     },
     {
       "id": "CLE",
@@ -4424,7 +4422,29 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 11109
+      "adds": 17899
+    },
+    {
+      "id": "5119",
+      "name": "Jason Sanders",
+      "pos": "K",
+      "team": "NYJ",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 582,
+      "adds": 16330
+    },
+    {
+      "id": "6130",
+      "name": "Devin Singletary",
+      "pos": "RB",
+      "team": "NYG",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 660,
+      "adds": 16299
     },
     {
       "id": "11603",
@@ -4435,29 +4455,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 126,
-      "adds": 10848
+      "adds": 15684
     },
     {
-      "id": "13317",
-      "name": "Ted Hurst III",
+      "id": "13264",
+      "name": "Dohnte Meyers",
       "pos": "WR",
-      "team": "TB",
+      "team": "CIN",
       "injury": null,
       "status": "Active",
       "depth": 4,
-      "rank": 196,
-      "adds": 8730
-    },
-    {
-      "id": "12491",
-      "name": "Corey Kiner",
-      "pos": "RB",
-      "team": "NE",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 487,
-      "adds": 8052
+      "rank": 622,
+      "adds": 14040
     },
     {
       "id": "6650",
@@ -4468,18 +4477,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 199,
-      "adds": 7960
+      "adds": 12208
     },
     {
-      "id": "260",
-      "name": "Josh Johnson",
-      "pos": "QB",
-      "team": "ARI",
+      "id": "12544",
+      "name": "LeQuint Allen Jr.",
+      "pos": "RB",
+      "team": "JAX",
       "injury": null,
       "status": "Active",
-      "depth": 1,
-      "rank": 544,
-      "adds": 7489
+      "depth": 3,
+      "rank": 510,
+      "adds": 11700
     },
     {
       "id": "5012",
@@ -4490,18 +4499,29 @@
       "status": "Active",
       "depth": 1,
       "rank": 96,
-      "adds": 6777
+      "adds": 10395
     },
     {
-      "id": "11834",
-      "name": "Devaughn Vele",
-      "pos": "WR",
-      "team": "NO",
+      "id": "12491",
+      "name": "Corey Kiner",
+      "pos": "RB",
+      "team": "NE",
       "injury": null,
       "status": "Active",
-      "depth": 3,
-      "rank": 209,
-      "adds": 6678
+      "depth": 2,
+      "rank": 487,
+      "adds": 10122
+    },
+    {
+      "id": "13317",
+      "name": "Ted Hurst III",
+      "pos": "WR",
+      "team": "TB",
+      "injury": null,
+      "status": "Active",
+      "depth": 4,
+      "rank": 196,
+      "adds": 9162
     },
     {
       "id": "10226",
@@ -4512,7 +4532,29 @@
       "status": "Active",
       "depth": 3,
       "rank": 503,
-      "adds": 5355
+      "adds": 8109
+    },
+    {
+      "id": "260",
+      "name": "Josh Johnson",
+      "pos": "QB",
+      "team": "ARI",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 544,
+      "adds": 7562
+    },
+    {
+      "id": "11834",
+      "name": "Devaughn Vele",
+      "pos": "WR",
+      "team": "NO",
+      "injury": null,
+      "status": "Active",
+      "depth": 3,
+      "rank": 209,
+      "adds": 7098
     }
   ]
 }
