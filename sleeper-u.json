@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-11-28T19:01:51.412Z",
+  "generated_at": "2026-11-29T00:25:21.327Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -1359,16 +1359,6 @@
           "rank": 132
         },
         {
-          "id": "12492",
-          "name": "Pat Bryant",
-          "pos": "WR",
-          "team": "DEN",
-          "injury": null,
-          "status": "Active",
-          "depth": 3,
-          "rank": 172
-        },
-        {
           "id": "6813",
           "name": "Jonathan Taylor",
           "pos": "RB",
@@ -1387,6 +1377,16 @@
           "status": "Active",
           "depth": 3,
           "rank": 103
+        },
+        {
+          "id": "7694",
+          "name": "Tommy Tremble",
+          "pos": "TE",
+          "team": "CAR",
+          "injury": null,
+          "status": "Active",
+          "depth": 2,
+          "rank": 597
         },
         {
           "id": "8183",
@@ -1437,16 +1437,6 @@
           "rank": 27
         },
         {
-          "id": "12494",
-          "name": "Kyle McCord",
-          "pos": "QB",
-          "team": "MIA",
-          "injury": null,
-          "status": "Active",
-          "depth": 1,
-          "rank": 608
-        },
-        {
           "id": "12545",
           "name": "Tyler Shough",
           "pos": "QB",
@@ -1495,6 +1485,16 @@
           "status": "Active",
           "depth": 2,
           "rank": 36
+        },
+        {
+          "id": "7527",
+          "name": "Mac Jones",
+          "pos": "QB",
+          "team": "SF",
+          "injury": null,
+          "status": "Active",
+          "depth": 1,
+          "rank": 402
         },
         {
           "id": "7543",
@@ -2389,8 +2389,8 @@
           "name": "A.J. Brown",
           "pos": "WR",
           "team": "NE",
-          "injury": "Out",
-          "status": "Active",
+          "injury": "IR",
+          "status": "Inactive",
           "depth": 5,
           "rank": 17
         }
@@ -2984,6 +2984,90 @@
   ],
   "recent_transactions": [
     {
+      "transaction_id": "1432560947225980928",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1795911654815,
+      "adds": [
+        {
+          "player": {
+            "id": "7527",
+            "name": "Mac Jones",
+            "pos": "QB",
+            "team": "SF",
+            "injury": null,
+            "status": "Active",
+            "depth": 1,
+            "rank": 402
+          },
+          "roster_id": 5,
+          "team": "Grass-fed Beef"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "id": "12494",
+            "name": "Kyle McCord",
+            "pos": "QB",
+            "team": "MIA",
+            "injury": null,
+            "status": "Active",
+            "depth": 1,
+            "rank": 608
+          },
+          "roster_id": 5,
+          "team": "Grass-fed Beef"
+        }
+      ],
+      "roster_ids": [
+        5
+      ],
+      "waiver_bid": null
+    },
+    {
+      "transaction_id": "1432532522687823872",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1795904877877,
+      "adds": [
+        {
+          "player": {
+            "id": "7694",
+            "name": "Tommy Tremble",
+            "pos": "TE",
+            "team": "CAR",
+            "injury": null,
+            "status": "Active",
+            "depth": 2,
+            "rank": 597
+          },
+          "roster_id": 4,
+          "team": "4th and beer"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "id": "12492",
+            "name": "Pat Bryant",
+            "pos": "WR",
+            "team": "DEN",
+            "injury": null,
+            "status": "Active",
+            "depth": 3,
+            "rank": 172
+          },
+          "roster_id": 4,
+          "team": "4th and beer"
+        }
+      ],
+      "roster_ids": [
+        4
+      ],
+      "waiver_bid": null
+    },
+    {
       "transaction_id": "1432140619572051968",
       "type": "free_agent",
       "status": "complete",
@@ -3424,7 +3508,7 @@
         "team": "ATL",
         "injury": null,
         "status": "Active",
-        "depth": 3,
+        "depth": null,
         "rank": 237
       },
       {
@@ -3488,16 +3572,6 @@
         "rank": 398
       },
       {
-        "id": "7527",
-        "name": "Mac Jones",
-        "pos": "QB",
-        "team": "SF",
-        "injury": null,
-        "status": "Active",
-        "depth": 1,
-        "rank": 402
-      },
-      {
         "id": "7591",
         "name": "Justin Fields",
         "pos": "QB",
@@ -3516,6 +3590,16 @@
         "status": "Active",
         "depth": 2,
         "rank": 468
+      },
+      {
+        "id": "6147",
+        "name": "Clayton Thorson",
+        "pos": "QB",
+        "team": "NYG",
+        "injury": null,
+        "status": "Active",
+        "depth": null,
+        "rank": 478
       }
     ],
     "RB": [
@@ -3832,6 +3916,16 @@
         "rank": 171
       },
       {
+        "id": "12492",
+        "name": "Pat Bryant",
+        "pos": "WR",
+        "team": "DEN",
+        "injury": null,
+        "status": "Active",
+        "depth": 3,
+        "rank": 172
+      },
+      {
         "id": "12509",
         "name": "Tre' Harris",
         "pos": "WR",
@@ -3909,16 +4003,6 @@
         "injury": null,
         "status": "Active",
         "depth": 2,
-        "rank": 194
-      },
-      {
-        "id": "7090",
-        "name": "Darnell Mooney",
-        "pos": "WR",
-        "team": "NYG",
-        "injury": null,
-        "status": "Active",
-        "depth": 3,
         "rank": 194
       }
     ],
@@ -4219,7 +4303,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 618,
-      "adds": 303156
+      "adds": 231615
     },
     {
       "id": "11631",
@@ -4230,7 +4314,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 75,
-      "adds": 283410
+      "adds": 147975
     },
     {
       "id": "13322",
@@ -4241,7 +4325,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 630,
-      "adds": 202853
+      "adds": 125937
     },
     {
       "id": "NE",
@@ -4252,18 +4336,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 54222
-    },
-    {
-      "id": "7527",
-      "name": "Mac Jones",
-      "pos": "QB",
-      "team": "SF",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 402,
-      "adds": 47280
+      "adds": 40208
     },
     {
       "id": "12496",
@@ -4274,18 +4347,7 @@
       "status": "Active",
       "depth": 3,
       "rank": 693,
-      "adds": 40806
-    },
-    {
-      "id": "6130",
-      "name": "Devin Singletary",
-      "pos": "RB",
-      "team": "NYG",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 660,
-      "adds": 26073
+      "adds": 33954
     },
     {
       "id": "12544",
@@ -4296,7 +4358,18 @@
       "status": "Active",
       "depth": 3,
       "rank": 512,
-      "adds": 21752
+      "adds": 16160
+    },
+    {
+      "id": "6130",
+      "name": "Devin Singletary",
+      "pos": "RB",
+      "team": "NYG",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 660,
+      "adds": 15606
     },
     {
       "id": "10218",
@@ -4307,18 +4380,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 679,
-      "adds": 19341
-    },
-    {
-      "id": "260",
-      "name": "Josh Johnson",
-      "pos": "QB",
-      "team": "ARI",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 544,
-      "adds": 18548
+      "adds": 15323
     },
     {
       "id": "11603",
@@ -4329,29 +4391,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 126,
-      "adds": 18540
-    },
-    {
-      "id": "12491",
-      "name": "Corey Kiner",
-      "pos": "RB",
-      "team": "NE",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 487,
-      "adds": 17676
-    },
-    {
-      "id": "CLE",
-      "name": "Cleveland Browns",
-      "pos": "DEF",
-      "team": "CLE",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 17038
+      "adds": 12306
     },
     {
       "id": "13264",
@@ -4362,18 +4402,29 @@
       "status": "Active",
       "depth": 3,
       "rank": 626,
-      "adds": 16011
+      "adds": 11916
     },
     {
-      "id": "13317",
-      "name": "Ted Hurst III",
-      "pos": "WR",
-      "team": "TB",
+      "id": "CLE",
+      "name": "Cleveland Browns",
+      "pos": "DEF",
+      "team": "CLE",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 11354
+    },
+    {
+      "id": "260",
+      "name": "Josh Johnson",
+      "pos": "QB",
+      "team": "ARI",
       "injury": null,
       "status": "Active",
-      "depth": 4,
-      "rank": 196,
-      "adds": 15078
+      "depth": 1,
+      "rank": 544,
+      "adds": 11122
     },
     {
       "id": "5119",
@@ -4384,7 +4435,40 @@
       "status": "Active",
       "depth": 1,
       "rank": 582,
-      "adds": 13680
+      "adds": 11105
+    },
+    {
+      "id": "11647",
+      "name": "Kimani Vidal",
+      "pos": "RB",
+      "team": "LAC",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 141,
+      "adds": 10365
+    },
+    {
+      "id": "13317",
+      "name": "Ted Hurst III",
+      "pos": "WR",
+      "team": "TB",
+      "injury": null,
+      "status": "Active",
+      "depth": 4,
+      "rank": 196,
+      "adds": 10206
+    },
+    {
+      "id": "12491",
+      "name": "Corey Kiner",
+      "pos": "RB",
+      "team": "NE",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 487,
+      "adds": 10128
     },
     {
       "id": "11834",
@@ -4395,18 +4479,7 @@
       "status": "Active",
       "depth": 3,
       "rank": 209,
-      "adds": 11305
-    },
-    {
-      "id": "5012",
-      "name": "Mark Andrews",
-      "pos": "TE",
-      "team": "BAL",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 96,
-      "adds": 11079
+      "adds": 8260
     },
     {
       "id": "6650",
@@ -4417,18 +4490,29 @@
       "status": "Active",
       "depth": 1,
       "rank": 199,
-      "adds": 10368
+      "adds": 7816
     },
     {
-      "id": "8122",
-      "name": "Zonovan Knight",
-      "pos": "RB",
-      "team": "ARI",
+      "id": "5012",
+      "name": "Mark Andrews",
+      "pos": "TE",
+      "team": "BAL",
       "injury": null,
       "status": "Active",
-      "depth": 2,
-      "rank": 669,
-      "adds": 8794
+      "depth": 1,
+      "rank": 96,
+      "adds": 7245
+    },
+    {
+      "id": "11762",
+      "name": "Anthony Gould",
+      "pos": "WR",
+      "team": "IND",
+      "injury": null,
+      "status": "Active",
+      "depth": 4,
+      "rank": 573,
+      "adds": 5411
     }
   ]
 }
