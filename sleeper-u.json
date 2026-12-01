@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-11-30T14:32:46.202Z",
+  "generated_at": "2026-12-01T04:56:03.069Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -171,7 +171,7 @@
         "name": "Kyren Williams",
         "pos": "RB",
         "team": "LAR",
-        "injury": null,
+        "injury": "Questionable",
         "status": "Active",
         "depth": 1,
         "rank": 13
@@ -243,7 +243,7 @@
         "name": "Kenny Gainwell",
         "pos": "RB",
         "team": "TB",
-        "injury": null,
+        "injury": "Questionable",
         "status": "Active",
         "depth": 2,
         "rank": 86
@@ -262,7 +262,7 @@
       "team": "PimpShizzle",
       "is_me": true,
       "matchup_id": 3,
-      "points": 97.28,
+      "points": 147.38,
       "starters": [
         {
           "id": "6770",
@@ -289,7 +289,7 @@
           "name": "Kyren Williams",
           "pos": "RB",
           "team": "LAR",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 1,
           "rank": 13
@@ -367,9 +367,9 @@
       ],
       "starters_points": [
         19.14,
-        0,
+        29.7,
         16.5,
-        0,
+        20.4,
         10.9,
         13.5,
         14,
@@ -385,11 +385,11 @@
         "4217": 13.5,
         "6770": 19.14,
         "6803": 0,
-        "7567": 0,
+        "7567": 6.3,
         "8150": 16.5,
         "10236": 3.3,
-        "11584": 0,
-        "12514": 0,
+        "11584": 29.7,
+        "12514": 20.4,
         "12533": 15.7,
         "12540": 8.9,
         "12718": 10.9,
@@ -1281,7 +1281,7 @@
           "name": "Deshaun Watson",
           "pos": "QB",
           "team": "CLE",
-          "injury": "Questionable",
+          "injury": "Out",
           "status": "Active",
           "depth": 1,
           "rank": 291
@@ -2687,7 +2687,7 @@
           "name": "Kyren Williams",
           "pos": "RB",
           "team": "LAR",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 1,
           "rank": 13
@@ -2759,7 +2759,7 @@
           "name": "Kenny Gainwell",
           "pos": "RB",
           "team": "TB",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 2,
           "rank": 86
@@ -3593,6 +3593,16 @@
         "rank": 87
       },
       {
+        "id": "5870",
+        "name": "Daniel Jones",
+        "pos": "QB",
+        "team": "ATL",
+        "injury": null,
+        "status": "Active",
+        "depth": null,
+        "rank": 132
+      },
+      {
         "id": "138",
         "name": "Ben Roethlisberger",
         "pos": "QB",
@@ -3691,16 +3701,6 @@
         "status": "Active",
         "depth": 2,
         "rank": 468
-      },
-      {
-        "id": "6147",
-        "name": "Clayton Thorson",
-        "pos": "QB",
-        "team": "NYG",
-        "injury": null,
-        "status": "Active",
-        "depth": null,
-        "rank": 478
       }
     ],
     "RB": [
@@ -3953,7 +3953,7 @@
         "team": "MIN",
         "injury": null,
         "status": "Active",
-        "depth": 2,
+        "depth": null,
         "rank": 123
       },
       {
@@ -4396,15 +4396,15 @@
   },
   "trending_unrostered_adds": [
     {
-      "id": "6783",
-      "name": "Jerry Jeudy",
-      "pos": "WR",
+      "id": "12524",
+      "name": "Shedeur Sanders",
+      "pos": "QB",
       "team": "CLE",
       "injury": null,
       "status": "Active",
-      "depth": 2,
-      "rank": 160,
-      "adds": 175491
+      "depth": 3,
+      "rank": 227,
+      "adds": 312576
     },
     {
       "id": "13322",
@@ -4415,7 +4415,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 630,
-      "adds": 173299
+      "adds": 305389
     },
     {
       "id": "13285",
@@ -4426,95 +4426,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 199,
-      "adds": 150850
+      "adds": 255965
     },
     {
-      "id": "12773",
-      "name": "DJ Uiagalelei",
-      "pos": "QB",
-      "team": "LAC",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 618,
-      "adds": 133983
-    },
-    {
-      "id": "12524",
-      "name": "Shedeur Sanders",
-      "pos": "QB",
+      "id": "6783",
+      "name": "Jerry Jeudy",
+      "pos": "WR",
       "team": "CLE",
       "injury": null,
       "status": "Active",
-      "depth": 3,
-      "rank": 227,
-      "adds": 89008
-    },
-    {
-      "id": "10226",
-      "name": "Andrei Iosivas",
-      "pos": "WR",
-      "team": "CIN",
-      "injury": null,
-      "status": "Active",
-      "depth": 3,
-      "rank": 503,
-      "adds": 74502
-    },
-    {
-      "id": "11603",
-      "name": "AJ Barner",
-      "pos": "TE",
-      "team": "SEA",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 126,
-      "adds": 64512
-    },
-    {
-      "id": "NE",
-      "name": "New England Patriots",
-      "pos": "DEF",
-      "team": "NE",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 62076
-    },
-    {
-      "id": "13264",
-      "name": "Dohnte Meyers",
-      "pos": "WR",
-      "team": "CIN",
-      "injury": null,
-      "status": "Active",
       "depth": 2,
-      "rank": 624,
-      "adds": 50913
-    },
-    {
-      "id": "12496",
-      "name": "Tai Felton",
-      "pos": "WR",
-      "team": "MIN",
-      "injury": null,
-      "status": "Active",
-      "depth": 3,
-      "rank": 693,
-      "adds": 50010
-    },
-    {
-      "id": "1264",
-      "name": "Justin Tucker",
-      "pos": "K",
-      "team": "KC",
-      "injury": null,
-      "status": "Active",
-      "depth": null,
-      "rank": 660,
-      "adds": 46386
+      "rank": 160,
+      "adds": 113274
     },
     {
       "id": "11628",
@@ -4525,18 +4448,7 @@
       "status": "Active",
       "depth": 4,
       "rank": 73,
-      "adds": 42124
-    },
-    {
-      "id": "CLE",
-      "name": "Cleveland Browns",
-      "pos": "DEF",
-      "team": "CLE",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 37065
+      "adds": 48580
     },
     {
       "id": "6130",
@@ -4547,62 +4459,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 660,
-      "adds": 34065
-    },
-    {
-      "id": "11647",
-      "name": "Kimani Vidal",
-      "pos": "RB",
-      "team": "LAC",
-      "injury": "Questionable",
-      "status": "Active",
-      "depth": 2,
-      "rank": 141,
-      "adds": 33810
-    },
-    {
-      "id": "6650",
-      "name": "Chase McLaughlin",
-      "pos": "K",
-      "team": "TB",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 199,
-      "adds": 30328
-    },
-    {
-      "id": "10218",
-      "name": "Xavier Hutchinson",
-      "pos": "WR",
-      "team": "HOU",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 679,
-      "adds": 29463
-    },
-    {
-      "id": "4037",
-      "name": "Chris Godwin Jr.",
-      "pos": "WR",
-      "team": "TB",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 88,
-      "adds": 26592
-    },
-    {
-      "id": "5119",
-      "name": "Jason Sanders",
-      "pos": "K",
-      "team": "NYJ",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 582,
-      "adds": 22830
+      "adds": 38070
     },
     {
       "id": "11834",
@@ -4613,7 +4470,150 @@
       "status": "Active",
       "depth": 3,
       "rank": 209,
-      "adds": 21602
+      "adds": 30828
+    },
+    {
+      "id": "1264",
+      "name": "Justin Tucker",
+      "pos": "K",
+      "team": "KC",
+      "injury": null,
+      "status": "Active",
+      "depth": null,
+      "rank": 660,
+      "adds": 29250
+    },
+    {
+      "id": "10226",
+      "name": "Andrei Iosivas",
+      "pos": "WR",
+      "team": "CIN",
+      "injury": null,
+      "status": "Active",
+      "depth": 3,
+      "rank": 503,
+      "adds": 26577
+    },
+    {
+      "id": "11603",
+      "name": "AJ Barner",
+      "pos": "TE",
+      "team": "SEA",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 126,
+      "adds": 23946
+    },
+    {
+      "id": "5870",
+      "name": "Daniel Jones",
+      "pos": "QB",
+      "team": "ATL",
+      "injury": null,
+      "status": "Active",
+      "depth": null,
+      "rank": 132,
+      "adds": 23045
+    },
+    {
+      "id": "11577",
+      "name": "Will Shipley",
+      "pos": "RB",
+      "team": "PHI",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 686,
+      "adds": 20422
+    },
+    {
+      "id": "4039",
+      "name": "Cooper Kupp",
+      "pos": "WR",
+      "team": "SEA",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 196,
+      "adds": 19554
+    },
+    {
+      "id": "13282",
+      "name": "Jack Endries",
+      "pos": "TE",
+      "team": "CIN",
+      "injury": null,
+      "status": "Active",
+      "depth": 3,
+      "rank": 508,
+      "adds": 17345
+    },
+    {
+      "id": "13317",
+      "name": "Ted Hurst III",
+      "pos": "WR",
+      "team": "TB",
+      "injury": null,
+      "status": "Active",
+      "depth": 4,
+      "rank": 196,
+      "adds": 16032
+    },
+    {
+      "id": "6650",
+      "name": "Chase McLaughlin",
+      "pos": "K",
+      "team": "TB",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 199,
+      "adds": 14824
+    },
+    {
+      "id": "DET",
+      "name": "Detroit Lions",
+      "pos": "DEF",
+      "team": "DET",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 14355
+    },
+    {
+      "id": "2747",
+      "name": "Jason Myers",
+      "pos": "K",
+      "team": "SEA",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 124,
+      "adds": 12085
+    },
+    {
+      "id": "12773",
+      "name": "DJ Uiagalelei",
+      "pos": "QB",
+      "team": "LAC",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 618,
+      "adds": 11133
+    },
+    {
+      "id": "NE",
+      "name": "New England Patriots",
+      "pos": "DEF",
+      "team": "NE",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 10171
     }
   ]
 }
