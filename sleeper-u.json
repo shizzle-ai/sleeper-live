@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-05T01:24:58.167Z",
+  "generated_at": "2026-12-05T09:23:19.596Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -1226,7 +1226,7 @@
           "team": "CHI",
           "injury": "Out",
           "status": "Active",
-          "depth": 3,
+          "depth": 6,
           "rank": 37
         },
         {
@@ -1323,7 +1323,7 @@
           "team": "GB",
           "injury": "Questionable",
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 64
         },
         {
@@ -1415,7 +1415,7 @@
           "team": "JAX",
           "injury": "Out",
           "status": "Active",
-          "depth": 4,
+          "depth": 7,
           "rank": 68
         }
       ],
@@ -1555,7 +1555,7 @@
           "team": "JAX",
           "injury": "Out",
           "status": "Active",
-          "depth": 1,
+          "depth": 4,
           "rank": 44
         },
         {
@@ -1585,7 +1585,7 @@
           "team": "SF",
           "injury": "Out",
           "status": "Active",
-          "depth": 2,
+          "depth": 9,
           "rank": 130
         },
         {
@@ -1746,7 +1746,7 @@
           "team": "JAX",
           "injury": null,
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 125
         },
         {
@@ -1766,7 +1766,7 @@
           "team": "NYG",
           "injury": "Out",
           "status": "Active",
-          "depth": 1,
+          "depth": 5,
           "rank": 37
         },
         {
@@ -1786,7 +1786,7 @@
           "team": "JAX",
           "injury": "Out",
           "status": "Active",
-          "depth": 1,
+          "depth": 4,
           "rank": 104
         },
         {
@@ -1947,7 +1947,7 @@
           "team": "HOU",
           "injury": "Questionable",
           "status": "Active",
-          "depth": 3,
+          "depth": 4,
           "rank": 73
         },
         {
@@ -2056,7 +2056,7 @@
           "team": "GB",
           "injury": "Questionable",
           "status": "Active",
-          "depth": 1,
+          "depth": 2,
           "rank": 118
         },
         {
@@ -2379,7 +2379,7 @@
           "team": "SF",
           "injury": null,
           "status": "Active",
-          "depth": 3,
+          "depth": 2,
           "rank": 180
         },
         {
@@ -4096,9 +4096,9 @@
       "team": "NYG",
       "injury": null,
       "status": "Active",
-      "depth": 2,
+      "depth": 1,
       "rank": 660,
-      "adds": 927873
+      "adds": 1189026
     },
     {
       "id": "12499",
@@ -4109,18 +4109,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 185,
-      "adds": 105488
-    },
-    {
-      "id": "13545",
-      "name": "Trey Smack",
-      "pos": "K",
-      "team": "GB",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 194,
-      "adds": 79012
+      "adds": 121228
     },
     {
       "id": "7812",
@@ -4131,18 +4120,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 427,
-      "adds": 77744
-    },
-    {
-      "id": "9756",
-      "name": "Jordan Addison",
-      "pos": "WR",
-      "team": "MIN",
-      "injury": "Questionable",
-      "status": "Active",
-      "depth": 2,
-      "rank": 99,
-      "adds": 69552
+      "adds": 70432
     },
     {
       "id": "12492",
@@ -4153,18 +4131,18 @@
       "status": "Active",
       "depth": 3,
       "rank": 172,
-      "adds": 65016
+      "adds": 57392
     },
     {
-      "id": "4039",
-      "name": "Cooper Kupp",
+      "id": "9756",
+      "name": "Jordan Addison",
       "pos": "WR",
-      "team": "SEA",
+      "team": "MIN",
       "injury": "Questionable",
       "status": "Active",
       "depth": 2,
-      "rank": 196,
-      "adds": 63096
+      "rank": 99,
+      "adds": 56853
     },
     {
       "id": "6783",
@@ -4175,51 +4153,7 @@
       "status": "Active",
       "depth": 3,
       "rank": 160,
-      "adds": 61335
-    },
-    {
-      "id": "1264",
-      "name": "Justin Tucker",
-      "pos": "K",
-      "team": "KC",
-      "injury": null,
-      "status": "Active",
-      "depth": null,
-      "rank": 660,
-      "adds": 51648
-    },
-    {
-      "id": "4147",
-      "name": "Samaje Perine",
-      "pos": "RB",
-      "team": "CIN",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 456,
-      "adds": 51484
-    },
-    {
-      "id": "8205",
-      "name": "Isiah Pacheco",
-      "pos": "RB",
-      "team": "DET",
-      "injury": "IR",
-      "status": "Inactive",
-      "depth": 4,
-      "rank": 151,
-      "adds": 41792
-    },
-    {
-      "id": "11648",
-      "name": "Kedon Slovis",
-      "pos": "QB",
-      "team": "ARI",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 591,
-      "adds": 39612
+      "adds": 53415
     },
     {
       "id": "12502",
@@ -4230,29 +4164,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 153,
-      "adds": 39200
-    },
-    {
-      "id": "2747",
-      "name": "Jason Myers",
-      "pos": "K",
-      "team": "SEA",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 124,
-      "adds": 39090
-    },
-    {
-      "id": "11637",
-      "name": "Keon Coleman",
-      "pos": "WR",
-      "team": "BUF",
-      "injury": null,
-      "status": "Active",
-      "depth": 3,
-      "rank": 206,
-      "adds": 32130
+      "adds": 44394
     },
     {
       "id": "2359",
@@ -4261,9 +4173,75 @@
       "team": "JAX",
       "injury": null,
       "status": "Active",
-      "depth": 3,
+      "depth": 2,
       "rank": 599,
-      "adds": 30462
+      "adds": 43107
+    },
+    {
+      "id": "4039",
+      "name": "Cooper Kupp",
+      "pos": "WR",
+      "team": "SEA",
+      "injury": "Questionable",
+      "status": "Active",
+      "depth": 2,
+      "rank": 196,
+      "adds": 40554
+    },
+    {
+      "id": "13545",
+      "name": "Trey Smack",
+      "pos": "K",
+      "team": "GB",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 194,
+      "adds": 39748
+    },
+    {
+      "id": "4147",
+      "name": "Samaje Perine",
+      "pos": "RB",
+      "team": "CIN",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 456,
+      "adds": 35260
+    },
+    {
+      "id": "13299",
+      "name": "Nate Boerkircher",
+      "pos": "TE",
+      "team": "JAX",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 674,
+      "adds": 29556
+    },
+    {
+      "id": "11648",
+      "name": "Kedon Slovis",
+      "pos": "QB",
+      "team": "ARI",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 591,
+      "adds": 29532
+    },
+    {
+      "id": "8205",
+      "name": "Isiah Pacheco",
+      "pos": "RB",
+      "team": "DET",
+      "injury": "IR",
+      "status": "Inactive",
+      "depth": 4,
+      "rank": 151,
+      "adds": 29424
     },
     {
       "id": "4037",
@@ -4274,18 +4252,40 @@
       "status": "Active",
       "depth": 2,
       "rank": 88,
-      "adds": 29706
+      "adds": 24882
     },
     {
-      "id": "9220",
-      "name": "Evan Hull",
-      "pos": "RB",
-      "team": "ARI",
+      "id": "11637",
+      "name": "Keon Coleman",
+      "pos": "WR",
+      "team": "BUF",
+      "injury": null,
+      "status": "Active",
+      "depth": 3,
+      "rank": 206,
+      "adds": 24129
+    },
+    {
+      "id": "2747",
+      "name": "Jason Myers",
+      "pos": "K",
+      "team": "SEA",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 124,
+      "adds": 23875
+    },
+    {
+      "id": "829",
+      "name": "Andy Dalton",
+      "pos": "QB",
+      "team": "ATL",
       "injury": null,
       "status": "Active",
       "depth": 2,
-      "rank": 686,
-      "adds": 28686
+      "rank": 657,
+      "adds": 16862
     },
     {
       "id": "ARI",
@@ -4296,18 +4296,18 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 26480
+      "adds": 15288
     },
     {
-      "id": "6039",
-      "name": "Ty Johnson",
+      "id": "9220",
+      "name": "Evan Hull",
       "pos": "RB",
-      "team": "BUF",
+      "team": "ARI",
       "injury": null,
       "status": "Active",
       "depth": 2,
-      "rank": 534,
-      "adds": 23484
+      "rank": 686,
+      "adds": 15225
     }
   ]
 }
