@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-05T18:13:04.615Z",
+  "generated_at": "2026-12-06T00:03:30.752Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -223,8 +223,8 @@
         "name": "Chimere Dike",
         "pos": "WR",
         "team": "TEN",
-        "injury": "Out",
-        "status": "Active",
+        "injury": "IR",
+        "status": "Inactive",
         "depth": 9,
         "rank": 175
       },
@@ -1076,16 +1076,6 @@
           "rank": 20
         },
         {
-          "id": "13286",
-          "name": "Jadarian Price",
-          "pos": "RB",
-          "team": "SEA",
-          "injury": "Questionable",
-          "status": "Active",
-          "depth": 2,
-          "rank": 52
-        },
-        {
           "id": "2216",
           "name": "Mike Evans",
           "pos": "WR",
@@ -1114,6 +1104,16 @@
           "status": "Active",
           "depth": 1,
           "rank": 396
+        },
+        {
+          "id": "6130",
+          "name": "Devin Singletary",
+          "pos": "RB",
+          "team": "NYG",
+          "injury": null,
+          "status": "Active",
+          "depth": 1,
+          "rank": 660
         },
         {
           "id": "6650",
@@ -1188,6 +1188,16 @@
           "rank": 108
         },
         {
+          "id": "13286",
+          "name": "Jadarian Price",
+          "pos": "RB",
+          "team": "SEA",
+          "injury": "Out",
+          "status": "Active",
+          "depth": 2,
+          "rank": 52
+        },
+        {
           "id": "3214",
           "name": "Hunter Henry",
           "pos": "TE",
@@ -1206,16 +1216,6 @@
           "status": "Active",
           "depth": 2,
           "rank": 220
-        },
-        {
-          "id": "9506",
-          "name": "Sean Tucker",
-          "pos": "RB",
-          "team": "TB",
-          "injury": null,
-          "status": "Active",
-          "depth": 2,
-          "rank": 155
         }
       ],
       "reserve": [
@@ -1816,9 +1816,9 @@
           "name": "Romeo Doubs",
           "pos": "WR",
           "team": "NE",
-          "injury": "IR",
+          "injury": "Questionable",
           "status": "Active",
-          "depth": 6,
+          "depth": 1,
           "rank": 117
         }
       ],
@@ -2245,7 +2245,7 @@
           "name": "Harold Fannin Jr.",
           "pos": "TE",
           "team": "CLE",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": 1,
           "rank": 63
@@ -2411,7 +2411,7 @@
           "team": "NE",
           "injury": "IR",
           "status": "Inactive",
-          "depth": 5,
+          "depth": 6,
           "rank": 17
         }
       ],
@@ -2759,8 +2759,8 @@
           "name": "Chimere Dike",
           "pos": "WR",
           "team": "TEN",
-          "injury": "Out",
-          "status": "Active",
+          "injury": "IR",
+          "status": "Inactive",
           "depth": 9,
           "rank": 175
         },
@@ -2838,8 +2838,8 @@
           "name": "RJ Harvey",
           "pos": "RB",
           "team": "DEN",
-          "injury": "IR",
-          "status": "Inactive",
+          "injury": "Questionable",
+          "status": "Active",
           "depth": 6,
           "rank": 56
         },
@@ -2994,6 +2994,48 @@
     }
   ],
   "recent_transactions": [
+    {
+      "transaction_id": "1435070920468226048",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796510079069,
+      "adds": [
+        {
+          "player": {
+            "id": "6130",
+            "name": "Devin Singletary",
+            "pos": "RB",
+            "team": "NYG",
+            "injury": null,
+            "status": "Active",
+            "depth": 1,
+            "rank": 660
+          },
+          "roster_id": 3,
+          "team": "D’s Nuts"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "id": "9506",
+            "name": "Sean Tucker",
+            "pos": "RB",
+            "team": "TB",
+            "injury": null,
+            "status": "Active",
+            "depth": 2,
+            "rank": 155
+          },
+          "roster_id": 3,
+          "team": "D’s Nuts"
+        }
+      ],
+      "roster_ids": [
+        3
+      ],
+      "waiver_bid": null
+    },
     {
       "transaction_id": "1434995787091152896",
       "type": "free_agent",
@@ -3192,7 +3234,7 @@
             "team": "NE",
             "injury": null,
             "status": "Active",
-            "depth": 2,
+            "depth": 3,
             "rank": 697
           },
           "roster_id": 9,
@@ -3533,6 +3575,16 @@
         "rank": 141
       },
       {
+        "id": "9506",
+        "name": "Sean Tucker",
+        "pos": "RB",
+        "team": "TB",
+        "injury": null,
+        "status": "Active",
+        "depth": 2,
+        "rank": 155
+      },
+      {
         "id": "13405",
         "name": "Kaytron Allen",
         "pos": "RB",
@@ -3671,16 +3723,6 @@
         "status": "Active",
         "depth": 6,
         "rank": 316
-      },
-      {
-        "id": "3309",
-        "name": "Wendell Smallwood",
-        "pos": "RB",
-        "team": "WAS",
-        "injury": null,
-        "status": "Active",
-        "depth": null,
-        "rank": 334
       }
     ],
     "WR": [
@@ -3779,7 +3821,7 @@
         "name": "Jalen McMillan",
         "pos": "WR",
         "team": "TB",
-        "injury": "IR",
+        "injury": "Questionable",
         "status": "Active",
         "depth": 7,
         "rank": 165
@@ -3911,7 +3953,7 @@
         "name": "Jake Ferguson",
         "pos": "TE",
         "team": "DAL",
-        "injury": "Questionable",
+        "injury": "Out",
         "status": "Active",
         "depth": 1,
         "rank": 97
@@ -4174,37 +4216,26 @@
   },
   "trending_unrostered_adds": [
     {
-      "id": "6130",
-      "name": "Devin Singletary",
+      "id": "11435",
+      "name": "Emanuel Wilson",
       "pos": "RB",
-      "team": "NYG",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 660,
-      "adds": 1414350
-    },
-    {
-      "id": "7812",
-      "name": "Simi Fehoko",
-      "pos": "WR",
-      "team": "ARI",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 427,
-      "adds": 68744
-    },
-    {
-      "id": "6783",
-      "name": "Jerry Jeudy",
-      "pos": "WR",
-      "team": "CLE",
+      "team": "SEA",
       "injury": null,
       "status": "Active",
       "depth": 3,
-      "rank": 160,
-      "adds": 58644
+      "rank": 161,
+      "adds": 569214
+    },
+    {
+      "id": "9506",
+      "name": "Sean Tucker",
+      "pos": "RB",
+      "team": "TB",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 155,
+      "adds": 186498
     },
     {
       "id": "2359",
@@ -4215,7 +4246,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 599,
-      "adds": 57564
+      "adds": 61929
+    },
+    {
+      "id": "6783",
+      "name": "Jerry Jeudy",
+      "pos": "WR",
+      "team": "CLE",
+      "injury": null,
+      "status": "Active",
+      "depth": 3,
+      "rank": 160,
+      "adds": 61560
     },
     {
       "id": "9756",
@@ -4226,18 +4268,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 99,
-      "adds": 56511
+      "adds": 57339
     },
     {
-      "id": "12502",
-      "name": "Gunnar Helm",
-      "pos": "TE",
-      "team": "TEN",
+      "id": "7812",
+      "name": "Simi Fehoko",
+      "pos": "WR",
+      "team": "ARI",
       "injury": null,
       "status": "Active",
       "depth": 1,
-      "rank": 153,
-      "adds": 49903
+      "rank": 427,
+      "adds": 56064
     },
     {
       "id": "13299",
@@ -4248,7 +4290,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 674,
-      "adds": 40180
+      "adds": 44424
+    },
+    {
+      "id": "12502",
+      "name": "Gunnar Helm",
+      "pos": "TE",
+      "team": "TEN",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 153,
+      "adds": 38745
     },
     {
       "id": "13545",
@@ -4259,7 +4312,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 194,
-      "adds": 35824
+      "adds": 31588
     },
     {
       "id": "4147",
@@ -4270,84 +4323,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 456,
-      "adds": 33212
-    },
-    {
-      "id": "4039",
-      "name": "Cooper Kupp",
-      "pos": "WR",
-      "team": "SEA",
-      "injury": "Questionable",
-      "status": "Active",
-      "depth": 2,
-      "rank": 196,
-      "adds": 30426
-    },
-    {
-      "id": "11648",
-      "name": "Kedon Slovis",
-      "pos": "QB",
-      "team": "ARI",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 591,
-      "adds": 29138
-    },
-    {
-      "id": "2747",
-      "name": "Jason Myers",
-      "pos": "K",
-      "team": "SEA",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 124,
-      "adds": 24185
-    },
-    {
-      "id": "8205",
-      "name": "Isiah Pacheco",
-      "pos": "RB",
-      "team": "DET",
-      "injury": "IR",
-      "status": "Inactive",
-      "depth": 4,
-      "rank": 151,
-      "adds": 23512
-    },
-    {
-      "id": "11637",
-      "name": "Keon Coleman",
-      "pos": "WR",
-      "team": "BUF",
-      "injury": null,
-      "status": "Active",
-      "depth": 3,
-      "rank": 206,
-      "adds": 22329
-    },
-    {
-      "id": "4037",
-      "name": "Chris Godwin Jr.",
-      "pos": "WR",
-      "team": "TB",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 88,
-      "adds": 22302
-    },
-    {
-      "id": "829",
-      "name": "Andy Dalton",
-      "pos": "QB",
-      "team": "ATL",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 657,
-      "adds": 19026
+      "adds": 29684
     },
     {
       "id": "13603",
@@ -4358,18 +4334,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 570,
-      "adds": 18848
-    },
-    {
-      "id": "19",
-      "name": "Joe Flacco",
-      "pos": "QB",
-      "team": "CIN",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 493,
-      "adds": 17982
+      "adds": 27216
     },
     {
       "id": "1339",
@@ -4380,18 +4345,95 @@
       "status": "Active",
       "depth": 2,
       "rank": 646,
-      "adds": 15894
+      "adds": 27009
     },
     {
-      "id": "4195",
-      "name": "Jake Elliott",
+      "id": "2747",
+      "name": "Jason Myers",
       "pos": "K",
-      "team": "PHI",
+      "team": "SEA",
       "injury": null,
       "status": "Active",
       "depth": 1,
-      "rank": 214,
-      "adds": 14882
+      "rank": 124,
+      "adds": 23385
+    },
+    {
+      "id": "11637",
+      "name": "Keon Coleman",
+      "pos": "WR",
+      "team": "BUF",
+      "injury": null,
+      "status": "Active",
+      "depth": 3,
+      "rank": 206,
+      "adds": 21231
+    },
+    {
+      "id": "4039",
+      "name": "Cooper Kupp",
+      "pos": "WR",
+      "team": "SEA",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 196,
+      "adds": 21102
+    },
+    {
+      "id": "11648",
+      "name": "Kedon Slovis",
+      "pos": "QB",
+      "team": "ARI",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 591,
+      "adds": 20470
+    },
+    {
+      "id": "4037",
+      "name": "Chris Godwin Jr.",
+      "pos": "WR",
+      "team": "TB",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 88,
+      "adds": 18948
+    },
+    {
+      "id": "8205",
+      "name": "Isiah Pacheco",
+      "pos": "RB",
+      "team": "DET",
+      "injury": "IR",
+      "status": "Inactive",
+      "depth": 4,
+      "rank": 151,
+      "adds": 17264
+    },
+    {
+      "id": "ARI",
+      "name": "Arizona Cardinals",
+      "pos": "DEF",
+      "team": "ARI",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 16640
+    },
+    {
+      "id": "19",
+      "name": "Joe Flacco",
+      "pos": "QB",
+      "team": "CIN",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 493,
+      "adds": 14247
     }
   ]
 }
