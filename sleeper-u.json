@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-07T03:50:20.980Z",
+  "generated_at": "2026-12-07T14:17:21.330Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -402,7 +402,7 @@
       "team": "Herby Fully Loaded! ",
       "is_me": false,
       "matchup_id": 4,
-      "points": 77.08,
+      "points": 80.08,
       "starters": [
         {
           "id": "11565",
@@ -514,12 +514,12 @@
         3.7,
         6.5,
         6.96,
-        4,
+        7,
         8
       ],
       "players_points": {
         "96": 0,
-        "1945": 4,
+        "1945": 7,
         "4663": 5.2,
         "5045": 0,
         "6797": 6.96,
@@ -530,7 +530,7 @@
         "9502": 6.5,
         "11565": 16.02,
         "11624": 8.5,
-        "12474": 7.8,
+        "12474": 7.9,
         "12507": 4.9,
         "12512": 10.4,
         "DEN": 8
@@ -1585,7 +1585,7 @@
           "team": "CIN",
           "injury": "Out",
           "status": "Active",
-          "depth": 6,
+          "depth": 2,
           "rank": 36
         },
         {
@@ -3652,7 +3652,7 @@
         "team": "GB",
         "injury": "Out",
         "status": "Active",
-        "depth": 4,
+        "depth": 3,
         "rank": 98
       },
       {
@@ -3822,7 +3822,7 @@
         "team": "PIT",
         "injury": null,
         "status": "Active",
-        "depth": 5,
+        "depth": 6,
         "rank": 316
       }
     ],
@@ -4116,7 +4116,7 @@
         "team": "NYG",
         "injury": "Out",
         "status": "Active",
-        "depth": 4,
+        "depth": 2,
         "rank": 144
       },
       {
@@ -4325,7 +4325,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 196,
-      "adds": 352428
+      "adds": 331830
     },
     {
       "id": "11729",
@@ -4336,7 +4336,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 527,
-      "adds": 291613
+      "adds": 324625
     },
     {
       "id": "6783",
@@ -4347,18 +4347,7 @@
       "status": "Active",
       "depth": 3,
       "rank": 160,
-      "adds": 125919
-    },
-    {
-      "id": "9506",
-      "name": "Sean Tucker",
-      "pos": "RB",
-      "team": "TB",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 155,
-      "adds": 124110
+      "adds": 104769
     },
     {
       "id": "2747",
@@ -4369,7 +4358,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 124,
-      "adds": 105725
+      "adds": 99145
+    },
+    {
+      "id": "9506",
+      "name": "Sean Tucker",
+      "pos": "RB",
+      "team": "TB",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 155,
+      "adds": 88812
     },
     {
       "id": "13545",
@@ -4380,40 +4380,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 194,
-      "adds": 96576
-    },
-    {
-      "id": "7812",
-      "name": "Simi Fehoko",
-      "pos": "WR",
-      "team": "ARI",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 427,
-      "adds": 89296
-    },
-    {
-      "id": "2359",
-      "name": "Ameer Abdullah",
-      "pos": "RB",
-      "team": "JAX",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 599,
-      "adds": 77241
-    },
-    {
-      "id": "10226",
-      "name": "Andrei Iosivas",
-      "pos": "WR",
-      "team": "CIN",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 503,
-      "adds": 74799
+      "adds": 86620
     },
     {
       "id": "13421",
@@ -4424,7 +4391,29 @@
       "status": "Active",
       "depth": 2,
       "rank": 363,
-      "adds": 74284
+      "adds": 86548
+    },
+    {
+      "id": "10226",
+      "name": "Andrei Iosivas",
+      "pos": "WR",
+      "team": "CIN",
+      "injury": null,
+      "status": "Active",
+      "depth": 3,
+      "rank": 503,
+      "adds": 74538
+    },
+    {
+      "id": "7812",
+      "name": "Simi Fehoko",
+      "pos": "WR",
+      "team": "ARI",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 427,
+      "adds": 72960
     },
     {
       "id": "8205",
@@ -4435,7 +4424,18 @@
       "status": "Inactive",
       "depth": 4,
       "rank": 151,
-      "adds": 67304
+      "adds": 72512
+    },
+    {
+      "id": "2359",
+      "name": "Ameer Abdullah",
+      "pos": "RB",
+      "team": "JAX",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 599,
+      "adds": 60408
     },
     {
       "id": "4195",
@@ -4446,7 +4446,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 214,
-      "adds": 63399
+      "adds": 57729
     },
     {
       "id": "ARI",
@@ -4457,7 +4457,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 63104
+      "adds": 54008
     },
     {
       "id": "1339",
@@ -4468,7 +4468,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 646,
-      "adds": 63072
+      "adds": 49815
+    },
+    {
+      "id": "CLE",
+      "name": "Cleveland Browns",
+      "pos": "DEF",
+      "team": "CLE",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 45850
     },
     {
       "id": "13299",
@@ -4479,7 +4490,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 674,
-      "adds": 57400
+      "adds": 41356
     },
     {
       "id": "12502",
@@ -4490,7 +4501,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 153,
-      "adds": 53956
+      "adds": 40446
     },
     {
       "id": "11637",
@@ -4499,20 +4510,9 @@
       "team": "BUF",
       "injury": "Out",
       "status": "Active",
-      "depth": 8,
+      "depth": 3,
       "rank": 206,
-      "adds": 47628
-    },
-    {
-      "id": "4147",
-      "name": "Samaje Perine",
-      "pos": "RB",
-      "team": "CIN",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 456,
-      "adds": 41280
+      "adds": 40167
     },
     {
       "id": "11648",
@@ -4523,18 +4523,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 591,
-      "adds": 32936
+      "adds": 35448
     },
     {
-      "id": "13603",
-      "name": "Gregory Desrosiers Jr.",
+      "id": "4147",
+      "name": "Samaje Perine",
       "pos": "RB",
-      "team": "NYG",
+      "team": "CIN",
       "injury": null,
       "status": "Active",
       "depth": 2,
-      "rank": 570,
-      "adds": 32872
+      "rank": 456,
+      "adds": 33520
     }
   ]
 }
