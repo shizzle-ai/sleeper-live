@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-08T03:36:29.791Z",
+  "generated_at": "2026-12-08T14:51:29.338Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -8,7 +8,7 @@
     "name": "Paul’s League",
     "season": "2026",
     "status": "in_season",
-    "current_week": 13,
+    "current_week": 14,
     "total_rosters": 12,
     "roster_positions": [
       "QB",
@@ -79,11 +79,11 @@
     "owner_id": "1022575756326666240",
     "team": "PimpShizzle",
     "record": {
-      "wins": 9,
+      "wins": 10,
       "losses": 3,
       "ties": 0,
-      "fpts": 1780.02,
-      "fpts_against": 1505.06
+      "fpts": 1893.36,
+      "fpts_against": 1585.14
     },
     "starters": [
       {
@@ -105,6 +105,16 @@
         "status": "Active",
         "depth": 1,
         "rank": 38
+      },
+      {
+        "id": "12533",
+        "name": "Jacory Croskey-Merritt",
+        "pos": "RB",
+        "team": "WAS",
+        "injury": "Questionable",
+        "status": "Active",
+        "depth": 1,
+        "rank": 95
       },
       {
         "id": "12718",
@@ -143,7 +153,7 @@
         "team": "MIN",
         "injury": null,
         "status": "Active",
-        "depth": 1,
+        "depth": 2,
         "rank": 85
       },
       {
@@ -165,16 +175,6 @@
         "status": "Active",
         "depth": 1,
         "rank": 15
-      },
-      {
-        "id": "8150",
-        "name": "Kyren Williams",
-        "pos": "RB",
-        "team": "LAR",
-        "injury": "Questionable",
-        "status": "Active",
-        "depth": 2,
-        "rank": 13
       },
       {
         "id": "BUF",
@@ -209,16 +209,6 @@
         "rank": 260
       },
       {
-        "id": "12533",
-        "name": "Jacory Croskey-Merritt",
-        "pos": "RB",
-        "team": "WAS",
-        "injury": "Questionable",
-        "status": "Active",
-        "depth": 1,
-        "rank": 95
-      },
-      {
         "id": "6803",
         "name": "Brandon Aiyuk",
         "pos": "WR",
@@ -227,6 +217,16 @@
         "status": "Active",
         "depth": null,
         "rank": 177
+      },
+      {
+        "id": "8150",
+        "name": "Kyren Williams",
+        "pos": "RB",
+        "team": "LAR",
+        "injury": "Questionable",
+        "status": "Active",
+        "depth": 2,
+        "rank": 13
       }
     ],
     "reserve": [
@@ -256,14 +256,14 @@
     "faab_used": 0
   },
   "my_matchup": {
-    "week": 13,
+    "week": 14,
     "found": true,
     "mine": {
       "roster_id": 11,
       "team": "PimpShizzle",
       "is_me": true,
-      "matchup_id": 4,
-      "points": 113.34,
+      "matchup_id": 5,
+      "points": 0,
       "starters": [
         {
           "id": "6770",
@@ -286,14 +286,14 @@
           "rank": 32
         },
         {
-          "id": "8150",
-          "name": "Kyren Williams",
+          "id": "4199",
+          "name": "Aaron Jones Sr.",
           "pos": "RB",
-          "team": "LAR",
-          "injury": "Questionable",
+          "team": "MIN",
+          "injury": null,
           "status": "Active",
           "depth": 2,
-          "rank": 13
+          "rank": 85
         },
         {
           "id": "12514",
@@ -326,14 +326,14 @@
           "rank": 80
         },
         {
-          "id": "4199",
-          "name": "Aaron Jones Sr.",
+          "id": "12533",
+          "name": "Jacory Croskey-Merritt",
           "pos": "RB",
-          "team": "MIN",
-          "injury": null,
+          "team": "WAS",
+          "injury": "Questionable",
           "status": "Active",
           "depth": 1,
-          "rank": 85
+          "rank": 95
         },
         {
           "id": "4046",
@@ -367,138 +367,138 @@
         }
       ],
       "starters_points": [
-        11.24,
-        20.8,
-        2.5,
-        10.7,
-        6.3,
-        14.8,
-        16.8,
-        15.2,
-        9,
-        6
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
       ],
       "players_points": {
-        "1166": 22.68,
-        "2020": 9,
-        "4046": 15.2,
-        "4199": 16.8,
-        "4217": 14.8,
-        "6770": 11.24,
+        "1166": 0,
+        "2020": 0,
+        "4046": 0,
+        "4199": 0,
+        "4217": 0,
+        "6770": 0,
         "6803": 0,
         "7567": 0,
-        "8150": 2.5,
-        "10236": 14.1,
-        "11584": 20.8,
-        "12514": 10.7,
-        "12533": 11.9,
+        "8150": 0,
+        "10236": 0,
+        "11584": 0,
+        "12514": 0,
+        "12533": 0,
         "12540": 0,
-        "12718": 6.3,
-        "BUF": 6
+        "12718": 0,
+        "BUF": 0
       }
     },
     "opponent": {
-      "roster_id": 2,
-      "team": "Herby Fully Loaded! ",
+      "roster_id": 1,
+      "team": "Wades World",
       "is_me": false,
-      "matchup_id": 4,
-      "points": 80.08,
+      "matchup_id": 5,
+      "points": 0,
       "starters": [
         {
-          "id": "11565",
-          "name": "J.J. McCarthy",
+          "id": "11563",
+          "name": "Bo Nix",
           "pos": "QB",
-          "team": "NYG",
+          "team": "DEN",
           "injury": null,
-          "status": "Active",
-          "depth": 1,
-          "rank": 224
-        },
-        {
-          "id": "12507",
-          "name": "Omarion Hampton",
-          "pos": "RB",
-          "team": "LAC",
-          "injury": null,
-          "status": "Active",
-          "depth": 1,
-          "rank": 12
-        },
-        {
-          "id": "12512",
-          "name": "Quinshon Judkins",
-          "pos": "RB",
-          "team": "CLE",
-          "injury": "Questionable",
           "status": "Active",
           "depth": 1,
           "rank": 45
         },
         {
-          "id": "7569",
-          "name": "Nico Collins",
-          "pos": "WR",
-          "team": "HOU",
+          "id": "9221",
+          "name": "Jahmyr Gibbs",
+          "pos": "RB",
+          "team": "DET",
+          "injury": "Questionable",
+          "status": "Active",
+          "depth": 1,
+          "rank": 1
+        },
+        {
+          "id": "9224",
+          "name": "Chase Brown",
+          "pos": "RB",
+          "team": "CIN",
           "injury": null,
           "status": "Active",
           "depth": 1,
+          "rank": 14
+        },
+        {
+          "id": "13279",
+          "name": "Carnell Tate",
+          "pos": "WR",
+          "team": "TEN",
+          "injury": "Questionable",
+          "status": "Active",
+          "depth": 1,
+          "rank": 61
+        },
+        {
+          "id": "8137",
+          "name": "George Pickens",
+          "pos": "WR",
+          "team": "DAL",
+          "injury": null,
+          "status": "Active",
+          "depth": 2,
           "rank": 23
         },
         {
-          "id": "7547",
-          "name": "Amon-Ra St. Brown",
-          "pos": "WR",
-          "team": "DET",
-          "injury": null,
-          "status": "Active",
-          "depth": 1,
-          "rank": 7
-        },
-        {
-          "id": "9484",
-          "name": "Tucker Kraft",
+          "id": "8131",
+          "name": "Isaiah Likely",
           "pos": "TE",
-          "team": "GB",
-          "injury": "Questionable",
+          "team": "NYG",
+          "injury": null,
           "status": "Active",
           "depth": 1,
-          "rank": 65
+          "rank": 105
         },
         {
-          "id": "9502",
-          "name": "Tank Dell",
-          "pos": "WR",
-          "team": "HOU",
-          "injury": "Questionable",
+          "id": "9753",
+          "name": "Zach Charbonnet",
+          "pos": "RB",
+          "team": "SEA",
+          "injury": "PUP",
           "status": "Active",
-          "depth": 2,
-          "rank": 187
+          "depth": 1,
+          "rank": 101
         },
         {
-          "id": "6797",
-          "name": "Justin Herbert",
+          "id": "4892",
+          "name": "Baker Mayfield",
           "pos": "QB",
-          "team": "LAC",
+          "team": "TB",
           "injury": null,
           "status": "Active",
           "depth": 1,
-          "rank": 33
+          "rank": 77
         },
         {
-          "id": "1945",
-          "name": "Chris Boswell",
+          "id": "7839",
+          "name": "Evan McPherson",
           "pos": "K",
-          "team": "PIT",
+          "team": "CIN",
           "injury": null,
           "status": "Active",
           "depth": 1,
-          "rank": 151
+          "rank": 153
         },
         {
-          "id": "DEN",
-          "name": "Denver Broncos",
+          "id": "PHI",
+          "name": "Philadelphia Eagles",
           "pos": "DEF",
-          "team": "DEN",
+          "team": "PHI",
           "injury": null,
           "status": null,
           "depth": null,
@@ -506,34 +506,35 @@
         }
       ],
       "starters_points": [
-        16.02,
-        4.9,
-        10.4,
-        4.5,
-        12.1,
-        3.7,
-        6.5,
-        6.96,
-        7,
-        8
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
       ],
       "players_points": {
-        "96": 0,
-        "1945": 7,
-        "4663": 5.2,
-        "5045": 0,
-        "6797": 6.96,
-        "7547": 12.1,
-        "7569": 4.5,
-        "8111": 9.8,
-        "9484": 3.7,
-        "9502": 6.5,
-        "11565": 16.02,
-        "11624": 8.5,
-        "12474": 7.9,
-        "12507": 4.9,
-        "12512": 10.4,
-        "DEN": 8
+        "4892": 0,
+        "7839": 0,
+        "8131": 0,
+        "8137": 0,
+        "8146": 0,
+        "9221": 0,
+        "9224": 0,
+        "9482": 0,
+        "9753": 0,
+        "11563": 0,
+        "13279": 0,
+        "13281": 0,
+        "13296": 0,
+        "13298": 0,
+        "13346": 0,
+        "13417": 0,
+        "PHI": 0
       }
     }
   },
@@ -543,44 +544,44 @@
       "roster_id": 5,
       "team": "Grass-fed Beef",
       "is_me": false,
-      "wins": 10,
+      "wins": 11,
       "losses": 2,
       "ties": 0,
-      "fpts": 1812.22,
-      "fpts_against": 1533.48
+      "fpts": 1920.48,
+      "fpts_against": 1637.16
     },
     {
       "rank": 2,
+      "roster_id": 11,
+      "team": "PimpShizzle",
+      "is_me": true,
+      "wins": 10,
+      "losses": 3,
+      "ties": 0,
+      "fpts": 1893.36,
+      "fpts_against": 1585.14
+    },
+    {
+      "rank": 3,
       "roster_id": 4,
       "team": "4th and beer",
       "is_me": false,
       "wins": 9,
-      "losses": 3,
+      "losses": 4,
       "ties": 0,
-      "fpts": 1917.72,
-      "fpts_against": 1559.12
-    },
-    {
-      "rank": 3,
-      "roster_id": 11,
-      "team": "PimpShizzle",
-      "is_me": true,
-      "wins": 9,
-      "losses": 3,
-      "ties": 0,
-      "fpts": 1780.02,
-      "fpts_against": 1505.06
+      "fpts": 2010.92,
+      "fpts_against": 1683.34
     },
     {
       "rank": 4,
       "roster_id": 6,
       "team": "BlackLightning1",
       "is_me": false,
-      "wins": 7,
+      "wins": 8,
       "losses": 5,
       "ties": 0,
-      "fpts": 1720.36,
-      "fpts_against": 1533.52
+      "fpts": 1856.38,
+      "fpts_against": 1648.82
     },
     {
       "rank": 5,
@@ -588,10 +589,10 @@
       "team": "Kingz of Paulys",
       "is_me": false,
       "wins": 7,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "fpts": 1672.86,
-      "fpts_against": 1667.64
+      "fpts": 1814.44,
+      "fpts_against": 1833.26
     },
     {
       "rank": 6,
@@ -599,10 +600,10 @@
       "team": "Bijan Mustard",
       "is_me": false,
       "wins": 7,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "fpts": 1652.24,
-      "fpts_against": 1618.46
+      "fpts": 1755.92,
+      "fpts_against": 1726.72
     },
     {
       "rank": 7,
@@ -610,43 +611,43 @@
       "team": "CHASEing Dubs",
       "is_me": false,
       "wins": 6,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
-      "fpts": 1492.84,
-      "fpts_against": 1599.92
+      "fpts": 1593.08,
+      "fpts_against": 1776.7
     },
     {
       "rank": 8,
       "roster_id": 1,
       "team": "Wades World",
       "is_me": false,
-      "wins": 4,
+      "wins": 5,
       "losses": 8,
       "ties": 0,
-      "fpts": 1581.32,
-      "fpts_against": 1646.34
+      "fpts": 1758.1,
+      "fpts_against": 1746.58
     },
     {
       "rank": 9,
       "roster_id": 12,
       "team": "Hakuna Mailata",
       "is_me": false,
-      "wins": 4,
+      "wins": 5,
       "losses": 8,
       "ties": 0,
-      "fpts": 1510.54,
-      "fpts_against": 1680.94
+      "fpts": 1676.16,
+      "fpts_against": 1822.52
     },
     {
       "rank": 10,
       "roster_id": 9,
       "team": "Achane in the Membrane",
       "is_me": false,
-      "wins": 4,
+      "wins": 5,
       "losses": 8,
       "ties": 0,
-      "fpts": 1432.06,
-      "fpts_against": 1664.86
+      "fpts": 1556.28,
+      "fpts_against": 1758.06
     },
     {
       "rank": 11,
@@ -654,10 +655,10 @@
       "team": "D’s Nuts",
       "is_me": false,
       "wins": 3,
-      "losses": 9,
+      "losses": 10,
       "ties": 0,
-      "fpts": 1358.9,
-      "fpts_against": 1691.1
+      "fpts": 1474.2,
+      "fpts_against": 1827.12
     },
     {
       "rank": 12,
@@ -665,10 +666,10 @@
       "team": "Herby Fully Loaded! ",
       "is_me": false,
       "wins": 2,
-      "losses": 10,
+      "losses": 11,
       "ties": 0,
-      "fpts": 1340.4,
-      "fpts_against": 1571.04
+      "fpts": 1420.48,
+      "fpts_against": 1684.38
     }
   ],
   "rosters": [
@@ -677,11 +678,11 @@
       "owner_id": "693642983404314624",
       "team": "Wades World",
       "record": {
-        "wins": 4,
+        "wins": 5,
         "losses": 8,
         "ties": 0,
-        "fpts": 1581.32,
-        "fpts_against": 1646.34
+        "fpts": 1758.1,
+        "fpts_against": 1746.58
       },
       "starters": [
         {
@@ -813,7 +814,7 @@
           "team": "CLE",
           "injury": null,
           "status": "Active",
-          "depth": 1,
+          "depth": 2,
           "rank": 111
         },
         {
@@ -823,7 +824,7 @@
           "team": "CLE",
           "injury": null,
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 153
         },
         {
@@ -843,7 +844,7 @@
           "team": "LV",
           "injury": null,
           "status": "Active",
-          "depth": 1,
+          "depth": 2,
           "rank": 418
         }
       ],
@@ -869,10 +870,10 @@
       "team": "Herby Fully Loaded! ",
       "record": {
         "wins": 2,
-        "losses": 10,
+        "losses": 11,
         "ties": 0,
-        "fpts": 1340.4,
-        "fpts_against": 1571.04
+        "fpts": 1420.48,
+        "fpts_against": 1684.38
       },
       "starters": [
         {
@@ -962,7 +963,7 @@
           "team": "HOU",
           "injury": "Questionable",
           "status": "Active",
-          "depth": 2,
+          "depth": 4,
           "rank": 187
         },
         {
@@ -1014,7 +1015,7 @@
           "team": "DEN",
           "injury": null,
           "status": "Active",
-          "depth": 2,
+          "depth": 3,
           "rank": 72
         },
         {
@@ -1049,10 +1050,10 @@
       "team": "D’s Nuts",
       "record": {
         "wins": 3,
-        "losses": 9,
+        "losses": 10,
         "ties": 0,
-        "fpts": 1358.9,
-        "fpts_against": 1691.1
+        "fpts": 1474.2,
+        "fpts_against": 1827.12
       },
       "starters": [
         {
@@ -1112,7 +1113,7 @@
           "team": "NYG",
           "injury": null,
           "status": "Active",
-          "depth": 1,
+          "depth": 2,
           "rank": 660
         },
         {
@@ -1184,7 +1185,7 @@
           "team": "DEN",
           "injury": null,
           "status": "Active",
-          "depth": 3,
+          "depth": 2,
           "rank": 172
         },
         {
@@ -1250,10 +1251,10 @@
       "team": "4th and beer",
       "record": {
         "wins": 9,
-        "losses": 3,
+        "losses": 4,
         "ties": 0,
-        "fpts": 1917.72,
-        "fpts_against": 1559.12
+        "fpts": 2010.92,
+        "fpts_against": 1683.34
       },
       "starters": [
         {
@@ -1293,7 +1294,7 @@
           "team": "JAX",
           "injury": null,
           "status": "Active",
-          "depth": 2,
+          "depth": 3,
           "rank": 656
         },
         {
@@ -1365,7 +1366,7 @@
           "team": "LV",
           "injury": "Out",
           "status": "Active",
-          "depth": 4,
+          "depth": 1,
           "rank": 19
         },
         {
@@ -1415,7 +1416,7 @@
           "team": "JAX",
           "injury": "Out",
           "status": "Active",
-          "depth": 7,
+          "depth": 1,
           "rank": 68
         }
       ],
@@ -1429,11 +1430,11 @@
       "owner_id": "1000846060765409280",
       "team": "Grass-fed Beef",
       "record": {
-        "wins": 10,
+        "wins": 11,
         "losses": 2,
         "ties": 0,
-        "fpts": 1812.22,
-        "fpts_against": 1533.48
+        "fpts": 1920.48,
+        "fpts_against": 1637.16
       },
       "starters": [
         {
@@ -1545,7 +1546,7 @@
           "team": "JAX",
           "injury": "Out",
           "status": "Active",
-          "depth": 5,
+          "depth": 1,
           "rank": 44
         },
         {
@@ -1575,7 +1576,7 @@
           "team": "SF",
           "injury": "Out",
           "status": "Active",
-          "depth": 9,
+          "depth": 2,
           "rank": 130
         },
         {
@@ -1585,7 +1586,7 @@
           "team": "CIN",
           "injury": "Out",
           "status": "Active",
-          "depth": 6,
+          "depth": 2,
           "rank": 36
         },
         {
@@ -1630,11 +1631,11 @@
       "owner_id": "474023265774333952",
       "team": "BlackLightning1",
       "record": {
-        "wins": 7,
+        "wins": 8,
         "losses": 5,
         "ties": 0,
-        "fpts": 1720.36,
-        "fpts_against": 1533.52
+        "fpts": 1856.38,
+        "fpts_against": 1648.82
       },
       "starters": [
         {
@@ -1746,7 +1747,7 @@
           "team": "JAX",
           "injury": null,
           "status": "Active",
-          "depth": 1,
+          "depth": 2,
           "rank": 125
         },
         {
@@ -1766,7 +1767,7 @@
           "team": "NYG",
           "injury": "Out",
           "status": "Active",
-          "depth": 5,
+          "depth": 1,
           "rank": 37
         },
         {
@@ -1786,7 +1787,7 @@
           "team": "JAX",
           "injury": "Out",
           "status": "Active",
-          "depth": 4,
+          "depth": 1,
           "rank": 104
         },
         {
@@ -1822,10 +1823,10 @@
       "team": "Bijan Mustard",
       "record": {
         "wins": 7,
-        "losses": 5,
+        "losses": 6,
         "ties": 0,
-        "fpts": 1652.24,
-        "fpts_against": 1618.46
+        "fpts": 1755.92,
+        "fpts_against": 1726.72
       },
       "starters": [
         {
@@ -1855,18 +1856,8 @@
           "team": "CHI",
           "injury": "Questionable",
           "status": "Active",
-          "depth": 1,
-          "rank": 40
-        },
-        {
-          "id": "13285",
-          "name": "Malachi Fields",
-          "pos": "WR",
-          "team": "NYG",
-          "injury": null,
-          "status": "Active",
           "depth": 2,
-          "rank": 201
+          "rank": 40
         },
         {
           "id": "7042",
@@ -1889,14 +1880,14 @@
           "rank": 42
         },
         {
-          "id": "8130",
-          "name": "Trey McBride",
+          "id": "8210",
+          "name": "Chig Okonkwo",
           "pos": "TE",
-          "team": "ARI",
+          "team": "WAS",
           "injury": null,
           "status": "Active",
           "depth": 1,
-          "rank": 22
+          "rank": 137
         },
         {
           "id": "9509",
@@ -1919,6 +1910,16 @@
           "rank": 102
         },
         {
+          "id": "9997",
+          "name": "Zay Flowers",
+          "pos": "WR",
+          "team": "BAL",
+          "injury": "Questionable",
+          "status": "Active",
+          "depth": 1,
+          "rank": 40
+        },
+        {
           "id": "SF",
           "name": "San Francisco 49ers",
           "pos": "DEF",
@@ -1937,7 +1938,7 @@
           "team": "HOU",
           "injury": null,
           "status": "Active",
-          "depth": 4,
+          "depth": 3,
           "rank": 73
         },
         {
@@ -1971,24 +1972,24 @@
           "rank": 287
         },
         {
-          "id": "8210",
-          "name": "Chig Okonkwo",
+          "id": "13285",
+          "name": "Malachi Fields",
+          "pos": "WR",
+          "team": "NYG",
+          "injury": null,
+          "status": "Active",
+          "depth": 2,
+          "rank": 201
+        },
+        {
+          "id": "8130",
+          "name": "Trey McBride",
           "pos": "TE",
-          "team": "WAS",
+          "team": "ARI",
           "injury": null,
           "status": "Active",
           "depth": 1,
-          "rank": 137
-        },
-        {
-          "id": "9997",
-          "name": "Zay Flowers",
-          "pos": "WR",
-          "team": "BAL",
-          "injury": "Questionable",
-          "status": "Active",
-          "depth": 1,
-          "rank": 40
+          "rank": 22
         }
       ],
       "reserve": [
@@ -2009,7 +2010,7 @@
           "team": "NYJ",
           "injury": "Out",
           "status": "Active",
-          "depth": 8,
+          "depth": 3,
           "rank": 151
         }
       ],
@@ -2023,10 +2024,10 @@
       "team": "Kingz of Paulys",
       "record": {
         "wins": 7,
-        "losses": 5,
+        "losses": 6,
         "ties": 0,
-        "fpts": 1672.86,
-        "fpts_against": 1667.64
+        "fpts": 1814.44,
+        "fpts_against": 1833.26
       },
       "starters": [
         {
@@ -2213,11 +2214,11 @@
       "owner_id": "974830973529522176",
       "team": "Achane in the Membrane",
       "record": {
-        "wins": 4,
+        "wins": 5,
         "losses": 8,
         "ties": 0,
-        "fpts": 1432.06,
-        "fpts_against": 1664.86
+        "fpts": 1556.28,
+        "fpts_against": 1758.06
       },
       "starters": [
         {
@@ -2307,7 +2308,7 @@
           "team": "MIN",
           "injury": null,
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 91
         },
         {
@@ -2359,7 +2360,7 @@
           "team": "SF",
           "injury": "Questionable",
           "status": "Active",
-          "depth": 2,
+          "depth": 3,
           "rank": 180
         },
         {
@@ -2415,10 +2416,10 @@
       "team": "CHASEing Dubs",
       "record": {
         "wins": 6,
-        "losses": 6,
+        "losses": 7,
         "ties": 0,
-        "fpts": 1492.84,
-        "fpts_against": 1599.92
+        "fpts": 1593.08,
+        "fpts_against": 1776.7
       },
       "starters": [
         {
@@ -2540,7 +2541,7 @@
           "team": "PHI",
           "injury": null,
           "status": "Active",
-          "depth": 2,
+          "depth": 3,
           "rank": 91
         },
         {
@@ -2605,11 +2606,11 @@
       "owner_id": "1022575756326666240",
       "team": "PimpShizzle",
       "record": {
-        "wins": 9,
+        "wins": 10,
         "losses": 3,
         "ties": 0,
-        "fpts": 1780.02,
-        "fpts_against": 1505.06
+        "fpts": 1893.36,
+        "fpts_against": 1585.14
       },
       "starters": [
         {
@@ -2631,6 +2632,16 @@
           "status": "Active",
           "depth": 1,
           "rank": 38
+        },
+        {
+          "id": "12533",
+          "name": "Jacory Croskey-Merritt",
+          "pos": "RB",
+          "team": "WAS",
+          "injury": "Questionable",
+          "status": "Active",
+          "depth": 1,
+          "rank": 95
         },
         {
           "id": "12718",
@@ -2669,7 +2680,7 @@
           "team": "MIN",
           "injury": null,
           "status": "Active",
-          "depth": 1,
+          "depth": 2,
           "rank": 85
         },
         {
@@ -2691,16 +2702,6 @@
           "status": "Active",
           "depth": 1,
           "rank": 15
-        },
-        {
-          "id": "8150",
-          "name": "Kyren Williams",
-          "pos": "RB",
-          "team": "LAR",
-          "injury": "Questionable",
-          "status": "Active",
-          "depth": 2,
-          "rank": 13
         },
         {
           "id": "BUF",
@@ -2735,16 +2736,6 @@
           "rank": 260
         },
         {
-          "id": "12533",
-          "name": "Jacory Croskey-Merritt",
-          "pos": "RB",
-          "team": "WAS",
-          "injury": "Questionable",
-          "status": "Active",
-          "depth": 1,
-          "rank": 95
-        },
-        {
           "id": "6803",
           "name": "Brandon Aiyuk",
           "pos": "WR",
@@ -2753,6 +2744,16 @@
           "status": "Active",
           "depth": null,
           "rank": 177
+        },
+        {
+          "id": "8150",
+          "name": "Kyren Williams",
+          "pos": "RB",
+          "team": "LAR",
+          "injury": "Questionable",
+          "status": "Active",
+          "depth": 2,
+          "rank": 13
         }
       ],
       "reserve": [
@@ -2786,11 +2787,11 @@
       "owner_id": "1128170568349536256",
       "team": "Hakuna Mailata",
       "record": {
-        "wins": 4,
+        "wins": 5,
         "losses": 8,
         "ties": 0,
-        "fpts": 1510.54,
-        "fpts_against": 1680.94
+        "fpts": 1676.16,
+        "fpts_against": 1822.52
       },
       "starters": [
         {
@@ -2800,7 +2801,7 @@
           "team": "ATL",
           "injury": "Out",
           "status": "Active",
-          "depth": 2,
+          "depth": 3,
           "rank": 228
         },
         {
@@ -2810,7 +2811,7 @@
           "team": "CHI",
           "injury": null,
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 65
         },
         {
@@ -2860,7 +2861,7 @@
           "team": "JAX",
           "injury": "Questionable",
           "status": "Active",
-          "depth": 1,
+          "depth": 2,
           "rank": 77
         },
         {
@@ -2932,7 +2933,7 @@
           "team": "PHI",
           "injury": "Out",
           "status": "Active",
-          "depth": 5,
+          "depth": 1,
           "rank": 94
         },
         {
@@ -2974,7 +2975,7 @@
           "team": "LAR",
           "injury": "IR",
           "status": "Inactive",
-          "depth": 6,
+          "depth": 5,
           "rank": 46
         }
       ],
@@ -2983,524 +2984,7 @@
       "faab_used": 0
     }
   ],
-  "recent_transactions": [
-    {
-      "transaction_id": "1435362321802219520",
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1796579554562,
-      "adds": [
-        {
-          "player": {
-            "id": "9756",
-            "name": "Jordan Addison",
-            "pos": "WR",
-            "team": "MIN",
-            "injury": "Questionable",
-            "status": "Active",
-            "depth": 2,
-            "rank": 99
-          },
-          "roster_id": 10,
-          "team": "CHASEing Dubs"
-        }
-      ],
-      "drops": [
-        {
-          "player": {
-            "id": "3257",
-            "name": "Jacoby Brissett",
-            "pos": "QB",
-            "team": "BAL",
-            "injury": null,
-            "status": "Active",
-            "depth": 1,
-            "rank": 203
-          },
-          "roster_id": 10,
-          "team": "CHASEing Dubs"
-        }
-      ],
-      "roster_ids": [
-        10
-      ],
-      "waiver_bid": null
-    },
-    {
-      "transaction_id": "1435331223080689664",
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1796572140048,
-      "adds": [
-        {
-          "player": {
-            "id": "11435",
-            "name": "Emanuel Wilson",
-            "pos": "RB",
-            "team": "SEA",
-            "injury": null,
-            "status": "Active",
-            "depth": 2,
-            "rank": 161
-          },
-          "roster_id": 3,
-          "team": "D’s Nuts"
-        }
-      ],
-      "drops": [
-        {
-          "player": {
-            "id": "13286",
-            "name": "Jadarian Price",
-            "pos": "RB",
-            "team": "SEA",
-            "injury": "Out",
-            "status": "Active",
-            "depth": 8,
-            "rank": 52
-          },
-          "roster_id": 3,
-          "team": "D’s Nuts"
-        }
-      ],
-      "roster_ids": [
-        3
-      ],
-      "waiver_bid": null
-    },
-    {
-      "transaction_id": "1435112078254809088",
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1796519891851,
-      "adds": [],
-      "drops": [
-        {
-          "player": {
-            "id": "1433",
-            "name": "Brandon McManus",
-            "pos": "K",
-            "team": "LAR",
-            "injury": null,
-            "status": "Active",
-            "depth": 1,
-            "rank": 674
-          },
-          "roster_id": 6,
-          "team": "BlackLightning1"
-        }
-      ],
-      "roster_ids": [
-        6
-      ],
-      "waiver_bid": null
-    },
-    {
-      "transaction_id": "1435070920468226048",
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1796510079069,
-      "adds": [
-        {
-          "player": {
-            "id": "6130",
-            "name": "Devin Singletary",
-            "pos": "RB",
-            "team": "NYG",
-            "injury": null,
-            "status": "Active",
-            "depth": 1,
-            "rank": 660
-          },
-          "roster_id": 3,
-          "team": "D’s Nuts"
-        }
-      ],
-      "drops": [
-        {
-          "player": {
-            "id": "9506",
-            "name": "Sean Tucker",
-            "pos": "RB",
-            "team": "TB",
-            "injury": null,
-            "status": "Active",
-            "depth": 2,
-            "rank": 155
-          },
-          "roster_id": 3,
-          "team": "D’s Nuts"
-        }
-      ],
-      "roster_ids": [
-        3
-      ],
-      "waiver_bid": null
-    },
-    {
-      "transaction_id": "1434995787091152896",
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1796492165876,
-      "adds": [
-        {
-          "player": {
-            "id": "12492",
-            "name": "Pat Bryant",
-            "pos": "WR",
-            "team": "DEN",
-            "injury": null,
-            "status": "Active",
-            "depth": 3,
-            "rank": 172
-          },
-          "roster_id": 3,
-          "team": "D’s Nuts"
-        }
-      ],
-      "drops": [
-        {
-          "player": {
-            "id": "12185",
-            "name": "Spencer Shrader",
-            "pos": "K",
-            "team": "IND",
-            "injury": null,
-            "status": "Active",
-            "depth": 1,
-            "rank": 355
-          },
-          "roster_id": 3,
-          "team": "D’s Nuts"
-        }
-      ],
-      "roster_ids": [
-        3
-      ],
-      "waiver_bid": null
-    },
-    {
-      "transaction_id": "1434954439868817408",
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1796482307930,
-      "adds": [
-        {
-          "player": {
-            "id": "12499",
-            "name": "Elic Ayomanor",
-            "pos": "WR",
-            "team": "TEN",
-            "injury": null,
-            "status": "Active",
-            "depth": 2,
-            "rank": 185
-          },
-          "roster_id": 7,
-          "team": "Bijan Mustard"
-        }
-      ],
-      "drops": [
-        {
-          "player": {
-            "id": "11631",
-            "name": "Brian Thomas Jr.",
-            "pos": "WR",
-            "team": "JAX",
-            "injury": null,
-            "status": "Active",
-            "depth": 3,
-            "rank": 75
-          },
-          "roster_id": 7,
-          "team": "Bijan Mustard"
-        }
-      ],
-      "roster_ids": [
-        7
-      ],
-      "waiver_bid": null
-    },
-    {
-      "transaction_id": "1434652545027960832",
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1796410330591,
-      "adds": [
-        {
-          "player": {
-            "id": "5001",
-            "name": "Dalton Schultz",
-            "pos": "TE",
-            "team": "HOU",
-            "injury": null,
-            "status": "Active",
-            "depth": 1,
-            "rank": 98
-          },
-          "roster_id": 5,
-          "team": "Grass-fed Beef"
-        }
-      ],
-      "drops": [
-        {
-          "player": {
-            "id": "7527",
-            "name": "Mac Jones",
-            "pos": "QB",
-            "team": "SF",
-            "injury": null,
-            "status": "Active",
-            "depth": 2,
-            "rank": 403
-          },
-          "roster_id": 5,
-          "team": "Grass-fed Beef"
-        }
-      ],
-      "roster_ids": [
-        5
-      ],
-      "waiver_bid": null
-    },
-    {
-      "transaction_id": "1434344148013441024",
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1796336803013,
-      "adds": [
-        {
-          "player": {
-            "id": "9506",
-            "name": "Sean Tucker",
-            "pos": "RB",
-            "team": "TB",
-            "injury": null,
-            "status": "Active",
-            "depth": 2,
-            "rank": 155
-          },
-          "roster_id": 3,
-          "team": "D’s Nuts"
-        }
-      ],
-      "drops": [
-        {
-          "player": {
-            "id": "9756",
-            "name": "Jordan Addison",
-            "pos": "WR",
-            "team": "MIN",
-            "injury": "Questionable",
-            "status": "Active",
-            "depth": 2,
-            "rank": 99
-          },
-          "roster_id": 3,
-          "team": "D’s Nuts"
-        }
-      ],
-      "roster_ids": [
-        3
-      ],
-      "waiver_bid": null
-    },
-    {
-      "transaction_id": "1433990056065892352",
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1796252380914,
-      "adds": [
-        {
-          "player": {
-            "id": "11603",
-            "name": "AJ Barner",
-            "pos": "TE",
-            "team": "SEA",
-            "injury": null,
-            "status": "Active",
-            "depth": 1,
-            "rank": 126
-          },
-          "roster_id": 9,
-          "team": "Achane in the Membrane"
-        }
-      ],
-      "drops": [
-        {
-          "player": {
-            "id": "4177",
-            "name": "Mack Hollins",
-            "pos": "WR",
-            "team": "NE",
-            "injury": null,
-            "status": "Active",
-            "depth": 3,
-            "rank": 697
-          },
-          "roster_id": 9,
-          "team": "Achane in the Membrane"
-        }
-      ],
-      "roster_ids": [
-        9
-      ],
-      "waiver_bid": null
-    },
-    {
-      "transaction_id": "1433936395088453632",
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1796239587140,
-      "adds": [
-        {
-          "player": {
-            "id": "11834",
-            "name": "Devaughn Vele",
-            "pos": "WR",
-            "team": "NO",
-            "injury": null,
-            "status": "Active",
-            "depth": 2,
-            "rank": 209
-          },
-          "roster_id": 5,
-          "team": "Grass-fed Beef"
-        }
-      ],
-      "drops": [
-        {
-          "player": {
-            "id": "4066",
-            "name": "Evan Engram",
-            "pos": "TE",
-            "team": "DEN",
-            "injury": null,
-            "status": "Active",
-            "depth": 1,
-            "rank": 462
-          },
-          "roster_id": 5,
-          "team": "Grass-fed Beef"
-        }
-      ],
-      "roster_ids": [
-        5
-      ],
-      "waiver_bid": null
-    },
-    {
-      "transaction_id": "1433888816485126144",
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1796228243517,
-      "adds": [
-        {
-          "player": {
-            "id": "DET",
-            "name": "Detroit Lions",
-            "pos": "DEF",
-            "team": "DET",
-            "injury": null,
-            "status": null,
-            "depth": null,
-            "rank": null
-          },
-          "roster_id": 3,
-          "team": "D’s Nuts"
-        }
-      ],
-      "drops": [
-        {
-          "player": {
-            "id": "PIT",
-            "name": "Pittsburgh Steelers",
-            "pos": "DEF",
-            "team": "PIT",
-            "injury": null,
-            "status": null,
-            "depth": null,
-            "rank": null
-          },
-          "roster_id": 3,
-          "team": "D’s Nuts"
-        }
-      ],
-      "roster_ids": [
-        3
-      ],
-      "waiver_bid": null
-    },
-    {
-      "transaction_id": "1433888691155107840",
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1796228213636,
-      "adds": [
-        {
-          "player": {
-            "id": "6650",
-            "name": "Chase McLaughlin",
-            "pos": "K",
-            "team": "TB",
-            "injury": null,
-            "status": "Active",
-            "depth": 1,
-            "rank": 199
-          },
-          "roster_id": 3,
-          "team": "D’s Nuts"
-        }
-      ],
-      "drops": [],
-      "roster_ids": [
-        3
-      ],
-      "waiver_bid": null
-    },
-    {
-      "transaction_id": "1433786001767006208",
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1796203730578,
-      "adds": [
-        {
-          "player": {
-            "id": "PHI",
-            "name": "Philadelphia Eagles",
-            "pos": "DEF",
-            "team": "PHI",
-            "injury": null,
-            "status": null,
-            "depth": null,
-            "rank": null
-          },
-          "roster_id": 1,
-          "team": "Wades World"
-        }
-      ],
-      "drops": [
-        {
-          "player": {
-            "id": "NYJ",
-            "name": "New York Jets",
-            "pos": "DEF",
-            "team": "NYJ",
-            "injury": null,
-            "status": null,
-            "depth": null,
-            "rank": null
-          },
-          "roster_id": 1,
-          "team": "Wades World"
-        }
-      ],
-      "roster_ids": [
-        1
-      ],
-      "waiver_bid": null
-    }
-  ],
+  "recent_transactions": [],
   "free_agents": {
     "QB": [
       {
@@ -3642,7 +3126,7 @@
         "team": "JAX",
         "injury": null,
         "status": "Active",
-        "depth": 4,
+        "depth": 5,
         "rank": 68
       },
       {
@@ -3662,7 +3146,7 @@
         "team": "GB",
         "injury": "Out",
         "status": "Active",
-        "depth": 4,
+        "depth": 3,
         "rank": 98
       },
       {
@@ -3672,7 +3156,7 @@
         "team": "NO",
         "injury": null,
         "status": "Active",
-        "depth": 2,
+        "depth": 3,
         "rank": 119
       },
       {
@@ -3752,7 +3236,7 @@
         "team": "GB",
         "injury": null,
         "status": "Active",
-        "depth": 2,
+        "depth": 4,
         "rank": 173
       },
       {
@@ -3792,7 +3276,7 @@
         "team": "NO",
         "injury": null,
         "status": "Active",
-        "depth": 3,
+        "depth": 2,
         "rank": 190
       },
       {
@@ -3834,7 +3318,7 @@
         "team": "JAX",
         "injury": null,
         "status": "Active",
-        "depth": 3,
+        "depth": 4,
         "rank": 75
       },
       {
@@ -4036,7 +3520,7 @@
         "team": "LAC",
         "injury": null,
         "status": "Active",
-        "depth": 1,
+        "depth": 2,
         "rank": 83
       },
       {
@@ -4076,7 +3560,7 @@
         "team": "LAC",
         "injury": null,
         "status": "Active",
-        "depth": 2,
+        "depth": 1,
         "rank": 131
       },
       {
@@ -4106,7 +3590,7 @@
         "team": "PHI",
         "injury": null,
         "status": "Active",
-        "depth": 1,
+        "depth": 3,
         "rank": 140
       },
       {
@@ -4116,7 +3600,7 @@
         "team": "NYG",
         "injury": "Out",
         "status": "Active",
-        "depth": 4,
+        "depth": 2,
         "rank": 144
       },
       {
@@ -4325,7 +3809,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 527,
-      "adds": 299761
+      "adds": 777483
     },
     {
       "id": "CLE",
@@ -4336,84 +3820,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 76454
-    },
-    {
-      "id": "13421",
-      "name": "Eli Raridon",
-      "pos": "TE",
-      "team": "NE",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 363,
-      "adds": 56959
-    },
-    {
-      "id": "8205",
-      "name": "Isiah Pacheco",
-      "pos": "RB",
-      "team": "DET",
-      "injury": "IR",
-      "status": "Inactive",
-      "depth": 4,
-      "rank": 151,
-      "adds": 48520
-    },
-    {
-      "id": "4039",
-      "name": "Cooper Kupp",
-      "pos": "WR",
-      "team": "SEA",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 196,
-      "adds": 36072
-    },
-    {
-      "id": "11648",
-      "name": "Kedon Slovis",
-      "pos": "QB",
-      "team": "ARI",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 591,
-      "adds": 27828
-    },
-    {
-      "id": "11579",
-      "name": "Audric Estime",
-      "pos": "RB",
-      "team": "NO",
-      "injury": null,
-      "status": "Active",
-      "depth": 3,
-      "rank": 190,
-      "adds": 25743
-    },
-    {
-      "id": "2307",
-      "name": "Marcus Mariota",
-      "pos": "QB",
-      "team": "WAS",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 508,
-      "adds": 19104
-    },
-    {
-      "id": "LV",
-      "name": "Las Vegas Raiders",
-      "pos": "DEF",
-      "team": "LV",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 18126
+      "adds": 455931
     },
     {
       "id": "6083",
@@ -4424,51 +3831,51 @@
       "status": "Active",
       "depth": 1,
       "rank": 239,
-      "adds": 15945
+      "adds": 180400
     },
     {
-      "id": "6783",
-      "name": "Jerry Jeudy",
-      "pos": "WR",
-      "team": "CLE",
+      "id": "11579",
+      "name": "Audric Estime",
+      "pos": "RB",
+      "team": "NO",
       "injury": null,
       "status": "Active",
-      "depth": 3,
-      "rank": 160,
-      "adds": 15282
+      "depth": 2,
+      "rank": 190,
+      "adds": 139110
     },
     {
-      "id": "2747",
-      "name": "Jason Myers",
-      "pos": "K",
-      "team": "SEA",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 124,
-      "adds": 14785
-    },
-    {
-      "id": "13545",
-      "name": "Trey Smack",
-      "pos": "K",
-      "team": "GB",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 194,
-      "adds": 14068
-    },
-    {
-      "id": "12520",
-      "name": "Xavier Restrepo",
-      "pos": "WR",
-      "team": "TEN",
-      "injury": null,
-      "status": "Active",
+      "id": "8205",
+      "name": "Isiah Pacheco",
+      "pos": "RB",
+      "team": "DET",
+      "injury": "IR",
+      "status": "Inactive",
       "depth": 4,
-      "rank": 633,
-      "adds": 12062
+      "rank": 151,
+      "adds": 120920
+    },
+    {
+      "id": "LV",
+      "name": "Las Vegas Raiders",
+      "pos": "DEF",
+      "team": "LV",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 104136
+    },
+    {
+      "id": "13421",
+      "name": "Eli Raridon",
+      "pos": "TE",
+      "team": "NE",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 363,
+      "adds": 92799
     },
     {
       "id": "1264",
@@ -4479,29 +3886,7 @@
       "status": "Active",
       "depth": null,
       "rank": 660,
-      "adds": 8796
-    },
-    {
-      "id": "2359",
-      "name": "Ameer Abdullah",
-      "pos": "RB",
-      "team": "JAX",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 599,
-      "adds": 8718
-    },
-    {
-      "id": "10218",
-      "name": "Xavier Hutchinson",
-      "pos": "WR",
-      "team": "HOU",
-      "injury": null,
-      "status": "Active",
-      "depth": 3,
-      "rank": 679,
-      "adds": 8715
+      "adds": 51810
     },
     {
       "id": "12185",
@@ -4512,18 +3897,29 @@
       "status": "Active",
       "depth": 1,
       "rank": 355,
-      "adds": 6072
+      "adds": 38116
     },
     {
-      "id": "10226",
-      "name": "Andrei Iosivas",
-      "pos": "WR",
-      "team": "CIN",
+      "id": "11648",
+      "name": "Kedon Slovis",
+      "pos": "QB",
+      "team": "ARI",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 591,
+      "adds": 34690
+    },
+    {
+      "id": "2307",
+      "name": "Marcus Mariota",
+      "pos": "QB",
+      "team": "WAS",
       "injury": null,
       "status": "Active",
       "depth": 2,
-      "rank": 503,
-      "adds": 5886
+      "rank": 508,
+      "adds": 31492
     },
     {
       "id": "5119",
@@ -4534,7 +3930,95 @@
       "status": "Active",
       "depth": 1,
       "rank": 582,
-      "adds": 5805
+      "adds": 29755
+    },
+    {
+      "id": "5012",
+      "name": "Mark Andrews",
+      "pos": "TE",
+      "team": "BAL",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 96,
+      "adds": 29385
+    },
+    {
+      "id": "13545",
+      "name": "Trey Smack",
+      "pos": "K",
+      "team": "GB",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 194,
+      "adds": 29104
+    },
+    {
+      "id": "12520",
+      "name": "Xavier Restrepo",
+      "pos": "WR",
+      "team": "TEN",
+      "injury": null,
+      "status": "Active",
+      "depth": 4,
+      "rank": 633,
+      "adds": 28740
+    },
+    {
+      "id": "10218",
+      "name": "Xavier Hutchinson",
+      "pos": "WR",
+      "team": "HOU",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 679,
+      "adds": 23044
+    },
+    {
+      "id": "6783",
+      "name": "Jerry Jeudy",
+      "pos": "WR",
+      "team": "CLE",
+      "injury": null,
+      "status": "Active",
+      "depth": 3,
+      "rank": 160,
+      "adds": 22608
+    },
+    {
+      "id": "4039",
+      "name": "Cooper Kupp",
+      "pos": "WR",
+      "team": "SEA",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 196,
+      "adds": 21894
+    },
+    {
+      "id": "829",
+      "name": "Andy Dalton",
+      "pos": "QB",
+      "team": "ATL",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 657,
+      "adds": 20638
+    },
+    {
+      "id": "2747",
+      "name": "Jason Myers",
+      "pos": "K",
+      "team": "SEA",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 124,
+      "adds": 18160
     }
   ]
 }
