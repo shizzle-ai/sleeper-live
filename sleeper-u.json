@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-08T14:51:29.338Z",
+  "generated_at": "2026-12-09T01:01:04.578Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -814,7 +814,7 @@
           "team": "CLE",
           "injury": null,
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 111
         },
         {
@@ -824,7 +824,7 @@
           "team": "CLE",
           "injury": null,
           "status": "Active",
-          "depth": 1,
+          "depth": 2,
           "rank": 153
         },
         {
@@ -1312,7 +1312,7 @@
           "name": "Javonte Williams",
           "pos": "RB",
           "team": "DAL",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 1,
           "rank": 30
@@ -1673,7 +1673,7 @@
           "name": "CeeDee Lamb",
           "pos": "WR",
           "team": "DAL",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 1,
           "rank": 10
@@ -2252,14 +2252,14 @@
           "rank": 38
         },
         {
-          "id": "3294",
-          "name": "Dak Prescott",
-          "pos": "QB",
-          "team": "DAL",
+          "id": "13337",
+          "name": "Emmett Johnson",
+          "pos": "RB",
+          "team": "KC",
           "injury": null,
           "status": "Active",
-          "depth": 1,
-          "rank": 37
+          "depth": 2,
+          "rank": 113
         },
         {
           "id": "3451",
@@ -2292,16 +2292,6 @@
           "rank": 42
         },
         {
-          "id": "8132",
-          "name": "Tyler Allgeier",
-          "pos": "RB",
-          "team": "ARI",
-          "injury": null,
-          "status": "Active",
-          "depth": 1,
-          "rank": 89
-        },
-        {
           "id": "8408",
           "name": "Jordan Mason",
           "pos": "RB",
@@ -2310,6 +2300,16 @@
           "status": "Active",
           "depth": 1,
           "rank": 91
+        },
+        {
+          "id": "9228",
+          "name": "Bryce Young",
+          "pos": "QB",
+          "team": "CAR",
+          "injury": null,
+          "status": "Active",
+          "depth": 1,
+          "rank": 130
         },
         {
           "id": "CHI",
@@ -2344,16 +2344,6 @@
           "rank": 162
         },
         {
-          "id": "13337",
-          "name": "Emmett Johnson",
-          "pos": "RB",
-          "team": "KC",
-          "injury": null,
-          "status": "Active",
-          "depth": 2,
-          "rank": 113
-        },
-        {
           "id": "1479",
           "name": "Keenan Allen",
           "pos": "WR",
@@ -2362,6 +2352,16 @@
           "status": "Active",
           "depth": 3,
           "rank": 180
+        },
+        {
+          "id": "3294",
+          "name": "Dak Prescott",
+          "pos": "QB",
+          "team": "DAL",
+          "injury": null,
+          "status": "Active",
+          "depth": 1,
+          "rank": 37
         },
         {
           "id": "7021",
@@ -2374,14 +2374,14 @@
           "rank": 65
         },
         {
-          "id": "9228",
-          "name": "Bryce Young",
-          "pos": "QB",
-          "team": "CAR",
+          "id": "8132",
+          "name": "Tyler Allgeier",
+          "pos": "RB",
+          "team": "ARI",
           "injury": null,
           "status": "Active",
           "depth": 1,
-          "rank": 130
+          "rank": 89
         }
       ],
       "reserve": [
@@ -3068,6 +3068,16 @@
         "rank": 325
       },
       {
+        "id": "3357",
+        "name": "Brandon Allen",
+        "pos": "QB",
+        "team": "NE",
+        "injury": null,
+        "status": "Active",
+        "depth": null,
+        "rank": 332
+      },
+      {
         "id": "13289",
         "name": "Drew Allar",
         "pos": "QB",
@@ -3096,16 +3106,6 @@
         "status": "Active",
         "depth": 3,
         "rank": 398
-      },
-      {
-        "id": "7527",
-        "name": "Mac Jones",
-        "pos": "QB",
-        "team": "SF",
-        "injury": null,
-        "status": "Active",
-        "depth": 2,
-        "rank": 403
       }
     ],
     "RB": [
@@ -3146,7 +3146,7 @@
         "team": "GB",
         "injury": "Out",
         "status": "Active",
-        "depth": 3,
+        "depth": 2,
         "rank": 98
       },
       {
@@ -3256,18 +3256,8 @@
         "team": "DAL",
         "injury": null,
         "status": "Active",
-        "depth": 7,
-        "rank": 180
-      },
-      {
-        "id": "12457",
-        "name": "Jaydon Blue",
-        "pos": "RB",
-        "team": "PHI",
-        "injury": null,
-        "status": "Active",
         "depth": null,
-        "rank": 189
+        "rank": 180
       },
       {
         "id": "11579",
@@ -3300,14 +3290,24 @@
         "rank": 270
       },
       {
-        "id": "7599",
-        "name": "Jermar Jefferson",
+        "id": "6012",
+        "name": "Travis Homer",
         "pos": "RB",
-        "team": "ARI",
+        "team": "PIT",
+        "injury": null,
+        "status": "Active",
+        "depth": 5,
+        "rank": 316
+      },
+      {
+        "id": "3309",
+        "name": "Wendell Smallwood",
+        "pos": "RB",
+        "team": "WAS",
         "injury": null,
         "status": "Active",
         "depth": null,
-        "rank": 272
+        "rank": 334
       }
     ],
     "WR": [
@@ -3328,7 +3328,7 @@
         "team": "TB",
         "injury": "Questionable",
         "status": "Active",
-        "depth": 2,
+        "depth": 3,
         "rank": 88
       },
       {
@@ -3809,7 +3809,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 527,
-      "adds": 777483
+      "adds": 1530578
     },
     {
       "id": "CLE",
@@ -3820,7 +3820,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 455931
+      "adds": 1046416
     },
     {
       "id": "6083",
@@ -3831,7 +3831,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 239,
-      "adds": 180400
+      "adds": 426445
     },
     {
       "id": "11579",
@@ -3842,7 +3842,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 190,
-      "adds": 139110
+      "adds": 363825
     },
     {
       "id": "8205",
@@ -3853,7 +3853,7 @@
       "status": "Inactive",
       "depth": 4,
       "rank": 151,
-      "adds": 120920
+      "adds": 238744
     },
     {
       "id": "LV",
@@ -3864,7 +3864,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 104136
+      "adds": 225504
     },
     {
       "id": "13421",
@@ -3875,7 +3875,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 363,
-      "adds": 92799
+      "adds": 150843
     },
     {
       "id": "1264",
@@ -3886,73 +3886,7 @@
       "status": "Active",
       "depth": null,
       "rank": 660,
-      "adds": 51810
-    },
-    {
-      "id": "12185",
-      "name": "Spencer Shrader",
-      "pos": "K",
-      "team": "IND",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 355,
-      "adds": 38116
-    },
-    {
-      "id": "11648",
-      "name": "Kedon Slovis",
-      "pos": "QB",
-      "team": "ARI",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 591,
-      "adds": 34690
-    },
-    {
-      "id": "2307",
-      "name": "Marcus Mariota",
-      "pos": "QB",
-      "team": "WAS",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 508,
-      "adds": 31492
-    },
-    {
-      "id": "5119",
-      "name": "Jason Sanders",
-      "pos": "K",
-      "team": "NYJ",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 582,
-      "adds": 29755
-    },
-    {
-      "id": "5012",
-      "name": "Mark Andrews",
-      "pos": "TE",
-      "team": "BAL",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 96,
-      "adds": 29385
-    },
-    {
-      "id": "13545",
-      "name": "Trey Smack",
-      "pos": "K",
-      "team": "GB",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 194,
-      "adds": 29104
+      "adds": 114216
     },
     {
       "id": "12520",
@@ -3963,40 +3897,40 @@
       "status": "Active",
       "depth": 4,
       "rank": 633,
-      "adds": 28740
+      "adds": 91200
     },
     {
-      "id": "10218",
-      "name": "Xavier Hutchinson",
-      "pos": "WR",
-      "team": "HOU",
+      "id": "12185",
+      "name": "Spencer Shrader",
+      "pos": "K",
+      "team": "IND",
       "injury": null,
       "status": "Active",
-      "depth": 2,
-      "rank": 679,
-      "adds": 23044
+      "depth": 1,
+      "rank": 355,
+      "adds": 82070
     },
     {
-      "id": "6783",
-      "name": "Jerry Jeudy",
-      "pos": "WR",
-      "team": "CLE",
+      "id": "5119",
+      "name": "Jason Sanders",
+      "pos": "K",
+      "team": "NYJ",
       "injury": null,
       "status": "Active",
-      "depth": 3,
-      "rank": 160,
-      "adds": 22608
+      "depth": 1,
+      "rank": 582,
+      "adds": 61880
     },
     {
-      "id": "4039",
-      "name": "Cooper Kupp",
-      "pos": "WR",
-      "team": "SEA",
+      "id": "5012",
+      "name": "Mark Andrews",
+      "pos": "TE",
+      "team": "BAL",
       "injury": null,
       "status": "Active",
-      "depth": 2,
-      "rank": 196,
-      "adds": 21894
+      "depth": 1,
+      "rank": 96,
+      "adds": 50022
     },
     {
       "id": "829",
@@ -4007,18 +3941,84 @@
       "status": "Active",
       "depth": 1,
       "rank": 657,
-      "adds": 20638
+      "adds": 48492
     },
     {
-      "id": "2747",
-      "name": "Jason Myers",
+      "id": "10218",
+      "name": "Xavier Hutchinson",
+      "pos": "WR",
+      "team": "HOU",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 679,
+      "adds": 45787
+    },
+    {
+      "id": "2307",
+      "name": "Marcus Mariota",
+      "pos": "QB",
+      "team": "WAS",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 508,
+      "adds": 42636
+    },
+    {
+      "id": "13545",
+      "name": "Trey Smack",
       "pos": "K",
-      "team": "SEA",
+      "team": "GB",
       "injury": null,
       "status": "Active",
       "depth": 1,
-      "rank": 124,
-      "adds": 18160
+      "rank": 194,
+      "adds": 37264
+    },
+    {
+      "id": "11648",
+      "name": "Kedon Slovis",
+      "pos": "QB",
+      "team": "ARI",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 591,
+      "adds": 35474
+    },
+    {
+      "id": "11762",
+      "name": "Anthony Gould",
+      "pos": "WR",
+      "team": "IND",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 573,
+      "adds": 33614
+    },
+    {
+      "id": "4177",
+      "name": "Mack Hollins",
+      "pos": "WR",
+      "team": "NE",
+      "injury": null,
+      "status": "Active",
+      "depth": 3,
+      "rank": 697,
+      "adds": 33306
+    },
+    {
+      "id": "4033",
+      "name": "David Njoku",
+      "pos": "TE",
+      "team": "LAC",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 131,
+      "adds": 22448
     }
   ]
 }
