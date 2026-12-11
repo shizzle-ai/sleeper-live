@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-10T18:48:48.536Z",
+  "generated_at": "2026-12-11T09:27:20.617Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -223,7 +223,7 @@
         "name": "Joe Burrow",
         "pos": "QB",
         "team": "CIN",
-        "injury": "Questionable",
+        "injury": null,
         "status": "Active",
         "depth": 1,
         "rank": 15
@@ -273,7 +273,7 @@
       "team": "PimpShizzle",
       "is_me": true,
       "matchup_id": 5,
-      "points": 0,
+      "points": 16.24,
       "starters": [
         {
           "id": "4046",
@@ -379,21 +379,21 @@
       "starters_points": [
         0,
         0,
+        9.7,
         0,
         0,
         0,
         0,
-        0,
-        0,
+        6.54,
         0,
         0
       ],
       "players_points": {
-        "1166": 0,
+        "1166": 6.54,
         "2020": 0,
         "4046": 0,
-        "4177": 0,
-        "4199": 0,
+        "4177": 3.4,
+        "4199": 9.7,
         "4217": 0,
         "6770": 0,
         "6803": 0,
@@ -1068,14 +1068,14 @@
       },
       "starters": [
         {
-          "id": "11292",
-          "name": "Tommy DeVito",
+          "id": "11566",
+          "name": "Jayden Daniels",
           "pos": "QB",
-          "team": "NE",
+          "team": "WAS",
           "injury": null,
           "status": "Active",
           "depth": 1,
-          "rank": 656
+          "rank": 20
         },
         {
           "id": "12492",
@@ -1180,6 +1180,16 @@
           "rank": 184
         },
         {
+          "id": "11292",
+          "name": "Tommy DeVito",
+          "pos": "QB",
+          "team": "NE",
+          "injury": null,
+          "status": "Active",
+          "depth": 1,
+          "rank": 656
+        },
+        {
           "id": "11435",
           "name": "Emanuel Wilson",
           "pos": "RB",
@@ -1188,16 +1198,6 @@
           "status": "Active",
           "depth": 2,
           "rank": 161
-        },
-        {
-          "id": "11566",
-          "name": "Jayden Daniels",
-          "pos": "QB",
-          "team": "WAS",
-          "injury": "Questionable",
-          "status": "Active",
-          "depth": 1,
-          "rank": 20
         },
         {
           "id": "12520",
@@ -1796,7 +1796,7 @@
           "name": "Brenton Strange",
           "pos": "TE",
           "team": "JAX",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": 1,
           "rank": 104
@@ -2032,16 +2032,6 @@
       },
       "starters": [
         {
-          "id": "11533",
-          "name": "Brandon Aubrey",
-          "pos": "K",
-          "team": "DAL",
-          "injury": null,
-          "status": "Active",
-          "depth": 1,
-          "rank": 91
-        },
-        {
           "id": "12501",
           "name": "Matthew Golden",
           "pos": "WR",
@@ -2052,6 +2042,16 @@
           "rank": 118
         },
         {
+          "id": "12518",
+          "name": "Tyler Warren",
+          "pos": "TE",
+          "team": "IND",
+          "injury": "Questionable",
+          "status": "Active",
+          "depth": 1,
+          "rank": 49
+        },
+        {
           "id": "12522",
           "name": "Cam Ward",
           "pos": "QB",
@@ -2060,6 +2060,16 @@
           "status": "Active",
           "depth": 1,
           "rank": 116
+        },
+        {
+          "id": "1264",
+          "name": "Justin Tucker",
+          "pos": "K",
+          "team": "KC",
+          "injury": null,
+          "status": "Active",
+          "depth": null,
+          "rank": 660
         },
         {
           "id": "13345",
@@ -2080,16 +2090,6 @@
           "status": "Active",
           "depth": 1,
           "rank": 4
-        },
-        {
-          "id": "5844",
-          "name": "T.J. Hockenson",
-          "pos": "TE",
-          "team": "MIN",
-          "injury": null,
-          "status": "Active",
-          "depth": 1,
-          "rank": 128
         },
         {
           "id": "5967",
@@ -2144,16 +2144,6 @@
           "rank": 30
         },
         {
-          "id": "12518",
-          "name": "Tyler Warren",
-          "pos": "TE",
-          "team": "IND",
-          "injury": "Questionable",
-          "status": "Active",
-          "depth": 1,
-          "rank": 49
-        },
-        {
           "id": "12527",
           "name": "Ashton Jeanty",
           "pos": "RB",
@@ -2162,6 +2152,16 @@
           "status": "Active",
           "depth": 1,
           "rank": 12
+        },
+        {
+          "id": "5844",
+          "name": "T.J. Hockenson",
+          "pos": "TE",
+          "team": "MIN",
+          "injury": null,
+          "status": "Active",
+          "depth": 1,
+          "rank": 128
         },
         {
           "id": "8134",
@@ -2751,7 +2751,7 @@
           "name": "Joe Burrow",
           "pos": "QB",
           "team": "CIN",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": 1,
           "rank": 15
@@ -2997,6 +2997,48 @@
   ],
   "recent_transactions": [
     {
+      "transaction_id": "1436902133369688064",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796946674247,
+      "adds": [
+        {
+          "player": {
+            "id": "1264",
+            "name": "Justin Tucker",
+            "pos": "K",
+            "team": "KC",
+            "injury": null,
+            "status": "Active",
+            "depth": null,
+            "rank": 660
+          },
+          "roster_id": 8,
+          "team": "Kingz of Paulys"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "id": "11533",
+            "name": "Brandon Aubrey",
+            "pos": "K",
+            "team": "DAL",
+            "injury": null,
+            "status": "Active",
+            "depth": 1,
+            "rank": 91
+          },
+          "roster_id": 8,
+          "team": "Kingz of Paulys"
+        }
+      ],
+      "roster_ids": [
+        8
+      ],
+      "waiver_bid": null
+    },
+    {
       "transaction_id": "1436781828500389888",
       "type": "free_agent",
       "status": "complete",
@@ -3107,7 +3149,7 @@
             "team": "NE",
             "injury": "IR",
             "status": "Inactive",
-            "depth": 6,
+            "depth": 5,
             "rank": 17
           },
           "roster_id": 9,
@@ -4062,6 +4104,16 @@
     ],
     "K": [
       {
+        "id": "11533",
+        "name": "Brandon Aubrey",
+        "pos": "K",
+        "team": "DAL",
+        "injury": null,
+        "status": "Active",
+        "depth": 1,
+        "rank": 91
+      },
+      {
         "id": "8259",
         "name": "Cameron Dicker",
         "pos": "K",
@@ -4130,16 +4182,6 @@
         "status": "Active",
         "depth": 1,
         "rank": 199
-      },
-      {
-        "id": "4195",
-        "name": "Jake Elliott",
-        "pos": "K",
-        "team": "PHI",
-        "injury": null,
-        "status": "Active",
-        "depth": 1,
-        "rank": 214
       }
     ],
     "DEF": [
@@ -4235,29 +4277,7 @@
       "status": "Inactive",
       "depth": 4,
       "rank": 151,
-      "adds": 234480
-    },
-    {
-      "id": "1264",
-      "name": "Justin Tucker",
-      "pos": "K",
-      "team": "KC",
-      "injury": null,
-      "status": "Active",
-      "depth": null,
-      "rank": 660,
-      "adds": 94542
-    },
-    {
-      "id": "11603",
-      "name": "AJ Barner",
-      "pos": "TE",
-      "team": "SEA",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 126,
-      "adds": 62340
+      "adds": 304184
     },
     {
       "id": "DET",
@@ -4268,7 +4288,18 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 53361
+      "adds": 61128
+    },
+    {
+      "id": "11603",
+      "name": "AJ Barner",
+      "pos": "TE",
+      "team": "SEA",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 126,
+      "adds": 57510
     },
     {
       "id": "12185",
@@ -4279,7 +4310,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 355,
-      "adds": 43184
+      "adds": 43844
     },
     {
       "id": "11762",
@@ -4290,40 +4321,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 573,
-      "adds": 43092
-    },
-    {
-      "id": "5119",
-      "name": "Jason Sanders",
-      "pos": "K",
-      "team": "NYJ",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 582,
-      "adds": 38470
-    },
-    {
-      "id": "10218",
-      "name": "Xavier Hutchinson",
-      "pos": "WR",
-      "team": "HOU",
-      "injury": null,
-      "status": "Active",
-      "depth": 3,
-      "rank": 679,
-      "adds": 38108
-    },
-    {
-      "id": "829",
-      "name": "Andy Dalton",
-      "pos": "QB",
-      "team": "ATL",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 657,
-      "adds": 33694
+      "adds": 39284
     },
     {
       "id": "2747",
@@ -4334,29 +4332,40 @@
       "status": "Active",
       "depth": 1,
       "rank": 124,
-      "adds": 24585
+      "adds": 38980
     },
     {
-      "id": "5012",
-      "name": "Mark Andrews",
-      "pos": "TE",
-      "team": "BAL",
+      "id": "5119",
+      "name": "Jason Sanders",
+      "pos": "K",
+      "team": "NYJ",
       "injury": null,
       "status": "Active",
       "depth": 1,
-      "rank": 96,
-      "adds": 18972
+      "rank": 582,
+      "adds": 34945
     },
     {
-      "id": "BAL",
-      "name": "Baltimore Ravens",
-      "pos": "DEF",
-      "team": "BAL",
+      "id": "10218",
+      "name": "Xavier Hutchinson",
+      "pos": "WR",
+      "team": "HOU",
       "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 15600
+      "status": "Active",
+      "depth": 3,
+      "rank": 679,
+      "adds": 30191
+    },
+    {
+      "id": "829",
+      "name": "Andy Dalton",
+      "pos": "QB",
+      "team": "ATL",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 657,
+      "adds": 23632
     },
     {
       "id": "11643",
@@ -4367,7 +4376,40 @@
       "status": "Active",
       "depth": 2,
       "rank": 174,
-      "adds": 13754
+      "adds": 20966
+    },
+    {
+      "id": "5012",
+      "name": "Mark Andrews",
+      "pos": "TE",
+      "team": "BAL",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 96,
+      "adds": 18279
+    },
+    {
+      "id": "BAL",
+      "name": "Baltimore Ravens",
+      "pos": "DEF",
+      "team": "BAL",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 16923
+    },
+    {
+      "id": "11637",
+      "name": "Keon Coleman",
+      "pos": "WR",
+      "team": "BUF",
+      "injury": null,
+      "status": "Active",
+      "depth": 3,
+      "rank": 206,
+      "adds": 15993
     },
     {
       "id": "12502",
@@ -4378,18 +4420,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 153,
-      "adds": 13580
-    },
-    {
-      "id": "12787",
-      "name": "Josh Williams",
-      "pos": "RB",
-      "team": "TB",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 655,
-      "adds": 13077
+      "adds": 15904
     }
   ]
 }
