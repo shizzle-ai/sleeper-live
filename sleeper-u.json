@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-12T02:42:43.818Z",
+  "generated_at": "2026-12-12T17:21:06.379Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -3772,7 +3772,7 @@
         "name": "Seth McGowan",
         "pos": "RB",
         "team": "IND",
-        "injury": "Questionable",
+        "injury": "Out",
         "status": "Active",
         "depth": 2,
         "rank": 375
@@ -4277,18 +4277,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 690,
-      "adds": 268824
-    },
-    {
-      "id": "8205",
-      "name": "Isiah Pacheco",
-      "pos": "RB",
-      "team": "DET",
-      "injury": "IR",
-      "status": "Inactive",
-      "depth": 4,
-      "rank": 151,
-      "adds": 138064
+      "adds": 504048
     },
     {
       "id": "11643",
@@ -4299,7 +4288,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 174,
-      "adds": 62256
+      "adds": 58402
+    },
+    {
+      "id": "8205",
+      "name": "Isiah Pacheco",
+      "pos": "RB",
+      "team": "DET",
+      "injury": "IR",
+      "status": "Inactive",
+      "depth": 4,
+      "rank": 151,
+      "adds": 55888
     },
     {
       "id": "11603",
@@ -4310,29 +4310,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 126,
-      "adds": 26298
-    },
-    {
-      "id": "DET",
-      "name": "Detroit Lions",
-      "pos": "DEF",
-      "team": "DET",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 22509
-    },
-    {
-      "id": "11762",
-      "name": "Anthony Gould",
-      "pos": "WR",
-      "team": "IND",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 573,
-      "adds": 19845
+      "adds": 17862
     },
     {
       "id": "10218",
@@ -4343,7 +4321,29 @@
       "status": "Active",
       "depth": 3,
       "rank": 679,
-      "adds": 17759
+      "adds": 17374
+    },
+    {
+      "id": "11762",
+      "name": "Anthony Gould",
+      "pos": "WR",
+      "team": "IND",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 573,
+      "adds": 14980
+    },
+    {
+      "id": "DET",
+      "name": "Detroit Lions",
+      "pos": "DEF",
+      "team": "DET",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 14364
     },
     {
       "id": "12185",
@@ -4354,18 +4354,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 355,
-      "adds": 14398
-    },
-    {
-      "id": "2747",
-      "name": "Jason Myers",
-      "pos": "K",
-      "team": "SEA",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 124,
-      "adds": 12975
+      "adds": 9474
     },
     {
       "id": "5119",
@@ -4376,7 +4365,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 582,
-      "adds": 12795
+      "adds": 8770
     },
     {
       "id": "5012",
@@ -4387,51 +4376,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 96,
-      "adds": 9135
+      "adds": 8433
     },
     {
-      "id": "11637",
-      "name": "Keon Coleman",
-      "pos": "WR",
-      "team": "BUF",
-      "injury": null,
-      "status": "Active",
-      "depth": 3,
-      "rank": 206,
-      "adds": 8280
-    },
-    {
-      "id": "13405",
-      "name": "Kaytron Allen",
-      "pos": "RB",
-      "team": "MIA",
-      "injury": null,
-      "status": "Active",
-      "depth": 3,
-      "rank": 157,
-      "adds": 7254
-    },
-    {
-      "id": "829",
-      "name": "Andy Dalton",
-      "pos": "QB",
-      "team": "ATL",
+      "id": "2747",
+      "name": "Jason Myers",
+      "pos": "K",
+      "team": "SEA",
       "injury": null,
       "status": "Active",
       "depth": 1,
-      "rank": 657,
-      "adds": 7164
-    },
-    {
-      "id": "12502",
-      "name": "Gunnar Helm",
-      "pos": "TE",
-      "team": "TEN",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 153,
-      "adds": 7147
+      "rank": 124,
+      "adds": 8345
     },
     {
       "id": "12499",
@@ -4442,18 +4398,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 185,
-      "adds": 6532
+      "adds": 7404
     },
     {
-      "id": "BAL",
-      "name": "Baltimore Ravens",
-      "pos": "DEF",
-      "team": "BAL",
+      "id": "13405",
+      "name": "Kaytron Allen",
+      "pos": "RB",
+      "team": "MIA",
       "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 6321
+      "status": "Active",
+      "depth": 3,
+      "rank": 157,
+      "adds": 5808
     },
     {
       "id": "2359",
@@ -4464,7 +4420,73 @@
       "status": "Active",
       "depth": 3,
       "rank": 599,
-      "adds": 6204
+      "adds": 5655
+    },
+    {
+      "id": "12502",
+      "name": "Gunnar Helm",
+      "pos": "TE",
+      "team": "TEN",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 153,
+      "adds": 5299
+    },
+    {
+      "id": "12571",
+      "name": "Mike Green",
+      "pos": "DL",
+      "team": "BAL",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 501,
+      "adds": 5175
+    },
+    {
+      "id": "11637",
+      "name": "Keon Coleman",
+      "pos": "WR",
+      "team": "BUF",
+      "injury": null,
+      "status": "Active",
+      "depth": 3,
+      "rank": 206,
+      "adds": 5094
+    },
+    {
+      "id": "829",
+      "name": "Andy Dalton",
+      "pos": "QB",
+      "team": "ATL",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 657,
+      "adds": 4964
+    },
+    {
+      "id": "BAL",
+      "name": "Baltimore Ravens",
+      "pos": "DEF",
+      "team": "BAL",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 4389
+    },
+    {
+      "id": "13411",
+      "name": "Zavion Thomas",
+      "pos": "WR",
+      "team": "CHI",
+      "injury": null,
+      "status": "Active",
+      "depth": 4,
+      "rank": 364,
+      "adds": 4059
     }
   ]
 }
