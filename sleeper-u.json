@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-15T07:33:45.025Z",
+  "generated_at": "2026-12-16T03:07:02.540Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -965,7 +965,7 @@
           "team": "GB",
           "injury": "Out",
           "status": "Active",
-          "depth": 1,
+          "depth": 3,
           "rank": 65
         },
         {
@@ -1249,7 +1249,7 @@
           "team": "TEN",
           "injury": "IR",
           "status": "Inactive",
-          "depth": 7,
+          "depth": 5,
           "rank": 105
         }
       ],
@@ -1562,16 +1562,6 @@
           "rank": 209
         },
         {
-          "id": "12545",
-          "name": "Tyler Shough",
-          "pos": "QB",
-          "team": "NO",
-          "injury": "Out",
-          "status": "Active",
-          "depth": 3,
-          "rank": 88
-        },
-        {
           "id": "5001",
           "name": "Dalton Schultz",
           "pos": "TE",
@@ -1602,6 +1592,16 @@
           "rank": 34
         },
         {
+          "id": "8161",
+          "name": "Malik Willis",
+          "pos": "QB",
+          "team": "MIA",
+          "injury": "IR",
+          "status": "Inactive",
+          "depth": 2,
+          "rank": 122
+        },
+        {
           "id": "CIN",
           "name": "Cincinnati Bengals",
           "pos": "DEF",
@@ -1620,18 +1620,18 @@
           "team": "NE",
           "injury": "Out",
           "status": "Active",
-          "depth": 3,
+          "depth": 2,
           "rank": 11
         },
         {
-          "id": "8161",
-          "name": "Malik Willis",
+          "id": "12545",
+          "name": "Tyler Shough",
           "pos": "QB",
-          "team": "MIA",
-          "injury": "IR",
-          "status": "Inactive",
-          "depth": 2,
-          "rank": 122
+          "team": "NO",
+          "injury": "Out",
+          "status": "Active",
+          "depth": 3,
+          "rank": 88
         }
       ],
       "taxi": [],
@@ -2404,7 +2404,7 @@
           "team": "HOU",
           "injury": "IR",
           "status": "Inactive",
-          "depth": 4,
+          "depth": 3,
           "rank": 42
         }
       ],
@@ -3105,7 +3105,7 @@
         "team": "NYJ",
         "injury": null,
         "status": "Active",
-        "depth": 3,
+        "depth": 2,
         "rank": 398
       }
     ],
@@ -3177,7 +3177,7 @@
         "team": "LAC",
         "injury": "Out",
         "status": "Active",
-        "depth": 6,
+        "depth": 7,
         "rank": 141
       },
       {
@@ -3187,7 +3187,7 @@
         "team": "PHI",
         "injury": null,
         "status": "Active",
-        "depth": 4,
+        "depth": 3,
         "rank": 147
       },
       {
@@ -3367,7 +3367,7 @@
         "name": "Rashid Shaheed",
         "pos": "WR",
         "team": "SEA",
-        "injury": null,
+        "injury": "Questionable",
         "status": "Active",
         "depth": 3,
         "rank": 150
@@ -3802,6 +3802,17 @@
   },
   "trending_unrostered_adds": [
     {
+      "id": "9506",
+      "name": "Sean Tucker",
+      "pos": "RB",
+      "team": "TB",
+      "injury": null,
+      "status": "Active",
+      "depth": 3,
+      "rank": 155,
+      "adds": 1896138
+    },
+    {
       "id": "12472",
       "name": "Raheim Sanders",
       "pos": "RB",
@@ -3810,7 +3821,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 690,
-      "adds": 422304
+      "adds": 1103976
     },
     {
       "id": "13317",
@@ -3821,18 +3832,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 196,
-      "adds": 155856
+      "adds": 581856
     },
     {
-      "id": "8205",
-      "name": "Isiah Pacheco",
+      "id": "12787",
+      "name": "Josh Williams",
       "pos": "RB",
-      "team": "DET",
+      "team": "TB",
       "injury": null,
       "status": "Active",
-      "depth": 4,
-      "rank": 151,
-      "adds": 114248
+      "depth": 2,
+      "rank": 655,
+      "adds": 511011
     },
     {
       "id": "7694",
@@ -3843,18 +3854,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 597,
-      "adds": 96900
-    },
-    {
-      "id": "9754",
-      "name": "Quentin Johnston",
-      "pos": "WR",
-      "team": "LAC",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 104,
-      "adds": 96607
+      "adds": 361444
     },
     {
       "id": "5119",
@@ -3865,7 +3865,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 582,
-      "adds": 82765
+      "adds": 343305
+    },
+    {
+      "id": "9754",
+      "name": "Quentin Johnston",
+      "pos": "WR",
+      "team": "LAC",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 104,
+      "adds": 318178
     },
     {
       "id": "WAS",
@@ -3876,18 +3887,18 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 30359
+      "adds": 306453
     },
     {
-      "id": "2359",
-      "name": "Ameer Abdullah",
+      "id": "8205",
+      "name": "Isiah Pacheco",
       "pos": "RB",
-      "team": "JAX",
+      "team": "DET",
       "injury": null,
       "status": "Active",
-      "depth": 2,
-      "rank": 599,
-      "adds": 29685
+      "depth": 4,
+      "rank": 151,
+      "adds": 180432
     },
     {
       "id": "4144",
@@ -3896,31 +3907,9 @@
       "team": "GB",
       "injury": null,
       "status": "Active",
-      "depth": 2,
-      "rank": 695,
-      "adds": 26817
-    },
-    {
-      "id": "12502",
-      "name": "Gunnar Helm",
-      "pos": "TE",
-      "team": "TEN",
-      "injury": null,
-      "status": "Active",
       "depth": 1,
-      "rank": 153,
-      "adds": 26285
-    },
-    {
-      "id": "11762",
-      "name": "Anthony Gould",
-      "pos": "WR",
-      "team": "IND",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 573,
-      "adds": 13398
+      "rank": 695,
+      "adds": 122906
     },
     {
       "id": "NYJ",
@@ -3931,18 +3920,18 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 12624
+      "adds": 72792
     },
     {
-      "id": "PIT",
-      "name": "Pittsburgh Steelers",
-      "pos": "DEF",
-      "team": "PIT",
+      "id": "12502",
+      "name": "Gunnar Helm",
+      "pos": "TE",
+      "team": "TEN",
       "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 8781
+      "status": "Active",
+      "depth": 1,
+      "rank": 153,
+      "adds": 54075
     },
     {
       "id": "6865",
@@ -3953,7 +3942,29 @@
       "status": "Active",
       "depth": 2,
       "rank": 136,
-      "adds": 7560
+      "adds": 51546
+    },
+    {
+      "id": "11762",
+      "name": "Anthony Gould",
+      "pos": "WR",
+      "team": "IND",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 573,
+      "adds": 46081
+    },
+    {
+      "id": "12500",
+      "name": "Quinn Ewers",
+      "pos": "QB",
+      "team": "JAX",
+      "injury": null,
+      "status": "Active",
+      "depth": 3,
+      "rank": 532,
+      "adds": 36144
     },
     {
       "id": "11533",
@@ -3964,18 +3975,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 91,
-      "adds": 6734
-    },
-    {
-      "id": "11583",
-      "name": "Jonathon Brooks",
-      "pos": "RB",
-      "team": "CAR",
-      "injury": "Questionable",
-      "status": "Active",
-      "depth": 2,
-      "rank": 88,
-      "adds": 6342
+      "adds": 35413
     },
     {
       "id": "NYG",
@@ -3986,18 +3986,18 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 5632
+      "adds": 35360
     },
     {
-      "id": "NE",
-      "name": "New England Patriots",
+      "id": "PIT",
+      "name": "Pittsburgh Steelers",
       "pos": "DEF",
-      "team": "NE",
+      "team": "PIT",
       "injury": null,
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 5383
+      "adds": 34473
     },
     {
       "id": "NO",
@@ -4008,18 +4008,18 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 4915
+      "adds": 26025
     },
     {
-      "id": "9479",
-      "name": "Darnell Washington",
-      "pos": "TE",
-      "team": "PIT",
+      "id": "BAL",
+      "name": "Baltimore Ravens",
+      "pos": "DEF",
+      "team": "BAL",
       "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 471,
-      "adds": 4730
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 21939
     }
   ]
 }
