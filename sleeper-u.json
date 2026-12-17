@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-17T15:20:52.495Z",
+  "generated_at": "2026-12-17T19:48:26.304Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -1334,7 +1334,7 @@
           "name": "Christian Watson",
           "pos": "WR",
           "team": "GB",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 2,
           "rank": 64
@@ -3922,7 +3922,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 289527
+      "adds": 207837
     },
     {
       "id": "12472",
@@ -3933,7 +3933,7 @@
       "status": "Active",
       "depth": 3,
       "rank": 690,
-      "adds": 254152
+      "adds": 169904
     },
     {
       "id": "5119",
@@ -3944,7 +3944,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 582,
-      "adds": 209565
+      "adds": 166130
     },
     {
       "id": "7694",
@@ -3955,7 +3955,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 597,
-      "adds": 136356
+      "adds": 108012
     },
     {
       "id": "4144",
@@ -3966,7 +3966,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 695,
-      "adds": 68425
+      "adds": 51478
     },
     {
       "id": "8205",
@@ -3977,7 +3977,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 151,
-      "adds": 68192
+      "adds": 51160
     },
     {
       "id": "NYJ",
@@ -3988,29 +3988,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 56014
-    },
-    {
-      "id": "12500",
-      "name": "Quinn Ewers",
-      "pos": "QB",
-      "team": "JAX",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 532,
-      "adds": 35001
-    },
-    {
-      "id": "NYG",
-      "name": "New York Giants",
-      "pos": "DEF",
-      "team": "NYG",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 32972
+      "adds": 39310
     },
     {
       "id": "11648",
@@ -4021,7 +3999,29 @@
       "status": "Active",
       "depth": 1,
       "rank": 591,
-      "adds": 28572
+      "adds": 31760
+    },
+    {
+      "id": "12500",
+      "name": "Quinn Ewers",
+      "pos": "QB",
+      "team": "JAX",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 532,
+      "adds": 28647
+    },
+    {
+      "id": "NYG",
+      "name": "New York Giants",
+      "pos": "DEF",
+      "team": "NYG",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 25208
     },
     {
       "id": "11762",
@@ -4032,18 +4032,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 573,
-      "adds": 27384
-    },
-    {
-      "id": "NO",
-      "name": "New Orleans Saints",
-      "pos": "DEF",
-      "team": "NO",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 26145
+      "adds": 22848
     },
     {
       "id": "11533",
@@ -4054,29 +4043,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 91,
-      "adds": 25711
-    },
-    {
-      "id": "PIT",
-      "name": "Pittsburgh Steelers",
-      "pos": "DEF",
-      "team": "PIT",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 25059
-    },
-    {
-      "id": "6865",
-      "name": "Colby Parkinson",
-      "pos": "TE",
-      "team": "LAR",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 136,
-      "adds": 23568
+      "adds": 19824
     },
     {
       "id": "12185",
@@ -4087,7 +4054,40 @@
       "status": "Active",
       "depth": 1,
       "rank": 355,
-      "adds": 22186
+      "adds": 19650
+    },
+    {
+      "id": "6865",
+      "name": "Colby Parkinson",
+      "pos": "TE",
+      "team": "LAR",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 136,
+      "adds": 19152
+    },
+    {
+      "id": "NO",
+      "name": "New Orleans Saints",
+      "pos": "DEF",
+      "team": "NO",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 18220
+    },
+    {
+      "id": "PIT",
+      "name": "Pittsburgh Steelers",
+      "pos": "DEF",
+      "team": "PIT",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 17766
     },
     {
       "id": "1433",
@@ -4098,7 +4098,29 @@
       "status": "Active",
       "depth": 1,
       "rank": 674,
-      "adds": 21768
+      "adds": 17576
+    },
+    {
+      "id": "3678",
+      "name": "Wil Lutz",
+      "pos": "K",
+      "team": "DEN",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 177,
+      "adds": 10145
+    },
+    {
+      "id": "3155",
+      "name": "Laquon Treadwell",
+      "pos": "WR",
+      "team": "IND",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 674,
+      "adds": 9895
     },
     {
       "id": "12502",
@@ -4109,29 +4131,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 153,
-      "adds": 14833
-    },
-    {
-      "id": "BAL",
-      "name": "Baltimore Ravens",
-      "pos": "DEF",
-      "team": "BAL",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 13740
-    },
-    {
-      "id": "8110",
-      "name": "Jake Ferguson",
-      "pos": "TE",
-      "team": "DAL",
-      "injury": "Questionable",
-      "status": "Active",
-      "depth": 1,
-      "rank": 97,
-      "adds": 13065
+      "adds": 9849
     }
   ]
 }
