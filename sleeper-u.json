@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-16T22:11:42.354Z",
+  "generated_at": "2026-12-17T02:21:52.993Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -111,7 +111,7 @@
         "name": "Konata Mumpfield",
         "pos": "WR",
         "team": "LAR",
-        "injury": null,
+        "injury": "Questionable",
         "status": "Active",
         "depth": 1,
         "rank": 678
@@ -320,7 +320,7 @@
           "name": "Konata Mumpfield",
           "pos": "WR",
           "team": "LAR",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 1,
           "rank": 678
@@ -898,16 +898,6 @@
           "rank": 224
         },
         {
-          "id": "12474",
-          "name": "Woody Marks",
-          "pos": "RB",
-          "team": "HOU",
-          "injury": null,
-          "status": "Active",
-          "depth": 1,
-          "rank": 105
-        },
-        {
           "id": "12507",
           "name": "Omarion Hampton",
           "pos": "RB",
@@ -918,11 +908,21 @@
           "rank": 12
         },
         {
+          "id": "12512",
+          "name": "Quinshon Judkins",
+          "pos": "RB",
+          "team": "CLE",
+          "injury": "Questionable",
+          "status": "Active",
+          "depth": 5,
+          "rank": 45
+        },
+        {
           "id": "1945",
           "name": "Chris Boswell",
           "pos": "K",
           "team": "PIT",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 1,
           "rank": 151
@@ -958,21 +958,21 @@
           "rank": 23
         },
         {
-          "id": "9484",
-          "name": "Tucker Kraft",
+          "id": "8111",
+          "name": "Cade Otton",
           "pos": "TE",
-          "team": "GB",
-          "injury": "IR",
-          "status": "Inactive",
-          "depth": 3,
-          "rank": 65
+          "team": "TB",
+          "injury": null,
+          "status": "Active",
+          "depth": 1,
+          "rank": 148
         },
         {
           "id": "9502",
           "name": "Tank Dell",
           "pos": "WR",
           "team": "HOU",
-          "injury": "IR",
+          "injury": "Questionable",
           "status": "Active",
           "depth": 4,
           "rank": 187
@@ -1000,14 +1000,14 @@
           "rank": 122
         },
         {
-          "id": "12512",
-          "name": "Quinshon Judkins",
+          "id": "12474",
+          "name": "Woody Marks",
           "pos": "RB",
-          "team": "CLE",
-          "injury": "Questionable",
+          "team": "HOU",
+          "injury": null,
           "status": "Active",
-          "depth": 5,
-          "rank": 45
+          "depth": 1,
+          "rank": 105
         },
         {
           "id": "4663",
@@ -1030,16 +1030,6 @@
           "rank": 72
         },
         {
-          "id": "8111",
-          "name": "Cade Otton",
-          "pos": "TE",
-          "team": "TB",
-          "injury": null,
-          "status": "Active",
-          "depth": 1,
-          "rank": 148
-        },
-        {
           "id": "96",
           "name": "Aaron Rodgers",
           "pos": "QB",
@@ -1050,7 +1040,18 @@
           "rank": 186
         }
       ],
-      "reserve": [],
+      "reserve": [
+        {
+          "id": "9484",
+          "name": "Tucker Kraft",
+          "pos": "TE",
+          "team": "GB",
+          "injury": "IR",
+          "status": "Inactive",
+          "depth": 3,
+          "rank": 65
+        }
+      ],
       "taxi": [],
       "waiver_position": 5,
       "faab_used": 0
@@ -1248,7 +1249,7 @@
           "team": "TEN",
           "injury": "IR",
           "status": "Inactive",
-          "depth": 5,
+          "depth": 7,
           "rank": 105
         }
       ],
@@ -1273,7 +1274,7 @@
           "name": "Xavier Hutchinson",
           "pos": "WR",
           "team": "HOU",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 3,
           "rank": 679
@@ -1293,7 +1294,7 @@
           "name": "Brock Bowers",
           "pos": "TE",
           "team": "LV",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 1,
           "rank": 19
@@ -1684,7 +1685,7 @@
           "name": "CeeDee Lamb",
           "pos": "WR",
           "team": "DAL",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": 1,
           "rank": 10
@@ -2068,7 +2069,7 @@
           "team": "KC",
           "injury": null,
           "status": "Active",
-          "depth": null,
+          "depth": 2,
           "rank": 660
         },
         {
@@ -2329,7 +2330,7 @@
           "name": "Adonai Mitchell",
           "pos": "WR",
           "team": "NYJ",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 2,
           "rank": 162
@@ -2628,7 +2629,7 @@
           "name": "Konata Mumpfield",
           "pos": "WR",
           "team": "LAR",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 1,
           "rank": 678
@@ -2965,7 +2966,7 @@
           "team": "WAS",
           "injury": "Questionable",
           "status": "Active",
-          "depth": 8,
+          "depth": 11,
           "rank": 156
         },
         {
@@ -3468,7 +3469,7 @@
         "name": "Rashid Shaheed",
         "pos": "WR",
         "team": "SEA",
-        "injury": "Questionable",
+        "injury": null,
         "status": "Active",
         "depth": 3,
         "rank": 150
@@ -3488,7 +3489,7 @@
         "name": "Kayshon Boutte",
         "pos": "WR",
         "team": "HOU",
-        "injury": "Questionable",
+        "injury": null,
         "status": "Active",
         "depth": 6,
         "rank": 164
@@ -3508,7 +3509,7 @@
         "name": "Jalen Nailor",
         "pos": "WR",
         "team": "LV",
-        "injury": null,
+        "injury": "Questionable",
         "status": "Active",
         "depth": 3,
         "rank": 171
@@ -3921,7 +3922,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 690,
-      "adds": 988128
+      "adds": 845696
     },
     {
       "id": "WAS",
@@ -3932,7 +3933,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 500115
+      "adds": 499226
     },
     {
       "id": "5119",
@@ -3943,7 +3944,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 582,
-      "adds": 402740
+      "adds": 386130
     },
     {
       "id": "7694",
@@ -3954,7 +3955,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 597,
-      "adds": 374960
+      "adds": 331888
     },
     {
       "id": "4144",
@@ -3965,7 +3966,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 695,
-      "adds": 183813
+      "adds": 164206
     },
     {
       "id": "8205",
@@ -3976,7 +3977,7 @@
       "status": "Active",
       "depth": 4,
       "rank": 151,
-      "adds": 161400
+      "adds": 147008
     },
     {
       "id": "NYJ",
@@ -3987,7 +3988,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 114232
+      "adds": 109314
     },
     {
       "id": "12500",
@@ -3998,7 +3999,7 @@
       "status": "Active",
       "depth": 3,
       "rank": 532,
-      "adds": 70938
+      "adds": 69786
     },
     {
       "id": "11762",
@@ -4009,7 +4010,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 573,
-      "adds": 59339
+      "adds": 54747
     },
     {
       "id": "NO",
@@ -4020,18 +4021,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 57300
-    },
-    {
-      "id": "11533",
-      "name": "Brandon Aubrey",
-      "pos": "K",
-      "team": "DAL",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 91,
-      "adds": 49231
+      "adds": 54110
     },
     {
       "id": "NYG",
@@ -4042,7 +4032,18 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 47536
+      "adds": 49196
+    },
+    {
+      "id": "11533",
+      "name": "Brandon Aubrey",
+      "pos": "K",
+      "team": "DAL",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 91,
+      "adds": 47495
     },
     {
       "id": "PIT",
@@ -4053,7 +4054,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 46080
+      "adds": 44709
     },
     {
       "id": "12502",
@@ -4064,7 +4065,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 153,
-      "adds": 43596
+      "adds": 38388
     },
     {
       "id": "6865",
@@ -4075,18 +4076,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 136,
-      "adds": 39570
-    },
-    {
-      "id": "BAL",
-      "name": "Baltimore Ravens",
-      "pos": "DEF",
-      "team": "BAL",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 31008
+      "adds": 37980
     },
     {
       "id": "1433",
@@ -4097,7 +4087,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 674,
-      "adds": 29360
+      "adds": 30832
+    },
+    {
+      "id": "BAL",
+      "name": "Baltimore Ravens",
+      "pos": "DEF",
+      "team": "BAL",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 29586
     },
     {
       "id": "12185",
@@ -4108,7 +4109,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 355,
-      "adds": 26766
+      "adds": 29040
     },
     {
       "id": "13424",
@@ -4119,7 +4120,7 @@
       "status": "Active",
       "depth": 4,
       "rank": 375,
-      "adds": 25400
+      "adds": 23720
     },
     {
       "id": "8110",
@@ -4130,7 +4131,7 @@
       "status": "Active",
       "depth": 4,
       "rank": 97,
-      "adds": 24550
+      "adds": 23500
     }
   ]
 }
