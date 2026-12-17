@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-17T02:21:52.993Z",
+  "generated_at": "2026-12-17T08:37:11.515Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -3914,17 +3914,6 @@
   },
   "trending_unrostered_adds": [
     {
-      "id": "12472",
-      "name": "Raheim Sanders",
-      "pos": "RB",
-      "team": "CLE",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 690,
-      "adds": 845696
-    },
-    {
       "id": "WAS",
       "name": "Washington Commanders",
       "pos": "DEF",
@@ -3933,7 +3922,18 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 499226
+      "adds": 401947
+    },
+    {
+      "id": "12472",
+      "name": "Raheim Sanders",
+      "pos": "RB",
+      "team": "CLE",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 690,
+      "adds": 356056
     },
     {
       "id": "5119",
@@ -3944,7 +3944,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 582,
-      "adds": 386130
+      "adds": 277090
     },
     {
       "id": "7694",
@@ -3955,7 +3955,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 597,
-      "adds": 331888
+      "adds": 182228
     },
     {
       "id": "4144",
@@ -3966,7 +3966,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 695,
-      "adds": 164206
+      "adds": 90237
     },
     {
       "id": "8205",
@@ -3977,7 +3977,7 @@
       "status": "Active",
       "depth": 4,
       "rank": 151,
-      "adds": 147008
+      "adds": 89352
     },
     {
       "id": "NYJ",
@@ -3988,7 +3988,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 109314
+      "adds": 80734
     },
     {
       "id": "12500",
@@ -3999,29 +3999,7 @@
       "status": "Active",
       "depth": 3,
       "rank": 532,
-      "adds": 69786
-    },
-    {
-      "id": "11762",
-      "name": "Anthony Gould",
-      "pos": "WR",
-      "team": "IND",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 573,
-      "adds": 54747
-    },
-    {
-      "id": "NO",
-      "name": "New Orleans Saints",
-      "pos": "DEF",
-      "team": "NO",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 54110
+      "adds": 43866
     },
     {
       "id": "NYG",
@@ -4032,7 +4010,18 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 49196
+      "adds": 42040
+    },
+    {
+      "id": "NO",
+      "name": "New Orleans Saints",
+      "pos": "DEF",
+      "team": "NO",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 36765
     },
     {
       "id": "11533",
@@ -4043,7 +4032,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 91,
-      "adds": 47495
+      "adds": 35154
     },
     {
       "id": "PIT",
@@ -4054,18 +4043,18 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 44709
+      "adds": 34311
     },
     {
-      "id": "12502",
-      "name": "Gunnar Helm",
-      "pos": "TE",
-      "team": "TEN",
+      "id": "11762",
+      "name": "Anthony Gould",
+      "pos": "WR",
+      "team": "IND",
       "injury": null,
       "status": "Active",
-      "depth": 1,
-      "rank": 153,
-      "adds": 38388
+      "depth": 2,
+      "rank": 573,
+      "adds": 32970
     },
     {
       "id": "6865",
@@ -4076,7 +4065,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 136,
-      "adds": 37980
+      "adds": 28638
     },
     {
       "id": "1433",
@@ -4087,18 +4076,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 674,
-      "adds": 30832
-    },
-    {
-      "id": "BAL",
-      "name": "Baltimore Ravens",
-      "pos": "DEF",
-      "team": "BAL",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 29586
+      "adds": 26992
     },
     {
       "id": "12185",
@@ -4109,18 +4087,40 @@
       "status": "Active",
       "depth": 1,
       "rank": 355,
-      "adds": 29040
+      "adds": 26342
     },
     {
-      "id": "13424",
-      "name": "Seth McGowan",
-      "pos": "RB",
-      "team": "IND",
-      "injury": "Questionable",
+      "id": "11648",
+      "name": "Kedon Slovis",
+      "pos": "QB",
+      "team": "ARI",
+      "injury": null,
       "status": "Active",
-      "depth": 4,
-      "rank": 375,
-      "adds": 23720
+      "depth": 1,
+      "rank": 591,
+      "adds": 24206
+    },
+    {
+      "id": "BAL",
+      "name": "Baltimore Ravens",
+      "pos": "DEF",
+      "team": "BAL",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 21510
+    },
+    {
+      "id": "12502",
+      "name": "Gunnar Helm",
+      "pos": "TE",
+      "team": "TEN",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 153,
+      "adds": 20867
     },
     {
       "id": "8110",
@@ -4131,7 +4131,7 @@
       "status": "Active",
       "depth": 4,
       "rank": 97,
-      "adds": 23500
+      "adds": 18225
     }
   ]
 }
