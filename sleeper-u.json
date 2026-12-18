@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-18T19:33:48.639Z",
+  "generated_at": "2026-12-18T23:01:11.353Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -215,7 +215,7 @@
         "team": "TB",
         "injury": null,
         "status": "Active",
-        "depth": 3,
+        "depth": 2,
         "rank": 655
       },
       {
@@ -247,7 +247,7 @@
         "team": "TB",
         "injury": "Out",
         "status": "Active",
-        "depth": 2,
+        "depth": 5,
         "rank": 32
       },
       {
@@ -257,7 +257,7 @@
         "team": "TB",
         "injury": "IR",
         "status": "Inactive",
-        "depth": 5,
+        "depth": 4,
         "rank": 86
       }
     ],
@@ -843,7 +843,7 @@
           "name": "Jahmyr Gibbs",
           "pos": "RB",
           "team": "DET",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": 1,
           "rank": 1
@@ -972,7 +972,7 @@
           "name": "Tank Dell",
           "pos": "WR",
           "team": "HOU",
-          "injury": "Questionable",
+          "injury": "IR",
           "status": "Active",
           "depth": 4,
           "rank": 187
@@ -1006,7 +1006,7 @@
           "team": "CLE",
           "injury": "Out",
           "status": "Active",
-          "depth": 3,
+          "depth": 5,
           "rank": 45
         },
         {
@@ -1274,7 +1274,7 @@
           "name": "Xavier Hutchinson",
           "pos": "WR",
           "team": "HOU",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": 3,
           "rank": 679
@@ -1294,7 +1294,7 @@
           "name": "Brock Bowers",
           "pos": "TE",
           "team": "LV",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": 1,
           "rank": 19
@@ -1504,7 +1504,7 @@
           "name": "Josh Jacobs",
           "pos": "RB",
           "team": "GB",
-          "injury": "Questionable",
+          "injury": "NA",
           "status": "Active",
           "depth": 1,
           "rank": 20
@@ -1707,7 +1707,7 @@
           "team": "JAX",
           "injury": "Out",
           "status": "Active",
-          "depth": 1,
+          "depth": 2,
           "rank": 42
         },
         {
@@ -1769,7 +1769,7 @@
           "team": "JAX",
           "injury": null,
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 532
         },
         {
@@ -2228,7 +2228,7 @@
           "name": "Harold Fannin Jr.",
           "pos": "TE",
           "team": "CLE",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": 1,
           "rank": 63
@@ -2350,7 +2350,7 @@
           "name": "Sione Vaki",
           "pos": "RB",
           "team": "DET",
-          "injury": "Questionable",
+          "injury": "Out",
           "status": "Active",
           "depth": 3,
           "rank": 527
@@ -2733,7 +2733,7 @@
           "team": "TB",
           "injury": null,
           "status": "Active",
-          "depth": 3,
+          "depth": 2,
           "rank": 655
         },
         {
@@ -2765,7 +2765,7 @@
           "team": "TB",
           "injury": "Out",
           "status": "Active",
-          "depth": 2,
+          "depth": 5,
           "rank": 32
         },
         {
@@ -2775,7 +2775,7 @@
           "team": "TB",
           "injury": "IR",
           "status": "Inactive",
-          "depth": 5,
+          "depth": 4,
           "rank": 86
         }
       ],
@@ -3017,7 +3017,7 @@
             "team": "JAX",
             "injury": null,
             "status": "Active",
-            "depth": 2,
+            "depth": 1,
             "rank": 532
           },
           "roster_id": 6,
@@ -3086,7 +3086,7 @@
             "team": "TB",
             "injury": null,
             "status": "Active",
-            "depth": 3,
+            "depth": 2,
             "rank": 655
           },
           "roster_id": 11,
@@ -3376,7 +3376,7 @@
         "name": "Isiah Pacheco",
         "pos": "RB",
         "team": "DET",
-        "injury": "Questionable",
+        "injury": "Out",
         "status": "Active",
         "depth": 2,
         "rank": 151
@@ -3568,7 +3568,7 @@
         "name": "Jalen Nailor",
         "pos": "WR",
         "team": "LV",
-        "injury": "Questionable",
+        "injury": null,
         "status": "Active",
         "depth": 3,
         "rank": 171
@@ -3668,7 +3668,7 @@
         "name": "Darnell Mooney",
         "pos": "WR",
         "team": "NYG",
-        "injury": "Questionable",
+        "injury": "Out",
         "status": "Active",
         "depth": 3,
         "rank": 194
@@ -3981,7 +3981,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 597,
-      "adds": 440048
+      "adds": 448728
     },
     {
       "id": "12472",
@@ -3992,7 +3992,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 690,
-      "adds": 194664
+      "adds": 268720
     },
     {
       "id": "WAS",
@@ -4003,7 +4003,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 168056
+      "adds": 148169
     },
     {
       "id": "5119",
@@ -4014,7 +4014,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 582,
-      "adds": 129270
+      "adds": 117560
     },
     {
       "id": "3271",
@@ -4025,29 +4025,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 652,
-      "adds": 48636
-    },
-    {
-      "id": "NYJ",
-      "name": "New York Jets",
-      "pos": "DEF",
-      "team": "NYJ",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 34916
-    },
-    {
-      "id": "4144",
-      "name": "Jonnu Smith",
-      "pos": "TE",
-      "team": "GB",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 695,
-      "adds": 34195
+      "adds": 40941
     },
     {
       "id": "13424",
@@ -4058,7 +4036,29 @@
       "status": "Active",
       "depth": 2,
       "rank": 375,
-      "adds": 28816
+      "adds": 34480
+    },
+    {
+      "id": "NYJ",
+      "name": "New York Jets",
+      "pos": "DEF",
+      "team": "NYJ",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 31246
+    },
+    {
+      "id": "4144",
+      "name": "Jonnu Smith",
+      "pos": "TE",
+      "team": "GB",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 695,
+      "adds": 30009
     },
     {
       "id": "1433",
@@ -4069,7 +4069,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 674,
-      "adds": 27560
+      "adds": 28624
     },
     {
       "id": "11648",
@@ -4080,7 +4080,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 591,
-      "adds": 26842
+      "adds": 25500
     },
     {
       "id": "NYG",
@@ -4091,7 +4091,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 24568
+      "adds": 22052
     },
     {
       "id": "11762",
@@ -4102,18 +4102,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 573,
-      "adds": 20440
-    },
-    {
-      "id": "8205",
-      "name": "Isiah Pacheco",
-      "pos": "RB",
-      "team": "DET",
-      "injury": "Questionable",
-      "status": "Active",
-      "depth": 2,
-      "rank": 151,
-      "adds": 17160
+      "adds": 19992
     },
     {
       "id": "12185",
@@ -4124,29 +4113,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 355,
-      "adds": 15870
-    },
-    {
-      "id": "6865",
-      "name": "Colby Parkinson",
-      "pos": "TE",
-      "team": "LAR",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 136,
-      "adds": 14826
-    },
-    {
-      "id": "PIT",
-      "name": "Pittsburgh Steelers",
-      "pos": "DEF",
-      "team": "PIT",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 13794
+      "adds": 14384
     },
     {
       "id": "NO",
@@ -4157,7 +4124,40 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 13745
+      "adds": 13685
+    },
+    {
+      "id": "8205",
+      "name": "Isiah Pacheco",
+      "pos": "RB",
+      "team": "DET",
+      "injury": "Out",
+      "status": "Active",
+      "depth": 2,
+      "rank": 151,
+      "adds": 13304
+    },
+    {
+      "id": "6865",
+      "name": "Colby Parkinson",
+      "pos": "TE",
+      "team": "LAR",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 136,
+      "adds": 12576
+    },
+    {
+      "id": "PIT",
+      "name": "Pittsburgh Steelers",
+      "pos": "DEF",
+      "team": "PIT",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 12426
     },
     {
       "id": "11533",
@@ -4168,7 +4168,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 91,
-      "adds": 12698
+      "adds": 11088
     },
     {
       "id": "3678",
@@ -4179,18 +4179,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 177,
-      "adds": 9000
+      "adds": 8495
     },
     {
-      "id": "3155",
-      "name": "Laquon Treadwell",
-      "pos": "WR",
-      "team": "IND",
+      "id": "4972",
+      "name": "Mason Rudolph",
+      "pos": "QB",
+      "team": "PIT",
       "injury": null,
       "status": "Active",
       "depth": 1,
-      "rank": 674,
-      "adds": 8260
+      "rank": 655,
+      "adds": 7682
     }
   ]
 }
