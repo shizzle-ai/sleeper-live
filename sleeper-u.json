@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-18T14:59:20.479Z",
+  "generated_at": "2026-12-18T19:33:48.639Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -161,7 +161,7 @@
         "name": "Joe Burrow",
         "pos": "QB",
         "team": "CIN",
-        "injury": "Questionable",
+        "injury": null,
         "status": "Active",
         "depth": 1,
         "rank": 15
@@ -199,16 +199,6 @@
         "rank": 81
       },
       {
-        "id": "11584",
-        "name": "Bucky Irving",
-        "pos": "RB",
-        "team": "TB",
-        "injury": "Questionable",
-        "status": "Active",
-        "depth": 2,
-        "rank": 32
-      },
-      {
         "id": "1166",
         "name": "Kirk Cousins",
         "pos": "QB",
@@ -243,13 +233,23 @@
         "name": "Brandon Aiyuk",
         "pos": "WR",
         "team": "WAS",
-        "injury": "Questionable",
+        "injury": null,
         "status": "Active",
         "depth": null,
         "rank": 177
       }
     ],
     "reserve": [
+      {
+        "id": "11584",
+        "name": "Bucky Irving",
+        "pos": "RB",
+        "team": "TB",
+        "injury": "Out",
+        "status": "Active",
+        "depth": 2,
+        "rank": 32
+      },
       {
         "id": "7567",
         "name": "Kenny Gainwell",
@@ -280,7 +280,7 @@
           "name": "Joe Burrow",
           "pos": "QB",
           "team": "CIN",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": 1,
           "rank": 15
@@ -898,6 +898,16 @@
           "rank": 224
         },
         {
+          "id": "12474",
+          "name": "Woody Marks",
+          "pos": "RB",
+          "team": "HOU",
+          "injury": null,
+          "status": "Active",
+          "depth": 1,
+          "rank": 105
+        },
+        {
           "id": "12507",
           "name": "Omarion Hampton",
           "pos": "RB",
@@ -906,16 +916,6 @@
           "status": "Active",
           "depth": 1,
           "rank": 12
-        },
-        {
-          "id": "12512",
-          "name": "Quinshon Judkins",
-          "pos": "RB",
-          "team": "CLE",
-          "injury": "Questionable",
-          "status": "Active",
-          "depth": 3,
-          "rank": 45
         },
         {
           "id": "1945",
@@ -1000,14 +1000,14 @@
           "rank": 122
         },
         {
-          "id": "12474",
-          "name": "Woody Marks",
+          "id": "12512",
+          "name": "Quinshon Judkins",
           "pos": "RB",
-          "team": "HOU",
-          "injury": null,
+          "team": "CLE",
+          "injury": "Out",
           "status": "Active",
-          "depth": 1,
-          "rank": 105
+          "depth": 3,
+          "rank": 45
         },
         {
           "id": "4663",
@@ -1524,7 +1524,7 @@
           "name": "Kyle Pitts Sr.",
           "pos": "TE",
           "team": "ATL",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": 1,
           "rank": 67
@@ -1705,7 +1705,7 @@
           "name": "Trevor Lawrence",
           "pos": "QB",
           "team": "JAX",
-          "injury": "Questionable",
+          "injury": "Out",
           "status": "Active",
           "depth": 1,
           "rank": 42
@@ -2679,7 +2679,7 @@
           "name": "Joe Burrow",
           "pos": "QB",
           "team": "CIN",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": 1,
           "rank": 15
@@ -2717,16 +2717,6 @@
           "rank": 81
         },
         {
-          "id": "11584",
-          "name": "Bucky Irving",
-          "pos": "RB",
-          "team": "TB",
-          "injury": "Questionable",
-          "status": "Active",
-          "depth": 2,
-          "rank": 32
-        },
-        {
           "id": "1166",
           "name": "Kirk Cousins",
           "pos": "QB",
@@ -2761,13 +2751,23 @@
           "name": "Brandon Aiyuk",
           "pos": "WR",
           "team": "WAS",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": null,
           "rank": 177
         }
       ],
       "reserve": [
+        {
+          "id": "11584",
+          "name": "Bucky Irving",
+          "pos": "RB",
+          "team": "TB",
+          "injury": "Out",
+          "status": "Active",
+          "depth": 2,
+          "rank": 32
+        },
         {
           "id": "7567",
           "name": "Kenny Gainwell",
@@ -3326,7 +3326,7 @@
         "name": "Alvin Kamara",
         "pos": "RB",
         "team": "NO",
-        "injury": "Questionable",
+        "injury": null,
         "status": "Active",
         "depth": 3,
         "rank": 119
@@ -3638,7 +3638,7 @@
         "name": "Zachariah Branch",
         "pos": "WR",
         "team": "ATL",
-        "injury": "Questionable",
+        "injury": null,
         "status": "Active",
         "depth": 3,
         "rank": 185
@@ -3981,29 +3981,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 597,
-      "adds": 374992
-    },
-    {
-      "id": "WAS",
-      "name": "Washington Commanders",
-      "pos": "DEF",
-      "team": "WAS",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 195776
-    },
-    {
-      "id": "5119",
-      "name": "Jason Sanders",
-      "pos": "K",
-      "team": "NYJ",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 582,
-      "adds": 149270
+      "adds": 440048
     },
     {
       "id": "12472",
@@ -4014,7 +3992,29 @@
       "status": "Active",
       "depth": 2,
       "rank": 690,
-      "adds": 121384
+      "adds": 194664
+    },
+    {
+      "id": "WAS",
+      "name": "Washington Commanders",
+      "pos": "DEF",
+      "team": "WAS",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 168056
+    },
+    {
+      "id": "5119",
+      "name": "Jason Sanders",
+      "pos": "K",
+      "team": "NYJ",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 582,
+      "adds": 129270
     },
     {
       "id": "3271",
@@ -4025,7 +4025,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 652,
-      "adds": 57816
+      "adds": 48636
     },
     {
       "id": "NYJ",
@@ -4036,7 +4036,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 40396
+      "adds": 34916
     },
     {
       "id": "4144",
@@ -4047,51 +4047,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 695,
-      "adds": 36778
-    },
-    {
-      "id": "NYG",
-      "name": "New York Giants",
-      "pos": "DEF",
-      "team": "NYG",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 27644
-    },
-    {
-      "id": "1433",
-      "name": "Brandon McManus",
-      "pos": "K",
-      "team": "LAR",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 674,
-      "adds": 25456
-    },
-    {
-      "id": "8205",
-      "name": "Isiah Pacheco",
-      "pos": "RB",
-      "team": "DET",
-      "injury": "Questionable",
-      "status": "Active",
-      "depth": 2,
-      "rank": 151,
-      "adds": 25368
-    },
-    {
-      "id": "11648",
-      "name": "Kedon Slovis",
-      "pos": "QB",
-      "team": "ARI",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 591,
-      "adds": 24126
+      "adds": 34195
     },
     {
       "id": "13424",
@@ -4102,7 +4058,40 @@
       "status": "Active",
       "depth": 2,
       "rank": 375,
-      "adds": 21384
+      "adds": 28816
+    },
+    {
+      "id": "1433",
+      "name": "Brandon McManus",
+      "pos": "K",
+      "team": "LAR",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 674,
+      "adds": 27560
+    },
+    {
+      "id": "11648",
+      "name": "Kedon Slovis",
+      "pos": "QB",
+      "team": "ARI",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 591,
+      "adds": 26842
+    },
+    {
+      "id": "NYG",
+      "name": "New York Giants",
+      "pos": "DEF",
+      "team": "NYG",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 24568
     },
     {
       "id": "11762",
@@ -4113,7 +4102,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 573,
-      "adds": 20727
+      "adds": 20440
+    },
+    {
+      "id": "8205",
+      "name": "Isiah Pacheco",
+      "pos": "RB",
+      "team": "DET",
+      "injury": "Questionable",
+      "status": "Active",
+      "depth": 2,
+      "rank": 151,
+      "adds": 17160
     },
     {
       "id": "12185",
@@ -4124,7 +4124,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 355,
-      "adds": 18320
+      "adds": 15870
     },
     {
       "id": "6865",
@@ -4135,7 +4135,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 136,
-      "adds": 16746
+      "adds": 14826
     },
     {
       "id": "PIT",
@@ -4146,18 +4146,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 15879
-    },
-    {
-      "id": "11533",
-      "name": "Brandon Aubrey",
-      "pos": "K",
-      "team": "DAL",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 91,
-      "adds": 15001
+      "adds": 13794
     },
     {
       "id": "NO",
@@ -4168,7 +4157,18 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 14025
+      "adds": 13745
+    },
+    {
+      "id": "11533",
+      "name": "Brandon Aubrey",
+      "pos": "K",
+      "team": "DAL",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 91,
+      "adds": 12698
     },
     {
       "id": "3678",
@@ -4179,7 +4179,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 177,
-      "adds": 10075
+      "adds": 9000
     },
     {
       "id": "3155",
@@ -4190,7 +4190,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 674,
-      "adds": 8980
+      "adds": 8260
     }
   ]
 }
