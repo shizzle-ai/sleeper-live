@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-18T08:12:01.594Z",
+  "generated_at": "2026-12-18T14:59:20.479Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -914,7 +914,7 @@
           "team": "CLE",
           "injury": "Questionable",
           "status": "Active",
-          "depth": 1,
+          "depth": 3,
           "rank": 45
         },
         {
@@ -2533,7 +2533,7 @@
           "team": "CLE",
           "injury": null,
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 129
         },
         {
@@ -2563,7 +2563,7 @@
           "team": "CAR",
           "injury": "Doubtful",
           "status": "Active",
-          "depth": 2,
+          "depth": 3,
           "rank": 355
         },
         {
@@ -2856,6 +2856,16 @@
           "rank": 12
         },
         {
+          "id": "7600",
+          "name": "Pat Freiermuth",
+          "pos": "TE",
+          "team": "PIT",
+          "injury": null,
+          "status": "Active",
+          "depth": 1,
+          "rank": 230
+        },
+        {
           "id": "8138",
           "name": "James Cook III",
           "pos": "RB",
@@ -2898,6 +2908,16 @@
           "rank": 135
         },
         {
+          "id": "13301",
+          "name": "Antonio Williams",
+          "pos": "WR",
+          "team": "WAS",
+          "injury": "Questionable",
+          "status": "Active",
+          "depth": 3,
+          "rank": 156
+        },
+        {
           "id": "13317",
           "name": "Ted Hurst III",
           "pos": "WR",
@@ -2918,16 +2938,6 @@
           "rank": 161
         },
         {
-          "id": "3271",
-          "name": "Tyler Higbee",
-          "pos": "TE",
-          "team": "LAR",
-          "injury": null,
-          "status": "Active",
-          "depth": 1,
-          "rank": 652
-        },
-        {
           "id": "5947",
           "name": "Jakobi Meyers",
           "pos": "WR",
@@ -2936,16 +2946,6 @@
           "status": "Active",
           "depth": 2,
           "rank": 77
-        },
-        {
-          "id": "7600",
-          "name": "Pat Freiermuth",
-          "pos": "TE",
-          "team": "PIT",
-          "injury": null,
-          "status": "Active",
-          "depth": 1,
-          "rank": 230
         },
         {
           "id": "GB",
@@ -2959,16 +2959,6 @@
         }
       ],
       "reserve": [
-        {
-          "id": "13301",
-          "name": "Antonio Williams",
-          "pos": "WR",
-          "team": "WAS",
-          "injury": "Questionable",
-          "status": "Active",
-          "depth": 3,
-          "rank": 156
-        },
         {
           "id": "2133",
           "name": "Davante Adams",
@@ -2986,6 +2976,33 @@
     }
   ],
   "recent_transactions": [
+    {
+      "transaction_id": "1439627855217586176",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797596536977,
+      "adds": [],
+      "drops": [
+        {
+          "player": {
+            "id": "3271",
+            "name": "Tyler Higbee",
+            "pos": "TE",
+            "team": "LAR",
+            "injury": null,
+            "status": "Active",
+            "depth": 1,
+            "rank": 652
+          },
+          "roster_id": 12,
+          "team": "Hakuna Mailata"
+        }
+      ],
+      "roster_ids": [
+        12
+      ],
+      "waiver_bid": null
+    },
     {
       "transaction_id": "1439430269177204736",
       "type": "free_agent",
@@ -3573,7 +3590,7 @@
         "team": "LAC",
         "injury": "Out",
         "status": "Active",
-        "depth": 7,
+        "depth": 8,
         "rank": 179
       },
       {
@@ -3964,7 +3981,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 597,
-      "adds": 343724
+      "adds": 374992
     },
     {
       "id": "WAS",
@@ -3975,7 +3992,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 210021
+      "adds": 195776
     },
     {
       "id": "5119",
@@ -3986,7 +4003,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 582,
-      "adds": 160095
+      "adds": 149270
     },
     {
       "id": "12472",
@@ -3995,9 +4012,20 @@
       "team": "CLE",
       "injury": null,
       "status": "Active",
-      "depth": 3,
+      "depth": 2,
       "rank": 690,
-      "adds": 130824
+      "adds": 121384
+    },
+    {
+      "id": "3271",
+      "name": "Tyler Higbee",
+      "pos": "TE",
+      "team": "LAR",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 652,
+      "adds": 57816
     },
     {
       "id": "NYJ",
@@ -4008,7 +4036,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 42976
+      "adds": 40396
     },
     {
       "id": "4144",
@@ -4019,18 +4047,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 695,
-      "adds": 40495
-    },
-    {
-      "id": "8205",
-      "name": "Isiah Pacheco",
-      "pos": "RB",
-      "team": "DET",
-      "injury": "Questionable",
-      "status": "Active",
-      "depth": 2,
-      "rank": 151,
-      "adds": 31120
+      "adds": 36778
     },
     {
       "id": "NYG",
@@ -4041,18 +4058,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 29088
-    },
-    {
-      "id": "11648",
-      "name": "Kedon Slovis",
-      "pos": "QB",
-      "team": "ARI",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 591,
-      "adds": 26580
+      "adds": 27644
     },
     {
       "id": "1433",
@@ -4063,29 +4069,29 @@
       "status": "Active",
       "depth": 1,
       "rank": 674,
-      "adds": 24728
+      "adds": 25456
     },
     {
-      "id": "11762",
-      "name": "Anthony Gould",
-      "pos": "WR",
-      "team": "IND",
-      "injury": null,
+      "id": "8205",
+      "name": "Isiah Pacheco",
+      "pos": "RB",
+      "team": "DET",
+      "injury": "Questionable",
       "status": "Active",
       "depth": 2,
-      "rank": 573,
-      "adds": 22708
+      "rank": 151,
+      "adds": 25368
     },
     {
-      "id": "12185",
-      "name": "Spencer Shrader",
-      "pos": "K",
-      "team": "IND",
+      "id": "11648",
+      "name": "Kedon Slovis",
+      "pos": "QB",
+      "team": "ARI",
       "injury": null,
       "status": "Active",
       "depth": 1,
-      "rank": 355,
-      "adds": 19612
+      "rank": 591,
+      "adds": 24126
     },
     {
       "id": "13424",
@@ -4096,7 +4102,29 @@
       "status": "Active",
       "depth": 2,
       "rank": 375,
-      "adds": 19504
+      "adds": 21384
+    },
+    {
+      "id": "11762",
+      "name": "Anthony Gould",
+      "pos": "WR",
+      "team": "IND",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 573,
+      "adds": 20727
+    },
+    {
+      "id": "12185",
+      "name": "Spencer Shrader",
+      "pos": "K",
+      "team": "IND",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 355,
+      "adds": 18320
     },
     {
       "id": "6865",
@@ -4107,7 +4135,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 136,
-      "adds": 18096
+      "adds": 16746
     },
     {
       "id": "PIT",
@@ -4118,7 +4146,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 16929
+      "adds": 15879
     },
     {
       "id": "11533",
@@ -4129,7 +4157,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 91,
-      "adds": 16366
+      "adds": 15001
     },
     {
       "id": "NO",
@@ -4140,7 +4168,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 15315
+      "adds": 14025
     },
     {
       "id": "3678",
@@ -4151,7 +4179,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 177,
-      "adds": 10540
+      "adds": 10075
     },
     {
       "id": "3155",
@@ -4162,18 +4190,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 674,
-      "adds": 9865
-    },
-    {
-      "id": "BAL",
-      "name": "Baltimore Ravens",
-      "pos": "DEF",
-      "team": "BAL",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 8724
+      "adds": 8980
     }
   ]
 }
