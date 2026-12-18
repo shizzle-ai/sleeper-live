@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-17T23:08:37.086Z",
+  "generated_at": "2026-12-18T02:11:59.014Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -111,7 +111,7 @@
         "name": "Konata Mumpfield",
         "pos": "WR",
         "team": "LAR",
-        "injury": "Questionable",
+        "injury": null,
         "status": "Active",
         "depth": 1,
         "rank": 678
@@ -171,7 +171,7 @@
         "name": "Kyren Williams",
         "pos": "RB",
         "team": "LAR",
-        "injury": "Questionable",
+        "injury": null,
         "status": "Active",
         "depth": 2,
         "rank": 13
@@ -273,7 +273,7 @@
       "team": "PimpShizzle",
       "is_me": true,
       "matchup_id": 2,
-      "points": 0,
+      "points": 10.4,
       "starters": [
         {
           "id": "6770",
@@ -290,7 +290,7 @@
           "name": "Kyren Williams",
           "pos": "RB",
           "team": "LAR",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": 2,
           "rank": 13
@@ -320,7 +320,7 @@
           "name": "Konata Mumpfield",
           "pos": "WR",
           "team": "LAR",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": 1,
           "rank": 678
@@ -382,7 +382,7 @@
         0,
         0,
         0,
-        0,
+        10.4,
         0,
         0,
         0,
@@ -393,7 +393,7 @@
         "2020": 0,
         "4046": 0,
         "4199": 0,
-        "4217": 0,
+        "4217": 10.4,
         "6770": 0,
         "6803": 0,
         "7567": 0,
@@ -413,7 +413,7 @@
       "team": "Bijan Mustard",
       "is_me": false,
       "matchup_id": 2,
-      "points": 0,
+      "points": 7,
       "starters": [
         {
           "id": "11560",
@@ -526,7 +526,7 @@
         0,
         0,
         0,
-        0
+        7
       ],
       "players_points": {
         "3257": 0,
@@ -535,7 +535,7 @@
         "8130": 0,
         "9506": 0,
         "9509": 0,
-        "9754": 0,
+        "9754": 3.6,
         "9758": 0,
         "9997": 0,
         "11560": 0,
@@ -545,7 +545,7 @@
         "12529": 0,
         "12534": 0,
         "13276": 0,
-        "SF": 0
+        "SF": 7
       }
     }
   },
@@ -1576,7 +1576,7 @@
           "name": "Deebo Samuel Sr.",
           "pos": "WR",
           "team": "SF",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": 2,
           "rank": 130
@@ -1753,16 +1753,6 @@
       ],
       "bench": [
         {
-          "id": "10219",
-          "name": "Chris Rodriguez Jr.",
-          "pos": "RB",
-          "team": "JAX",
-          "injury": null,
-          "status": "Active",
-          "depth": 3,
-          "rank": 125
-        },
-        {
           "id": "11783",
           "name": "Ryan Flournoy",
           "pos": "WR",
@@ -1771,6 +1761,16 @@
           "status": "Active",
           "depth": 3,
           "rank": 199
+        },
+        {
+          "id": "12500",
+          "name": "Quinn Ewers",
+          "pos": "QB",
+          "team": "JAX",
+          "injury": null,
+          "status": "Active",
+          "depth": 2,
+          "rank": 532
         },
         {
           "id": "2449",
@@ -2543,7 +2543,7 @@
           "team": "PHI",
           "injury": null,
           "status": "Active",
-          "depth": 3,
+          "depth": 2,
           "rank": 91
         },
         {
@@ -2563,7 +2563,7 @@
           "team": "CAR",
           "injury": "Doubtful",
           "status": "Active",
-          "depth": 1,
+          "depth": 2,
           "rank": 355
         },
         {
@@ -2629,7 +2629,7 @@
           "name": "Konata Mumpfield",
           "pos": "WR",
           "team": "LAR",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": 1,
           "rank": 678
@@ -2689,7 +2689,7 @@
           "name": "Kyren Williams",
           "pos": "RB",
           "team": "LAR",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": 2,
           "rank": 13
@@ -2987,6 +2987,48 @@
   ],
   "recent_transactions": [
     {
+      "transaction_id": "1439430269177204736",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797549428794,
+      "adds": [
+        {
+          "player": {
+            "id": "12500",
+            "name": "Quinn Ewers",
+            "pos": "QB",
+            "team": "JAX",
+            "injury": null,
+            "status": "Active",
+            "depth": 2,
+            "rank": 532
+          },
+          "roster_id": 6,
+          "team": "BlackLightning1"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "id": "10219",
+            "name": "Chris Rodriguez Jr.",
+            "pos": "RB",
+            "team": "JAX",
+            "injury": null,
+            "status": "Active",
+            "depth": 3,
+            "rank": 125
+          },
+          "roster_id": 6,
+          "team": "BlackLightning1"
+        }
+      ],
+      "roster_ids": [
+        6
+      ],
+      "waiver_bid": null
+    },
+    {
       "transaction_id": "1439027785254342656",
       "type": "free_agent",
       "status": "complete",
@@ -3283,13 +3325,23 @@
         "rank": 125
       },
       {
+        "id": "10219",
+        "name": "Chris Rodriguez Jr.",
+        "pos": "RB",
+        "team": "JAX",
+        "injury": null,
+        "status": "Active",
+        "depth": 3,
+        "rank": 125
+      },
+      {
         "id": "11647",
         "name": "Kimani Vidal",
         "pos": "RB",
         "team": "LAC",
         "injury": "Out",
         "status": "Active",
-        "depth": 7,
+        "depth": 6,
         "rank": 141
       },
       {
@@ -3411,16 +3463,6 @@
         "status": "Active",
         "depth": 2,
         "rank": 190
-      },
-      {
-        "id": "12467",
-        "name": "Jordan James",
-        "pos": "RB",
-        "team": "SF",
-        "injury": null,
-        "status": "Active",
-        "depth": 4,
-        "rank": 222
       }
     ],
     "WR": [
@@ -3529,9 +3571,9 @@
         "name": "Tre' Harris",
         "pos": "WR",
         "team": "LAC",
-        "injury": "Questionable",
+        "injury": "Out",
         "status": "Active",
-        "depth": 3,
+        "depth": 7,
         "rank": 179
       },
       {
@@ -3643,7 +3685,7 @@
         "team": "PHI",
         "injury": "Out",
         "status": "Active",
-        "depth": 1,
+        "depth": 5,
         "rank": 94
       },
       {
@@ -3733,7 +3775,7 @@
         "team": "PHI",
         "injury": null,
         "status": "Active",
-        "depth": 3,
+        "depth": 1,
         "rank": 140
       },
       {
@@ -3914,6 +3956,17 @@
   },
   "trending_unrostered_adds": [
     {
+      "id": "7694",
+      "name": "Tommy Tremble",
+      "pos": "TE",
+      "team": "CAR",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 597,
+      "adds": 273688
+    },
+    {
       "id": "WAS",
       "name": "Washington Commanders",
       "pos": "DEF",
@@ -3922,7 +3975,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 197806
+      "adds": 220976
     },
     {
       "id": "5119",
@@ -3933,7 +3986,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 582,
-      "adds": 160810
+      "adds": 171285
     },
     {
       "id": "12472",
@@ -3944,18 +3997,7 @@
       "status": "Active",
       "depth": 3,
       "rank": 690,
-      "adds": 158192
-    },
-    {
-      "id": "7694",
-      "name": "Tommy Tremble",
-      "pos": "TE",
-      "team": "CAR",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 597,
-      "adds": 153224
+      "adds": 153480
     },
     {
       "id": "4144",
@@ -3966,18 +4008,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 695,
-      "adds": 47642
-    },
-    {
-      "id": "8205",
-      "name": "Isiah Pacheco",
-      "pos": "RB",
-      "team": "DET",
-      "injury": "Questionable",
-      "status": "Active",
-      "depth": 2,
-      "rank": 151,
-      "adds": 45408
+      "adds": 47754
     },
     {
       "id": "NYJ",
@@ -3988,18 +4019,18 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 38574
+      "adds": 44412
     },
     {
-      "id": "12500",
-      "name": "Quinn Ewers",
-      "pos": "QB",
-      "team": "JAX",
-      "injury": null,
+      "id": "8205",
+      "name": "Isiah Pacheco",
+      "pos": "RB",
+      "team": "DET",
+      "injury": "Questionable",
       "status": "Active",
       "depth": 2,
-      "rank": 532,
-      "adds": 30384
+      "rank": 151,
+      "adds": 39688
     },
     {
       "id": "11648",
@@ -4010,7 +4041,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 591,
-      "adds": 29290
+      "adds": 29902
     },
     {
       "id": "NYG",
@@ -4021,7 +4052,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 25176
+      "adds": 29584
     },
     {
       "id": "11762",
@@ -4032,40 +4063,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 573,
-      "adds": 23226
-    },
-    {
-      "id": "12185",
-      "name": "Spencer Shrader",
-      "pos": "K",
-      "team": "IND",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 355,
-      "adds": 19854
-    },
-    {
-      "id": "11533",
-      "name": "Brandon Aubrey",
-      "pos": "K",
-      "team": "DAL",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 91,
-      "adds": 18998
-    },
-    {
-      "id": "6865",
-      "name": "Colby Parkinson",
-      "pos": "TE",
-      "team": "LAR",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 136,
-      "adds": 18804
+      "adds": 25109
     },
     {
       "id": "1433",
@@ -4076,7 +4074,40 @@
       "status": "Active",
       "depth": 1,
       "rank": 674,
-      "adds": 18048
+      "adds": 23048
+    },
+    {
+      "id": "12185",
+      "name": "Spencer Shrader",
+      "pos": "K",
+      "team": "IND",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 355,
+      "adds": 21190
+    },
+    {
+      "id": "6865",
+      "name": "Colby Parkinson",
+      "pos": "TE",
+      "team": "LAR",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 136,
+      "adds": 19524
+    },
+    {
+      "id": "11533",
+      "name": "Brandon Aubrey",
+      "pos": "K",
+      "team": "DAL",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 91,
+      "adds": 18690
     },
     {
       "id": "PIT",
@@ -4087,18 +4118,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 16779
-    },
-    {
-      "id": "NO",
-      "name": "New Orleans Saints",
-      "pos": "DEF",
-      "team": "NO",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 16435
+      "adds": 17904
     },
     {
       "id": "13424",
@@ -4109,18 +4129,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 375,
-      "adds": 12088
+      "adds": 16648
     },
     {
-      "id": "3155",
-      "name": "Laquon Treadwell",
-      "pos": "WR",
-      "team": "IND",
+      "id": "NO",
+      "name": "New Orleans Saints",
+      "pos": "DEF",
+      "team": "NO",
       "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 674,
-      "adds": 10385
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 16385
     },
     {
       "id": "3678",
@@ -4131,7 +4151,29 @@
       "status": "Active",
       "depth": 1,
       "rank": 177,
-      "adds": 10330
+      "adds": 11060
+    },
+    {
+      "id": "3155",
+      "name": "Laquon Treadwell",
+      "pos": "WR",
+      "team": "IND",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 674,
+      "adds": 10965
+    },
+    {
+      "id": "BAL",
+      "name": "Baltimore Ravens",
+      "pos": "DEF",
+      "team": "BAL",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 9183
     }
   ]
 }
