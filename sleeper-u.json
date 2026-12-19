@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-19T01:57:51.103Z",
+  "generated_at": "2026-12-19T07:28:33.974Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -3973,17 +3973,6 @@
   },
   "trending_unrostered_adds": [
     {
-      "id": "7694",
-      "name": "Tommy Tremble",
-      "pos": "TE",
-      "team": "CAR",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 597,
-      "adds": 346492
-    },
-    {
       "id": "12472",
       "name": "Raheim Sanders",
       "pos": "RB",
@@ -3992,7 +3981,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 690,
-      "adds": 288832
+      "adds": 333496
+    },
+    {
+      "id": "7694",
+      "name": "Tommy Tremble",
+      "pos": "TE",
+      "team": "CAR",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 597,
+      "adds": 271448
     },
     {
       "id": "WAS",
@@ -4003,7 +4003,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 97230
+      "adds": 64652
     },
     {
       "id": "5119",
@@ -4014,7 +4014,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 582,
-      "adds": 85385
+      "adds": 64005
     },
     {
       "id": "13424",
@@ -4025,7 +4025,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 375,
-      "adds": 33328
+      "adds": 33600
     },
     {
       "id": "3271",
@@ -4036,7 +4036,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 652,
-      "adds": 30501
+      "adds": 23976
     },
     {
       "id": "1433",
@@ -4047,18 +4047,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 674,
-      "adds": 23776
-    },
-    {
-      "id": "4144",
-      "name": "Jonnu Smith",
-      "pos": "TE",
-      "team": "GB",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 695,
-      "adds": 22015
+      "adds": 20448
     },
     {
       "id": "11648",
@@ -4069,18 +4058,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 591,
-      "adds": 21748
+      "adds": 19536
     },
     {
-      "id": "NYJ",
-      "name": "New York Jets",
-      "pos": "DEF",
-      "team": "NYJ",
+      "id": "4144",
+      "name": "Jonnu Smith",
+      "pos": "TE",
+      "team": "GB",
       "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 20924
+      "status": "Active",
+      "depth": 1,
+      "rank": 695,
+      "adds": 17402
     },
     {
       "id": "11762",
@@ -4091,18 +4080,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 573,
-      "adds": 16198
+      "adds": 14427
     },
     {
-      "id": "NYG",
-      "name": "New York Giants",
+      "id": "NYJ",
+      "name": "New York Jets",
       "pos": "DEF",
-      "team": "NYG",
+      "team": "NYJ",
       "injury": null,
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 14572
+      "adds": 14186
     },
     {
       "id": "NO",
@@ -4113,62 +4102,18 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 11960
+      "adds": 10310
     },
     {
-      "id": "12185",
-      "name": "Spencer Shrader",
-      "pos": "K",
-      "team": "IND",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 355,
-      "adds": 10198
-    },
-    {
-      "id": "8205",
-      "name": "Isiah Pacheco",
-      "pos": "RB",
-      "team": "DET",
-      "injury": "Out",
-      "status": "Active",
-      "depth": 3,
-      "rank": 151,
-      "adds": 9800
-    },
-    {
-      "id": "6865",
-      "name": "Colby Parkinson",
-      "pos": "TE",
-      "team": "LAR",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 136,
-      "adds": 9144
-    },
-    {
-      "id": "PIT",
-      "name": "Pittsburgh Steelers",
+      "id": "NYG",
+      "name": "New York Giants",
       "pos": "DEF",
-      "team": "PIT",
+      "team": "NYG",
       "injury": null,
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 8892
-    },
-    {
-      "id": "11533",
-      "name": "Brandon Aubrey",
-      "pos": "K",
-      "team": "DAL",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 91,
-      "adds": 8379
+      "adds": 9680
     },
     {
       "id": "11237",
@@ -4179,7 +4124,51 @@
       "status": "Active",
       "depth": 2,
       "rank": 644,
-      "adds": 7385
+      "adds": 9485
+    },
+    {
+      "id": "12185",
+      "name": "Spencer Shrader",
+      "pos": "K",
+      "team": "IND",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 355,
+      "adds": 7752
+    },
+    {
+      "id": "8205",
+      "name": "Isiah Pacheco",
+      "pos": "RB",
+      "team": "DET",
+      "injury": "Out",
+      "status": "Active",
+      "depth": 3,
+      "rank": 151,
+      "adds": 6984
+    },
+    {
+      "id": "6865",
+      "name": "Colby Parkinson",
+      "pos": "TE",
+      "team": "LAR",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 136,
+      "adds": 6858
+    },
+    {
+      "id": "11533",
+      "name": "Brandon Aubrey",
+      "pos": "K",
+      "team": "DAL",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 91,
+      "adds": 6489
     },
     {
       "id": "829",
@@ -4190,7 +4179,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 657,
-      "adds": 6650
+      "adds": 6418
+    },
+    {
+      "id": "PIT",
+      "name": "Pittsburgh Steelers",
+      "pos": "DEF",
+      "team": "PIT",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 5904
     }
   ]
 }
