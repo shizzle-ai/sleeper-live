@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-18T23:01:11.353Z",
+  "generated_at": "2026-12-19T01:57:51.103Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -2181,7 +2181,7 @@
           "team": "WAS",
           "injury": null,
           "status": "Active",
-          "depth": 2,
+          "depth": 3,
           "rank": 679
         },
         {
@@ -2352,7 +2352,7 @@
           "team": "DET",
           "injury": "Out",
           "status": "Active",
-          "depth": 3,
+          "depth": 4,
           "rank": 527
         },
         {
@@ -2533,7 +2533,7 @@
           "team": "CLE",
           "injury": null,
           "status": "Active",
-          "depth": 1,
+          "depth": 2,
           "rank": 129
         },
         {
@@ -2914,7 +2914,7 @@
           "team": "WAS",
           "injury": "Questionable",
           "status": "Active",
-          "depth": 3,
+          "depth": 2,
           "rank": 156
         },
         {
@@ -3378,7 +3378,7 @@
         "team": "DET",
         "injury": "Out",
         "status": "Active",
-        "depth": 2,
+        "depth": 3,
         "rank": 151
       },
       {
@@ -3560,7 +3560,7 @@
         "team": "TB",
         "injury": null,
         "status": "Active",
-        "depth": 4,
+        "depth": 5,
         "rank": 165
       },
       {
@@ -3670,7 +3670,7 @@
         "team": "NYG",
         "injury": "Out",
         "status": "Active",
-        "depth": 3,
+        "depth": 7,
         "rank": 194
       },
       {
@@ -3981,7 +3981,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 597,
-      "adds": 448728
+      "adds": 346492
     },
     {
       "id": "12472",
@@ -3990,9 +3990,9 @@
       "team": "CLE",
       "injury": null,
       "status": "Active",
-      "depth": 2,
+      "depth": 1,
       "rank": 690,
-      "adds": 268720
+      "adds": 288832
     },
     {
       "id": "WAS",
@@ -4003,7 +4003,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 148169
+      "adds": 97230
     },
     {
       "id": "5119",
@@ -4014,18 +4014,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 582,
-      "adds": 117560
-    },
-    {
-      "id": "3271",
-      "name": "Tyler Higbee",
-      "pos": "TE",
-      "team": "LAR",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 652,
-      "adds": 40941
+      "adds": 85385
     },
     {
       "id": "13424",
@@ -4036,29 +4025,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 375,
-      "adds": 34480
+      "adds": 33328
     },
     {
-      "id": "NYJ",
-      "name": "New York Jets",
-      "pos": "DEF",
-      "team": "NYJ",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 31246
-    },
-    {
-      "id": "4144",
-      "name": "Jonnu Smith",
+      "id": "3271",
+      "name": "Tyler Higbee",
       "pos": "TE",
-      "team": "GB",
+      "team": "LAR",
       "injury": null,
       "status": "Active",
       "depth": 1,
-      "rank": 695,
-      "adds": 30009
+      "rank": 652,
+      "adds": 30501
     },
     {
       "id": "1433",
@@ -4069,7 +4047,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 674,
-      "adds": 28624
+      "adds": 23776
+    },
+    {
+      "id": "4144",
+      "name": "Jonnu Smith",
+      "pos": "TE",
+      "team": "GB",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 695,
+      "adds": 22015
     },
     {
       "id": "11648",
@@ -4080,18 +4069,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 591,
-      "adds": 25500
+      "adds": 21748
     },
     {
-      "id": "NYG",
-      "name": "New York Giants",
+      "id": "NYJ",
+      "name": "New York Jets",
       "pos": "DEF",
-      "team": "NYG",
+      "team": "NYJ",
       "injury": null,
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 22052
+      "adds": 20924
     },
     {
       "id": "11762",
@@ -4102,18 +4091,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 573,
-      "adds": 19992
+      "adds": 16198
     },
     {
-      "id": "12185",
-      "name": "Spencer Shrader",
-      "pos": "K",
-      "team": "IND",
+      "id": "NYG",
+      "name": "New York Giants",
+      "pos": "DEF",
+      "team": "NYG",
       "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 355,
-      "adds": 14384
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 14572
     },
     {
       "id": "NO",
@@ -4124,7 +4113,18 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 13685
+      "adds": 11960
+    },
+    {
+      "id": "12185",
+      "name": "Spencer Shrader",
+      "pos": "K",
+      "team": "IND",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 355,
+      "adds": 10198
     },
     {
       "id": "8205",
@@ -4133,9 +4133,9 @@
       "team": "DET",
       "injury": "Out",
       "status": "Active",
-      "depth": 2,
+      "depth": 3,
       "rank": 151,
-      "adds": 13304
+      "adds": 9800
     },
     {
       "id": "6865",
@@ -4146,7 +4146,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 136,
-      "adds": 12576
+      "adds": 9144
     },
     {
       "id": "PIT",
@@ -4157,7 +4157,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 12426
+      "adds": 8892
     },
     {
       "id": "11533",
@@ -4168,29 +4168,29 @@
       "status": "Active",
       "depth": 1,
       "rank": 91,
-      "adds": 11088
+      "adds": 8379
     },
     {
-      "id": "3678",
-      "name": "Wil Lutz",
-      "pos": "K",
-      "team": "DEN",
+      "id": "11237",
+      "name": "Jacob Saylors",
+      "pos": "RB",
+      "team": "DET",
       "injury": null,
       "status": "Active",
-      "depth": 1,
-      "rank": 177,
-      "adds": 8495
+      "depth": 2,
+      "rank": 644,
+      "adds": 7385
     },
     {
-      "id": "4972",
-      "name": "Mason Rudolph",
+      "id": "829",
+      "name": "Andy Dalton",
       "pos": "QB",
-      "team": "PIT",
+      "team": "ATL",
       "injury": null,
       "status": "Active",
       "depth": 1,
-      "rank": 655,
-      "adds": 7682
+      "rank": 657,
+      "adds": 6650
     }
   ]
 }
