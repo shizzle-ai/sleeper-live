@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-19T20:34:28.988Z",
+  "generated_at": "2026-12-19T23:26:13.859Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -781,7 +781,7 @@
           "name": "Zach Charbonnet",
           "pos": "RB",
           "team": "SEA",
-          "injury": "Questionable",
+          "injury": "PUP",
           "status": "Active",
           "depth": 1,
           "rank": 101
@@ -1596,7 +1596,7 @@
           "name": "Malik Willis",
           "pos": "QB",
           "team": "MIA",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 1,
           "rank": 122
@@ -3296,9 +3296,9 @@
         "name": "Brian Robinson Jr.",
         "pos": "RB",
         "team": "ATL",
-        "injury": "IR",
+        "injury": null,
         "status": "Active",
-        "depth": 5,
+        "depth": 2,
         "rank": 80
       },
       {
@@ -3842,7 +3842,7 @@
         "name": "Tyler Loop",
         "pos": "K",
         "team": "BAL",
-        "injury": "IR",
+        "injury": "Questionable",
         "status": "Active",
         "depth": 1,
         "rank": 150
@@ -3981,7 +3981,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 690,
-      "adds": 352896
+      "adds": 347792
     },
     {
       "id": "7694",
@@ -3992,7 +3992,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 597,
-      "adds": 215912
+      "adds": 219124
     },
     {
       "id": "WAS",
@@ -4003,7 +4003,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 58058
+      "adds": 67627
     },
     {
       "id": "5119",
@@ -4014,7 +4014,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 582,
-      "adds": 56690
+      "adds": 60450
     },
     {
       "id": "13424",
@@ -4025,7 +4025,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 375,
-      "adds": 34528
+      "adds": 33224
     },
     {
       "id": "1433",
@@ -4036,7 +4036,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 674,
-      "adds": 22272
+      "adds": 26528
     },
     {
       "id": "3271",
@@ -4047,18 +4047,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 652,
-      "adds": 21186
-    },
-    {
-      "id": "11237",
-      "name": "Jacob Saylors",
-      "pos": "RB",
-      "team": "DET",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 644,
-      "adds": 15775
+      "adds": 22158
     },
     {
       "id": "11762",
@@ -4069,18 +4058,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 573,
-      "adds": 14497
+      "adds": 15883
     },
     {
-      "id": "11648",
-      "name": "Kedon Slovis",
-      "pos": "QB",
-      "team": "ARI",
+      "id": "11237",
+      "name": "Jacob Saylors",
+      "pos": "RB",
+      "team": "DET",
       "injury": null,
       "status": "Active",
-      "depth": 1,
-      "rank": 591,
-      "adds": 13152
+      "depth": 2,
+      "rank": 644,
+      "adds": 13920
     },
     {
       "id": "NYJ",
@@ -4091,7 +4080,18 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 12572
+      "adds": 13788
+    },
+    {
+      "id": "11648",
+      "name": "Kedon Slovis",
+      "pos": "QB",
+      "team": "ARI",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 591,
+      "adds": 13570
     },
     {
       "id": "4144",
@@ -4102,7 +4102,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 695,
-      "adds": 11452
+      "adds": 11165
     },
     {
       "id": "NYG",
@@ -4113,7 +4113,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 8960
+      "adds": 10772
     },
     {
       "id": "NO",
@@ -4124,7 +4124,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 8725
+      "adds": 9120
     },
     {
       "id": "12185",
@@ -4135,7 +4135,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 355,
-      "adds": 7394
+      "adds": 8560
     },
     {
       "id": "3155",
@@ -4146,29 +4146,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 674,
-      "adds": 5895
-    },
-    {
-      "id": "3678",
-      "name": "Wil Lutz",
-      "pos": "K",
-      "team": "DEN",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 177,
-      "adds": 5345
-    },
-    {
-      "id": "11533",
-      "name": "Brandon Aubrey",
-      "pos": "K",
-      "team": "DAL",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 91,
-      "adds": 5278
+      "adds": 7500
     },
     {
       "id": "PIT",
@@ -4179,18 +4157,40 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 5043
+      "adds": 6195
     },
     {
-      "id": "6865",
-      "name": "Colby Parkinson",
-      "pos": "TE",
-      "team": "LAR",
+      "id": "3678",
+      "name": "Wil Lutz",
+      "pos": "K",
+      "team": "DEN",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 177,
+      "adds": 6165
+    },
+    {
+      "id": "11533",
+      "name": "Brandon Aubrey",
+      "pos": "K",
+      "team": "DAL",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 91,
+      "adds": 5789
+    },
+    {
+      "id": "8154",
+      "name": "Brian Robinson Jr.",
+      "pos": "RB",
+      "team": "ATL",
       "injury": null,
       "status": "Active",
       "depth": 2,
-      "rank": 136,
-      "adds": 4716
+      "rank": 80,
+      "adds": 5298
     }
   ]
 }
