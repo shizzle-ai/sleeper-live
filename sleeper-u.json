@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-19T13:28:56.564Z",
+  "generated_at": "2026-12-19T17:47:15.826Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -3838,6 +3838,16 @@
         "rank": 124
       },
       {
+        "id": "12711",
+        "name": "Tyler Loop",
+        "pos": "K",
+        "team": "BAL",
+        "injury": "IR",
+        "status": "Active",
+        "depth": 1,
+        "rank": 150
+      },
+      {
         "id": "4227",
         "name": "Harrison Butker",
         "pos": "K",
@@ -3876,16 +3886,6 @@
         "status": "Active",
         "depth": 1,
         "rank": 177
-      },
-      {
-        "id": "6650",
-        "name": "Chase McLaughlin",
-        "pos": "K",
-        "team": "TB",
-        "injury": null,
-        "status": "Active",
-        "depth": 1,
-        "rank": 199
       }
     ],
     "DEF": [
@@ -3981,7 +3981,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 690,
-      "adds": 362456
+      "adds": 410584
     },
     {
       "id": "7694",
@@ -3992,7 +3992,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 597,
-      "adds": 260648
+      "adds": 230724
     },
     {
       "id": "5119",
@@ -4003,7 +4003,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 582,
-      "adds": 61355
+      "adds": 57330
     },
     {
       "id": "WAS",
@@ -4014,7 +4014,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 61222
+      "adds": 56203
     },
     {
       "id": "13424",
@@ -4025,7 +4025,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 375,
-      "adds": 34512
+      "adds": 35040
     },
     {
       "id": "3271",
@@ -4036,7 +4036,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 652,
-      "adds": 23328
+      "adds": 21537
     },
     {
       "id": "1433",
@@ -4047,29 +4047,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 674,
-      "adds": 20352
-    },
-    {
-      "id": "11648",
-      "name": "Kedon Slovis",
-      "pos": "QB",
-      "team": "ARI",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 591,
-      "adds": 19364
-    },
-    {
-      "id": "4144",
-      "name": "Jonnu Smith",
-      "pos": "TE",
-      "team": "GB",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 695,
-      "adds": 16611
+      "adds": 21152
     },
     {
       "id": "11762",
@@ -4080,18 +4058,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 573,
-      "adds": 14784
+      "adds": 14455
     },
     {
-      "id": "NYJ",
-      "name": "New York Jets",
-      "pos": "DEF",
-      "team": "NYJ",
+      "id": "11648",
+      "name": "Kedon Slovis",
+      "pos": "QB",
+      "team": "ARI",
       "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 13410
+      "status": "Active",
+      "depth": 1,
+      "rank": 591,
+      "adds": 14214
     },
     {
       "id": "11237",
@@ -4102,7 +4080,29 @@
       "status": "Active",
       "depth": 2,
       "rank": 644,
-      "adds": 11130
+      "adds": 13690
+    },
+    {
+      "id": "4144",
+      "name": "Jonnu Smith",
+      "pos": "TE",
+      "team": "GB",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 695,
+      "adds": 13216
+    },
+    {
+      "id": "NYJ",
+      "name": "New York Jets",
+      "pos": "DEF",
+      "team": "NYJ",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 12480
     },
     {
       "id": "NO",
@@ -4113,7 +4113,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 10235
+      "adds": 9140
     },
     {
       "id": "NYG",
@@ -4124,7 +4124,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 9076
+      "adds": 8372
     },
     {
       "id": "12185",
@@ -4135,51 +4135,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 355,
-      "adds": 7570
-    },
-    {
-      "id": "829",
-      "name": "Andy Dalton",
-      "pos": "QB",
-      "team": "ATL",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 657,
-      "adds": 6448
-    },
-    {
-      "id": "6865",
-      "name": "Colby Parkinson",
-      "pos": "TE",
-      "team": "LAR",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 136,
-      "adds": 6294
-    },
-    {
-      "id": "11533",
-      "name": "Brandon Aubrey",
-      "pos": "K",
-      "team": "DAL",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 91,
-      "adds": 6181
-    },
-    {
-      "id": "8205",
-      "name": "Isiah Pacheco",
-      "pos": "RB",
-      "team": "DET",
-      "injury": "Out",
-      "status": "Active",
-      "depth": 3,
-      "rank": 151,
-      "adds": 6016
+      "adds": 7152
     },
     {
       "id": "3155",
@@ -4190,7 +4146,51 @@
       "status": "Active",
       "depth": 1,
       "rank": 674,
-      "adds": 5635
+      "adds": 5575
+    },
+    {
+      "id": "11533",
+      "name": "Brandon Aubrey",
+      "pos": "K",
+      "team": "DAL",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 91,
+      "adds": 5278
+    },
+    {
+      "id": "6865",
+      "name": "Colby Parkinson",
+      "pos": "TE",
+      "team": "LAR",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 136,
+      "adds": 5250
+    },
+    {
+      "id": "3678",
+      "name": "Wil Lutz",
+      "pos": "K",
+      "team": "DEN",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 177,
+      "adds": 5185
+    },
+    {
+      "id": "PIT",
+      "name": "Pittsburgh Steelers",
+      "pos": "DEF",
+      "team": "PIT",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 5049
     }
   ]
 }
