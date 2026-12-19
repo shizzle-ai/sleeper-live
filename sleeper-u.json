@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-19T07:28:33.974Z",
+  "generated_at": "2026-12-19T13:28:56.564Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -1598,7 +1598,7 @@
           "team": "MIA",
           "injury": "IR",
           "status": "Inactive",
-          "depth": 2,
+          "depth": 1,
           "rank": 122
         },
         {
@@ -3590,7 +3590,7 @@
         "team": "LAC",
         "injury": "Out",
         "status": "Active",
-        "depth": 8,
+        "depth": 7,
         "rank": 179
       },
       {
@@ -3981,7 +3981,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 690,
-      "adds": 333496
+      "adds": 362456
     },
     {
       "id": "7694",
@@ -3992,18 +3992,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 597,
-      "adds": 271448
-    },
-    {
-      "id": "WAS",
-      "name": "Washington Commanders",
-      "pos": "DEF",
-      "team": "WAS",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 64652
+      "adds": 260648
     },
     {
       "id": "5119",
@@ -4014,7 +4003,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 582,
-      "adds": 64005
+      "adds": 61355
+    },
+    {
+      "id": "WAS",
+      "name": "Washington Commanders",
+      "pos": "DEF",
+      "team": "WAS",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 61222
     },
     {
       "id": "13424",
@@ -4025,7 +4025,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 375,
-      "adds": 33600
+      "adds": 34512
     },
     {
       "id": "3271",
@@ -4036,7 +4036,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 652,
-      "adds": 23976
+      "adds": 23328
     },
     {
       "id": "1433",
@@ -4047,7 +4047,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 674,
-      "adds": 20448
+      "adds": 20352
     },
     {
       "id": "11648",
@@ -4058,7 +4058,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 591,
-      "adds": 19536
+      "adds": 19364
     },
     {
       "id": "4144",
@@ -4069,7 +4069,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 695,
-      "adds": 17402
+      "adds": 16611
     },
     {
       "id": "11762",
@@ -4080,7 +4080,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 573,
-      "adds": 14427
+      "adds": 14784
     },
     {
       "id": "NYJ",
@@ -4091,29 +4091,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 14186
-    },
-    {
-      "id": "NO",
-      "name": "New Orleans Saints",
-      "pos": "DEF",
-      "team": "NO",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 10310
-    },
-    {
-      "id": "NYG",
-      "name": "New York Giants",
-      "pos": "DEF",
-      "team": "NYG",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 9680
+      "adds": 13410
     },
     {
       "id": "11237",
@@ -4124,7 +4102,29 @@
       "status": "Active",
       "depth": 2,
       "rank": 644,
-      "adds": 9485
+      "adds": 11130
+    },
+    {
+      "id": "NO",
+      "name": "New Orleans Saints",
+      "pos": "DEF",
+      "team": "NO",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 10235
+    },
+    {
+      "id": "NYG",
+      "name": "New York Giants",
+      "pos": "DEF",
+      "team": "NYG",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 9076
     },
     {
       "id": "12185",
@@ -4135,40 +4135,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 355,
-      "adds": 7752
-    },
-    {
-      "id": "8205",
-      "name": "Isiah Pacheco",
-      "pos": "RB",
-      "team": "DET",
-      "injury": "Out",
-      "status": "Active",
-      "depth": 3,
-      "rank": 151,
-      "adds": 6984
-    },
-    {
-      "id": "6865",
-      "name": "Colby Parkinson",
-      "pos": "TE",
-      "team": "LAR",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 136,
-      "adds": 6858
-    },
-    {
-      "id": "11533",
-      "name": "Brandon Aubrey",
-      "pos": "K",
-      "team": "DAL",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 91,
-      "adds": 6489
+      "adds": 7570
     },
     {
       "id": "829",
@@ -4179,18 +4146,51 @@
       "status": "Active",
       "depth": 1,
       "rank": 657,
-      "adds": 6418
+      "adds": 6448
     },
     {
-      "id": "PIT",
-      "name": "Pittsburgh Steelers",
-      "pos": "DEF",
-      "team": "PIT",
+      "id": "6865",
+      "name": "Colby Parkinson",
+      "pos": "TE",
+      "team": "LAR",
       "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 5904
+      "status": "Active",
+      "depth": 2,
+      "rank": 136,
+      "adds": 6294
+    },
+    {
+      "id": "11533",
+      "name": "Brandon Aubrey",
+      "pos": "K",
+      "team": "DAL",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 91,
+      "adds": 6181
+    },
+    {
+      "id": "8205",
+      "name": "Isiah Pacheco",
+      "pos": "RB",
+      "team": "DET",
+      "injury": "Out",
+      "status": "Active",
+      "depth": 3,
+      "rank": 151,
+      "adds": 6016
+    },
+    {
+      "id": "3155",
+      "name": "Laquon Treadwell",
+      "pos": "WR",
+      "team": "IND",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 674,
+      "adds": 5635
     }
   ]
 }
