@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-19T23:26:13.859Z",
+  "generated_at": "2026-12-20T02:03:55.873Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -273,7 +273,7 @@
       "team": "PimpShizzle",
       "is_me": true,
       "matchup_id": 2,
-      "points": 13.8,
+      "points": 15.8,
       "starters": [
         {
           "id": "6770",
@@ -385,12 +385,12 @@
         13.8,
         0,
         0,
-        0,
+        2,
         0
       ],
       "players_points": {
         "1166": 0,
-        "2020": 0,
+        "2020": 2,
         "4046": 0,
         "4199": 0,
         "4217": 13.8,
@@ -398,7 +398,7 @@
         "6803": 0,
         "7567": 0,
         "8150": 0,
-        "10236": 0,
+        "10236": 1.6,
         "11584": 0,
         "12514": 0,
         "12533": 0,
@@ -413,7 +413,7 @@
       "team": "Bijan Mustard",
       "is_me": false,
       "matchup_id": 2,
-      "points": 10,
+      "points": 26.54,
       "starters": [
         {
           "id": "11560",
@@ -517,20 +517,20 @@
         }
       ],
       "starters_points": [
+        13.24,
         0,
         0,
         0,
+        4.3,
         0,
         0,
         0,
-        0,
-        0,
-        0,
+        -1,
         10
       ],
       "players_points": {
         "3257": 0,
-        "7042": 0,
+        "7042": -1,
         "7526": 0,
         "8130": 0,
         "9506": 0,
@@ -538,12 +538,12 @@
         "9754": 12.2,
         "9758": 0,
         "9997": 0,
-        "11560": 0,
+        "11560": 13.24,
         "11628": 0,
         "12495": 0,
-        "12519": 0,
+        "12519": 4.3,
         "12529": 0,
-        "12534": 0,
+        "12534": 11.3,
         "13276": 0,
         "SF": 10
       }
@@ -781,7 +781,7 @@
           "name": "Zach Charbonnet",
           "pos": "RB",
           "team": "SEA",
-          "injury": "PUP",
+          "injury": "Out",
           "status": "Active",
           "depth": 1,
           "rank": 101
@@ -1123,7 +1123,7 @@
           "name": "Saquon Barkley",
           "pos": "RB",
           "team": "PHI",
-          "injury": null,
+          "injury": "Out",
           "status": "Active",
           "depth": 1,
           "rank": 10
@@ -1239,7 +1239,7 @@
           "team": "CHI",
           "injury": "Out",
           "status": "Active",
-          "depth": 6,
+          "depth": 7,
           "rank": 37
         },
         {
@@ -1269,16 +1269,6 @@
         "fpts_against": 1806.88
       },
       "starters": [
-        {
-          "id": "10218",
-          "name": "Xavier Hutchinson",
-          "pos": "WR",
-          "team": "HOU",
-          "injury": null,
-          "status": "Active",
-          "depth": 3,
-          "rank": 679
-        },
         {
           "id": "11586",
           "name": "Blake Corum",
@@ -1350,6 +1340,16 @@
           "rank": 56
         },
         {
+          "id": "9487",
+          "name": "Parker Washington",
+          "pos": "WR",
+          "team": "JAX",
+          "injury": null,
+          "status": "Active",
+          "depth": 1,
+          "rank": 68
+        },
+        {
           "id": "9488",
           "name": "Jaxon Smith-Njigba",
           "pos": "WR",
@@ -1371,6 +1371,16 @@
         }
       ],
       "bench": [
+        {
+          "id": "10218",
+          "name": "Xavier Hutchinson",
+          "pos": "WR",
+          "team": "HOU",
+          "injury": null,
+          "status": "Active",
+          "depth": 3,
+          "rank": 679
+        },
         {
           "id": "11646",
           "name": "Jalen Coker",
@@ -1420,16 +1430,6 @@
           "status": "Active",
           "depth": 1,
           "rank": 30
-        },
-        {
-          "id": "9487",
-          "name": "Parker Washington",
-          "pos": "WR",
-          "team": "JAX",
-          "injury": null,
-          "status": "Active",
-          "depth": 1,
-          "rank": 68
         }
       ],
       "reserve": [],
@@ -2159,7 +2159,7 @@
           "name": "DeVonta Smith",
           "pos": "WR",
           "team": "PHI",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 1,
           "rank": 33
@@ -2330,7 +2330,7 @@
           "name": "Joe Milton",
           "pos": "QB",
           "team": "PHI",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 1,
           "rank": 503
@@ -2404,7 +2404,7 @@
           "team": "HOU",
           "injury": "IR",
           "status": "Inactive",
-          "depth": 3,
+          "depth": 4,
           "rank": 42
         }
       ],
@@ -3176,7 +3176,7 @@
         "team": "ATL",
         "injury": null,
         "status": "Active",
-        "depth": null,
+        "depth": 2,
         "rank": 132
       },
       {
@@ -3216,7 +3216,7 @@
         "team": "JAX",
         "injury": null,
         "status": "Active",
-        "depth": null,
+        "depth": 3,
         "rank": 278
       },
       {
@@ -3981,7 +3981,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 690,
-      "adds": 347792
+      "adds": 346624
     },
     {
       "id": "7694",
@@ -3992,7 +3992,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 597,
-      "adds": 219124
+      "adds": 218608
     },
     {
       "id": "WAS",
@@ -4003,7 +4003,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 67627
+      "adds": 75495
     },
     {
       "id": "5119",
@@ -4014,7 +4014,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 582,
-      "adds": 60450
+      "adds": 64095
     },
     {
       "id": "13424",
@@ -4025,7 +4025,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 375,
-      "adds": 33224
+      "adds": 33632
     },
     {
       "id": "1433",
@@ -4036,7 +4036,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 674,
-      "adds": 26528
+      "adds": 29544
     },
     {
       "id": "3271",
@@ -4047,7 +4047,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 652,
-      "adds": 22158
+      "adds": 23229
     },
     {
       "id": "11762",
@@ -4058,18 +4058,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 573,
-      "adds": 15883
-    },
-    {
-      "id": "11237",
-      "name": "Jacob Saylors",
-      "pos": "RB",
-      "team": "DET",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 644,
-      "adds": 13920
+      "adds": 16919
     },
     {
       "id": "NYJ",
@@ -4080,7 +4069,18 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 13788
+      "adds": 14614
+    },
+    {
+      "id": "11237",
+      "name": "Jacob Saylors",
+      "pos": "RB",
+      "team": "DET",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 644,
+      "adds": 13740
     },
     {
       "id": "11648",
@@ -4091,18 +4091,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 591,
-      "adds": 13570
-    },
-    {
-      "id": "4144",
-      "name": "Jonnu Smith",
-      "pos": "TE",
-      "team": "GB",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 695,
-      "adds": 11165
+      "adds": 13088
     },
     {
       "id": "NYG",
@@ -4113,7 +4102,18 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 10772
+      "adds": 12052
+    },
+    {
+      "id": "4144",
+      "name": "Jonnu Smith",
+      "pos": "TE",
+      "team": "GB",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 695,
+      "adds": 11333
     },
     {
       "id": "NO",
@@ -4124,7 +4124,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 9120
+      "adds": 9680
     },
     {
       "id": "12185",
@@ -4135,7 +4135,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 355,
-      "adds": 8560
+      "adds": 9304
     },
     {
       "id": "3155",
@@ -4146,7 +4146,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 674,
-      "adds": 7500
+      "adds": 8610
     },
     {
       "id": "PIT",
@@ -4157,7 +4157,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 6195
+      "adds": 7467
     },
     {
       "id": "3678",
@@ -4168,7 +4168,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 177,
-      "adds": 6165
+      "adds": 6800
     },
     {
       "id": "11533",
@@ -4179,7 +4179,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 91,
-      "adds": 5789
+      "adds": 6125
     },
     {
       "id": "8154",
@@ -4190,7 +4190,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 80,
-      "adds": 5298
+      "adds": 6048
     }
   ]
 }
