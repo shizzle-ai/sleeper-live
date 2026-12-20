@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-20T02:03:55.873Z",
+  "generated_at": "2026-12-20T07:55:19.167Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -273,7 +273,7 @@
       "team": "PimpShizzle",
       "is_me": true,
       "matchup_id": 2,
-      "points": 15.8,
+      "points": 16.8,
       "starters": [
         {
           "id": "6770",
@@ -385,12 +385,12 @@
         13.8,
         0,
         0,
-        2,
+        3,
         0
       ],
       "players_points": {
         "1166": 0,
-        "2020": 2,
+        "2020": 3,
         "4046": 0,
         "4199": 0,
         "4217": 13.8,
@@ -413,7 +413,7 @@
       "team": "Bijan Mustard",
       "is_me": false,
       "matchup_id": 2,
-      "points": 26.54,
+      "points": 71.74,
       "starters": [
         {
           "id": "11560",
@@ -517,20 +517,20 @@
         }
       ],
       "starters_points": [
-        13.24,
+        32.54,
         0,
         0,
         0,
-        4.3,
+        21.2,
         0,
         0,
         0,
-        -1,
+        8,
         10
       ],
       "players_points": {
         "3257": 0,
-        "7042": -1,
+        "7042": 8,
         "7526": 0,
         "8130": 0,
         "9506": 0,
@@ -538,12 +538,12 @@
         "9754": 12.2,
         "9758": 0,
         "9997": 0,
-        "11560": 13.24,
+        "11560": 32.54,
         "11628": 0,
         "12495": 0,
-        "12519": 4.3,
+        "12519": 21.2,
         "12529": 0,
-        "12534": 11.3,
+        "12534": 12.9,
         "13276": 0,
         "SF": 10
       }
@@ -1159,10 +1159,10 @@
           "rank": 29
         },
         {
-          "id": "CAR",
-          "name": "Carolina Panthers",
+          "id": "WAS",
+          "name": "Washington Commanders",
           "pos": "DEF",
-          "team": "CAR",
+          "team": "WAS",
           "injury": null,
           "status": null,
           "depth": null,
@@ -1201,14 +1201,14 @@
           "rank": 161
         },
         {
-          "id": "12520",
-          "name": "Xavier Restrepo",
-          "pos": "WR",
-          "team": "TEN",
+          "id": "12472",
+          "name": "Raheim Sanders",
+          "pos": "RB",
+          "team": "CLE",
           "injury": null,
           "status": "Active",
-          "depth": 3,
-          "rank": 633
+          "depth": 1,
+          "rank": 690
         },
         {
           "id": "4993",
@@ -2977,6 +2977,90 @@
   ],
   "recent_transactions": [
     {
+      "transaction_id": "1440199851206770688",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797732911448,
+      "adds": [
+        {
+          "player": {
+            "id": "WAS",
+            "name": "Washington Commanders",
+            "pos": "DEF",
+            "team": "WAS",
+            "injury": null,
+            "status": null,
+            "depth": null,
+            "rank": null
+          },
+          "roster_id": 3,
+          "team": "D’s Nuts"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "id": "CAR",
+            "name": "Carolina Panthers",
+            "pos": "DEF",
+            "team": "CAR",
+            "injury": null,
+            "status": null,
+            "depth": null,
+            "rank": null
+          },
+          "roster_id": 3,
+          "team": "D’s Nuts"
+        }
+      ],
+      "roster_ids": [
+        3
+      ],
+      "waiver_bid": null
+    },
+    {
+      "transaction_id": "1440199507831701504",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797732829582,
+      "adds": [
+        {
+          "player": {
+            "id": "12472",
+            "name": "Raheim Sanders",
+            "pos": "RB",
+            "team": "CLE",
+            "injury": null,
+            "status": "Active",
+            "depth": 1,
+            "rank": 690
+          },
+          "roster_id": 3,
+          "team": "D’s Nuts"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "id": "12520",
+            "name": "Xavier Restrepo",
+            "pos": "WR",
+            "team": "TEN",
+            "injury": null,
+            "status": "Active",
+            "depth": 3,
+            "rank": 633
+          },
+          "roster_id": 3,
+          "team": "D’s Nuts"
+        }
+      ],
+      "roster_ids": [
+        3
+      ],
+      "waiver_bid": null
+    },
+    {
       "transaction_id": "1439627855217586176",
       "type": "free_agent",
       "status": "complete",
@@ -3973,17 +4057,6 @@
   },
   "trending_unrostered_adds": [
     {
-      "id": "12472",
-      "name": "Raheim Sanders",
-      "pos": "RB",
-      "team": "CLE",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 690,
-      "adds": 346624
-    },
-    {
       "id": "7694",
       "name": "Tommy Tremble",
       "pos": "TE",
@@ -3992,18 +4065,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 597,
-      "adds": 218608
-    },
-    {
-      "id": "WAS",
-      "name": "Washington Commanders",
-      "pos": "DEF",
-      "team": "WAS",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 75495
+      "adds": 217956
     },
     {
       "id": "5119",
@@ -4014,7 +4076,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 582,
-      "adds": 64095
+      "adds": 67045
     },
     {
       "id": "13424",
@@ -4036,7 +4098,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 674,
-      "adds": 29544
+      "adds": 33344
     },
     {
       "id": "3271",
@@ -4047,7 +4109,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 652,
-      "adds": 23229
+      "adds": 25281
     },
     {
       "id": "11762",
@@ -4058,7 +4120,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 573,
-      "adds": 16919
+      "adds": 17647
     },
     {
       "id": "NYJ",
@@ -4069,7 +4131,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 14614
+      "adds": 14834
     },
     {
       "id": "11237",
@@ -4080,7 +4142,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 644,
-      "adds": 13740
+      "adds": 13320
     },
     {
       "id": "11648",
@@ -4091,7 +4153,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 591,
-      "adds": 13088
+      "adds": 12602
     },
     {
       "id": "NYG",
@@ -4102,7 +4164,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 12052
+      "adds": 12568
     },
     {
       "id": "4144",
@@ -4113,7 +4175,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 695,
-      "adds": 11333
+      "adds": 11095
     },
     {
       "id": "NO",
@@ -4124,18 +4186,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 9680
-    },
-    {
-      "id": "12185",
-      "name": "Spencer Shrader",
-      "pos": "K",
-      "team": "IND",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 355,
-      "adds": 9304
+      "adds": 10455
     },
     {
       "id": "3155",
@@ -4146,7 +4197,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 674,
-      "adds": 8610
+      "adds": 10070
+    },
+    {
+      "id": "12185",
+      "name": "Spencer Shrader",
+      "pos": "K",
+      "team": "IND",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 355,
+      "adds": 9926
     },
     {
       "id": "PIT",
@@ -4157,7 +4219,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 7467
+      "adds": 8322
     },
     {
       "id": "3678",
@@ -4168,7 +4230,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 177,
-      "adds": 6800
+      "adds": 7470
     },
     {
       "id": "11533",
@@ -4179,7 +4241,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 91,
-      "adds": 6125
+      "adds": 6664
     },
     {
       "id": "8154",
@@ -4190,7 +4252,29 @@
       "status": "Active",
       "depth": 2,
       "rank": 80,
-      "adds": 6048
+      "adds": 6588
+    },
+    {
+      "id": "9225",
+      "name": "Tank Bigsby",
+      "pos": "RB",
+      "team": "PHI",
+      "injury": null,
+      "status": "Active",
+      "depth": 3,
+      "rank": 147,
+      "adds": 6419
+    },
+    {
+      "id": "6865",
+      "name": "Colby Parkinson",
+      "pos": "TE",
+      "team": "LAR",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 136,
+      "adds": 5490
     }
   ]
 }
