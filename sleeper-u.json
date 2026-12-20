@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-20T13:56:34.414Z",
+  "generated_at": "2026-12-20T18:06:55.482Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -273,7 +273,7 @@
       "team": "PimpShizzle",
       "is_me": true,
       "matchup_id": 2,
-      "points": 16.8,
+      "points": 27.24,
       "starters": [
         {
           "id": "6770",
@@ -377,7 +377,7 @@
         }
       ],
       "starters_points": [
-        0,
+        0.44,
         0,
         0,
         0,
@@ -386,7 +386,7 @@
         0,
         0,
         3,
-        0
+        10
       ],
       "players_points": {
         "1166": 0,
@@ -394,7 +394,7 @@
         "4046": 0,
         "4199": 0,
         "4217": 13.8,
-        "6770": 0,
+        "6770": 0.44,
         "6803": 0,
         "7567": 0,
         "8150": 0,
@@ -405,7 +405,7 @@
         "12718": 0,
         "12787": 0,
         "13670": 0,
-        "CLE": 0
+        "CLE": 10
       }
     },
     "opponent": {
@@ -413,7 +413,7 @@
       "team": "Bijan Mustard",
       "is_me": false,
       "matchup_id": 2,
-      "points": 71.74,
+      "points": 72.54,
       "starters": [
         {
           "id": "11560",
@@ -518,13 +518,13 @@
       ],
       "starters_points": [
         32.54,
-        0,
+        0.6,
         0,
         0,
         21.2,
         0,
         0,
-        0,
+        0.2,
         8,
         10
       ],
@@ -534,12 +534,12 @@
         "7526": 0,
         "8130": 0,
         "9506": 0,
-        "9509": 0,
+        "9509": 0.6,
         "9754": 12.2,
-        "9758": 0,
+        "9758": 0.2,
         "9997": 0,
         "11560": 32.54,
-        "11628": 0,
+        "11628": 1.5,
         "12495": 0,
         "12519": 21.2,
         "12529": 0,
@@ -823,7 +823,7 @@
           "name": "Denzel Boston",
           "pos": "WR",
           "team": "CLE",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": 2,
           "rank": 153
@@ -922,7 +922,7 @@
           "name": "Chris Boswell",
           "pos": "K",
           "team": "PIT",
-          "injury": "Questionable",
+          "injury": "Out",
           "status": "Active",
           "depth": 2,
           "rank": 151
@@ -1596,7 +1596,7 @@
           "name": "Malik Willis",
           "pos": "QB",
           "team": "MIA",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": 1,
           "rank": 122
@@ -1671,16 +1671,6 @@
           "rank": 37
         },
         {
-          "id": "12500",
-          "name": "Quinn Ewers",
-          "pos": "QB",
-          "team": "JAX",
-          "injury": null,
-          "status": "Active",
-          "depth": 1,
-          "rank": 532
-        },
-        {
           "id": "13968",
           "name": "Drew Stevens",
           "pos": "K",
@@ -1689,6 +1679,16 @@
           "status": "Active",
           "depth": 1,
           "rank": 630
+        },
+        {
+          "id": "2449",
+          "name": "Stefon Diggs",
+          "pos": "WR",
+          "team": "WAS",
+          "injury": null,
+          "status": "Active",
+          "depth": 1,
+          "rank": 105
         },
         {
           "id": "6786",
@@ -1763,14 +1763,14 @@
           "rank": 199
         },
         {
-          "id": "2449",
-          "name": "Stefon Diggs",
-          "pos": "WR",
-          "team": "WAS",
+          "id": "12500",
+          "name": "Quinn Ewers",
+          "pos": "QB",
+          "team": "JAX",
           "injury": null,
           "status": "Active",
           "depth": 1,
-          "rank": 105
+          "rank": 532
         },
         {
           "id": "7523",
@@ -1958,7 +1958,7 @@
           "name": "Ollie Gordon II",
           "pos": "RB",
           "team": "MIA",
-          "injury": "Questionable",
+          "injury": "Out",
           "status": "Active",
           "depth": 1,
           "rank": 385
@@ -2268,7 +2268,7 @@
           "name": "Samaje Perine",
           "pos": "RB",
           "team": "CIN",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": 2,
           "rank": 456
@@ -2561,7 +2561,7 @@
           "name": "Darren Waller",
           "pos": "TE",
           "team": "CAR",
-          "injury": "Doubtful",
+          "injury": "Out",
           "status": "Active",
           "depth": 3,
           "rank": 355
@@ -2912,7 +2912,7 @@
           "name": "Antonio Williams",
           "pos": "WR",
           "team": "WAS",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": 2,
           "rank": 156
@@ -3338,7 +3338,7 @@
         "name": "Drew Allar",
         "pos": "QB",
         "team": "PIT",
-        "injury": null,
+        "injury": "Out",
         "status": "Active",
         "depth": 3,
         "rank": 362
@@ -3400,7 +3400,7 @@
         "name": "MarShawn Lloyd",
         "pos": "RB",
         "team": "GB",
-        "injury": null,
+        "injury": "Out",
         "status": "Active",
         "depth": 3,
         "rank": 98
@@ -3632,7 +3632,7 @@
         "name": "Kayshon Boutte",
         "pos": "WR",
         "team": "HOU",
-        "injury": null,
+        "injury": "Out",
         "status": "Active",
         "depth": 5,
         "rank": 164
@@ -3926,7 +3926,7 @@
         "name": "Tyler Loop",
         "pos": "K",
         "team": "BAL",
-        "injury": "Questionable",
+        "injury": null,
         "status": "Active",
         "depth": 1,
         "rank": 150
@@ -4065,7 +4065,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 597,
-      "adds": 215288
+      "adds": 259744
     },
     {
       "id": "5119",
@@ -4076,7 +4076,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 582,
-      "adds": 67230
+      "adds": 128400
     },
     {
       "id": "1433",
@@ -4087,7 +4087,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 674,
-      "adds": 34576
+      "adds": 102544
     },
     {
       "id": "13424",
@@ -4098,7 +4098,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 375,
-      "adds": 33304
+      "adds": 41712
     },
     {
       "id": "3271",
@@ -4109,117 +4109,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 652,
-      "adds": 26037
-    },
-    {
-      "id": "11762",
-      "name": "Anthony Gould",
-      "pos": "WR",
-      "team": "IND",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 573,
-      "adds": 17731
-    },
-    {
-      "id": "NYJ",
-      "name": "New York Jets",
-      "pos": "DEF",
-      "team": "NYJ",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 14848
-    },
-    {
-      "id": "NYG",
-      "name": "New York Giants",
-      "pos": "DEF",
-      "team": "NYG",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 12664
-    },
-    {
-      "id": "11237",
-      "name": "Jacob Saylors",
-      "pos": "RB",
-      "team": "DET",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 644,
-      "adds": 12545
-    },
-    {
-      "id": "11648",
-      "name": "Kedon Slovis",
-      "pos": "QB",
-      "team": "ARI",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 591,
-      "adds": 12178
-    },
-    {
-      "id": "NO",
-      "name": "New Orleans Saints",
-      "pos": "DEF",
-      "team": "NO",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 10860
-    },
-    {
-      "id": "4144",
-      "name": "Jonnu Smith",
-      "pos": "TE",
-      "team": "GB",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 695,
-      "adds": 10731
-    },
-    {
-      "id": "3155",
-      "name": "Laquon Treadwell",
-      "pos": "WR",
-      "team": "IND",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 674,
-      "adds": 10700
-    },
-    {
-      "id": "12185",
-      "name": "Spencer Shrader",
-      "pos": "K",
-      "team": "IND",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 355,
-      "adds": 9998
-    },
-    {
-      "id": "PIT",
-      "name": "Pittsburgh Steelers",
-      "pos": "DEF",
-      "team": "PIT",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 8442
+      "adds": 36279
     },
     {
       "id": "3678",
@@ -4230,18 +4120,117 @@
       "status": "Active",
       "depth": 1,
       "rank": 177,
-      "adds": 7790
+      "adds": 24715
     },
     {
-      "id": "8154",
-      "name": "Brian Robinson Jr.",
-      "pos": "RB",
-      "team": "ATL",
+      "id": "11762",
+      "name": "Anthony Gould",
+      "pos": "WR",
+      "team": "IND",
       "injury": null,
       "status": "Active",
       "depth": 2,
-      "rank": 80,
-      "adds": 7086
+      "rank": 573,
+      "adds": 22190
+    },
+    {
+      "id": "6650",
+      "name": "Chase McLaughlin",
+      "pos": "K",
+      "team": "TB",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 199,
+      "adds": 19528
+    },
+    {
+      "id": "12185",
+      "name": "Spencer Shrader",
+      "pos": "K",
+      "team": "IND",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 355,
+      "adds": 18882
+    },
+    {
+      "id": "NYJ",
+      "name": "New York Jets",
+      "pos": "DEF",
+      "team": "NYJ",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 18842
+    },
+    {
+      "id": "NYG",
+      "name": "New York Giants",
+      "pos": "DEF",
+      "team": "NYG",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 15616
+    },
+    {
+      "id": "3155",
+      "name": "Laquon Treadwell",
+      "pos": "WR",
+      "team": "IND",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 674,
+      "adds": 15125
+    },
+    {
+      "id": "NO",
+      "name": "New Orleans Saints",
+      "pos": "DEF",
+      "team": "NO",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 15020
+    },
+    {
+      "id": "4144",
+      "name": "Jonnu Smith",
+      "pos": "TE",
+      "team": "GB",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 695,
+      "adds": 14497
+    },
+    {
+      "id": "6528",
+      "name": "Joey Slye",
+      "pos": "K",
+      "team": "TEN",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 325,
+      "adds": 14337
+    },
+    {
+      "id": "11648",
+      "name": "Kedon Slovis",
+      "pos": "QB",
+      "team": "ARI",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 591,
+      "adds": 14008
     },
     {
       "id": "11533",
@@ -4252,29 +4241,40 @@
       "status": "Active",
       "depth": 1,
       "rank": 91,
-      "adds": 6972
+      "adds": 13720
     },
     {
-      "id": "9225",
-      "name": "Tank Bigsby",
+      "id": "11237",
+      "name": "Jacob Saylors",
       "pos": "RB",
-      "team": "PHI",
-      "injury": null,
-      "status": "Active",
-      "depth": 3,
-      "rank": 147,
-      "adds": 6636
-    },
-    {
-      "id": "6865",
-      "name": "Colby Parkinson",
-      "pos": "TE",
-      "team": "LAR",
+      "team": "DET",
       "injury": null,
       "status": "Active",
       "depth": 2,
-      "rank": 136,
-      "adds": 5694
+      "rank": 644,
+      "adds": 13645
+    },
+    {
+      "id": "13405",
+      "name": "Kaytron Allen",
+      "pos": "RB",
+      "team": "MIA",
+      "injury": null,
+      "status": "Active",
+      "depth": 3,
+      "rank": 157,
+      "adds": 11970
+    },
+    {
+      "id": "11643",
+      "name": "Jaylen Wright",
+      "pos": "RB",
+      "team": "MIA",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 174,
+      "adds": 11914
     }
   ]
 }
