@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-20T07:55:19.167Z",
+  "generated_at": "2026-12-20T13:56:34.414Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -924,7 +924,7 @@
           "team": "PIT",
           "injury": "Questionable",
           "status": "Active",
-          "depth": 1,
+          "depth": 2,
           "rank": 151
         },
         {
@@ -3452,7 +3452,7 @@
         "team": "LAC",
         "injury": "Out",
         "status": "Active",
-        "depth": 6,
+        "depth": 7,
         "rank": 141
       },
       {
@@ -4065,7 +4065,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 597,
-      "adds": 217956
+      "adds": 215288
     },
     {
       "id": "5119",
@@ -4076,18 +4076,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 582,
-      "adds": 67045
-    },
-    {
-      "id": "13424",
-      "name": "Seth McGowan",
-      "pos": "RB",
-      "team": "IND",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 375,
-      "adds": 33632
+      "adds": 67230
     },
     {
       "id": "1433",
@@ -4098,7 +4087,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 674,
-      "adds": 33344
+      "adds": 34576
+    },
+    {
+      "id": "13424",
+      "name": "Seth McGowan",
+      "pos": "RB",
+      "team": "IND",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 375,
+      "adds": 33304
     },
     {
       "id": "3271",
@@ -4109,7 +4109,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 652,
-      "adds": 25281
+      "adds": 26037
     },
     {
       "id": "11762",
@@ -4120,7 +4120,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 573,
-      "adds": 17647
+      "adds": 17731
     },
     {
       "id": "NYJ",
@@ -4131,29 +4131,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 14834
-    },
-    {
-      "id": "11237",
-      "name": "Jacob Saylors",
-      "pos": "RB",
-      "team": "DET",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 644,
-      "adds": 13320
-    },
-    {
-      "id": "11648",
-      "name": "Kedon Slovis",
-      "pos": "QB",
-      "team": "ARI",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 591,
-      "adds": 12602
+      "adds": 14848
     },
     {
       "id": "NYG",
@@ -4164,18 +4142,29 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 12568
+      "adds": 12664
     },
     {
-      "id": "4144",
-      "name": "Jonnu Smith",
-      "pos": "TE",
-      "team": "GB",
+      "id": "11237",
+      "name": "Jacob Saylors",
+      "pos": "RB",
+      "team": "DET",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 644,
+      "adds": 12545
+    },
+    {
+      "id": "11648",
+      "name": "Kedon Slovis",
+      "pos": "QB",
+      "team": "ARI",
       "injury": null,
       "status": "Active",
       "depth": 1,
-      "rank": 695,
-      "adds": 11095
+      "rank": 591,
+      "adds": 12178
     },
     {
       "id": "NO",
@@ -4186,7 +4175,18 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 10455
+      "adds": 10860
+    },
+    {
+      "id": "4144",
+      "name": "Jonnu Smith",
+      "pos": "TE",
+      "team": "GB",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 695,
+      "adds": 10731
     },
     {
       "id": "3155",
@@ -4197,7 +4197,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 674,
-      "adds": 10070
+      "adds": 10700
     },
     {
       "id": "12185",
@@ -4208,7 +4208,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 355,
-      "adds": 9926
+      "adds": 9998
     },
     {
       "id": "PIT",
@@ -4219,7 +4219,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 8322
+      "adds": 8442
     },
     {
       "id": "3678",
@@ -4230,18 +4230,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 177,
-      "adds": 7470
-    },
-    {
-      "id": "11533",
-      "name": "Brandon Aubrey",
-      "pos": "K",
-      "team": "DAL",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 91,
-      "adds": 6664
+      "adds": 7790
     },
     {
       "id": "8154",
@@ -4252,7 +4241,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 80,
-      "adds": 6588
+      "adds": 7086
+    },
+    {
+      "id": "11533",
+      "name": "Brandon Aubrey",
+      "pos": "K",
+      "team": "DAL",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 91,
+      "adds": 6972
     },
     {
       "id": "9225",
@@ -4263,7 +4263,7 @@
       "status": "Active",
       "depth": 3,
       "rank": 147,
-      "adds": 6419
+      "adds": 6636
     },
     {
       "id": "6865",
@@ -4274,7 +4274,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 136,
-      "adds": 5490
+      "adds": 5694
     }
   ]
 }
