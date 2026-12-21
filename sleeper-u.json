@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-21T00:35:49.583Z",
+  "generated_at": "2026-12-21T06:12:58.755Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -273,7 +273,7 @@
       "team": "PimpShizzle",
       "is_me": true,
       "matchup_id": 2,
-      "points": 73.28,
+      "points": 82.58,
       "starters": [
         {
           "id": "6770",
@@ -383,16 +383,16 @@
         4.1,
         16.9,
         13.8,
-        0,
+        9.3,
         0,
         3,
         3
       ],
       "players_points": {
-        "1166": 0,
+        "1166": 20.78,
         "2020": 3,
         "4046": 0,
-        "4199": 0,
+        "4199": 9.3,
         "4217": 13.8,
         "6770": 17.18,
         "6803": 0,
@@ -942,7 +942,7 @@
           "name": "Amon-Ra St. Brown",
           "pos": "WR",
           "team": "DET",
-          "injury": null,
+          "injury": "Out",
           "status": "Active",
           "depth": 1,
           "rank": 7
@@ -4065,7 +4065,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 597,
-      "adds": 220096
+      "adds": 207660
     },
     {
       "id": "5119",
@@ -4076,7 +4076,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 582,
-      "adds": 109430
+      "adds": 97215
     },
     {
       "id": "1433",
@@ -4087,18 +4087,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 674,
-      "adds": 94952
-    },
-    {
-      "id": "3271",
-      "name": "Tyler Higbee",
-      "pos": "TE",
-      "team": "LAR",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 652,
-      "adds": 43929
+      "adds": 86520
     },
     {
       "id": "8154",
@@ -4109,18 +4098,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 80,
-      "adds": 38466
-    },
-    {
-      "id": "13424",
-      "name": "Seth McGowan",
-      "pos": "RB",
-      "team": "IND",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 375,
-      "adds": 34784
+      "adds": 53970
     },
     {
       "id": "12502",
@@ -4131,7 +4109,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 153,
-      "adds": 30058
+      "adds": 52262
     },
     {
       "id": "12499",
@@ -4142,7 +4120,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 185,
-      "adds": 27480
+      "adds": 51492
     },
     {
       "id": "NO",
@@ -4153,51 +4131,18 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 26960
+      "adds": 49080
     },
     {
-      "id": "3678",
-      "name": "Wil Lutz",
-      "pos": "K",
-      "team": "DEN",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 177,
-      "adds": 24400
-    },
-    {
-      "id": "6650",
-      "name": "Chase McLaughlin",
-      "pos": "K",
-      "team": "TB",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 199,
-      "adds": 18800
-    },
-    {
-      "id": "NYJ",
-      "name": "New York Jets",
-      "pos": "DEF",
-      "team": "NYJ",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 16798
-    },
-    {
-      "id": "6865",
-      "name": "Colby Parkinson",
+      "id": "3271",
+      "name": "Tyler Higbee",
       "pos": "TE",
       "team": "LAR",
       "injury": null,
       "status": "Active",
-      "depth": 2,
-      "rank": 136,
-      "adds": 15798
+      "depth": 1,
+      "rank": 652,
+      "adds": 38052
     },
     {
       "id": "DET",
@@ -4208,29 +4153,62 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 15264
+      "adds": 30861
     },
     {
-      "id": "11762",
-      "name": "Anthony Gould",
-      "pos": "WR",
+      "id": "13424",
+      "name": "Seth McGowan",
+      "pos": "RB",
       "team": "IND",
       "injury": null,
       "status": "Active",
       "depth": 2,
-      "rank": 573,
-      "adds": 15232
+      "rank": 375,
+      "adds": 30840
     },
     {
-      "id": "12185",
-      "name": "Spencer Shrader",
+      "id": "3678",
+      "name": "Wil Lutz",
       "pos": "K",
-      "team": "IND",
+      "team": "DEN",
       "injury": null,
       "status": "Active",
       "depth": 1,
-      "rank": 355,
-      "adds": 14380
+      "rank": 177,
+      "adds": 23535
+    },
+    {
+      "id": "6865",
+      "name": "Colby Parkinson",
+      "pos": "TE",
+      "team": "LAR",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 136,
+      "adds": 19944
+    },
+    {
+      "id": "6650",
+      "name": "Chase McLaughlin",
+      "pos": "K",
+      "team": "TB",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 199,
+      "adds": 18848
+    },
+    {
+      "id": "NYJ",
+      "name": "New York Jets",
+      "pos": "DEF",
+      "team": "NYJ",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 14516
     },
     {
       "id": "11237",
@@ -4241,7 +4219,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 644,
-      "adds": 14010
+      "adds": 12470
+    },
+    {
+      "id": "NE",
+      "name": "New England Patriots",
+      "pos": "DEF",
+      "team": "NE",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 12453
     },
     {
       "id": "11533",
@@ -4252,7 +4241,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 91,
-      "adds": 13447
+      "adds": 12327
+    },
+    {
+      "id": "12185",
+      "name": "Spencer Shrader",
+      "pos": "K",
+      "team": "IND",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 355,
+      "adds": 12034
     },
     {
       "id": "6528",
@@ -4263,18 +4263,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 325,
-      "adds": 12924
+      "adds": 12006
     },
     {
-      "id": "13405",
-      "name": "Kaytron Allen",
-      "pos": "RB",
-      "team": "MIA",
+      "id": "11762",
+      "name": "Anthony Gould",
+      "pos": "WR",
+      "team": "IND",
       "injury": null,
       "status": "Active",
       "depth": 2,
-      "rank": 157,
-      "adds": 11710
+      "rank": 573,
+      "adds": 11690
     }
   ]
 }
