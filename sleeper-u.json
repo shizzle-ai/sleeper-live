@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-21T06:12:58.755Z",
+  "generated_at": "2026-12-21T15:16:23.138Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -1960,7 +1960,7 @@
           "team": "MIA",
           "injury": "Out",
           "status": "Active",
-          "depth": 6,
+          "depth": 1,
           "rank": 385
         },
         {
@@ -2563,7 +2563,7 @@
           "team": "CAR",
           "injury": "Out",
           "status": "Active",
-          "depth": 4,
+          "depth": 3,
           "rank": 355
         },
         {
@@ -2966,7 +2966,7 @@
           "team": "LAR",
           "injury": "IR",
           "status": "Inactive",
-          "depth": 5,
+          "depth": 6,
           "rank": 46
         }
       ],
@@ -3402,7 +3402,7 @@
         "team": "GB",
         "injury": "Out",
         "status": "Active",
-        "depth": 4,
+        "depth": 3,
         "rank": 98
       },
       {
@@ -3482,7 +3482,7 @@
         "team": "MIA",
         "injury": null,
         "status": "Active",
-        "depth": 2,
+        "depth": 3,
         "rank": 157
       },
       {
@@ -3532,7 +3532,7 @@
         "team": "GB",
         "injury": null,
         "status": "Active",
-        "depth": 3,
+        "depth": 4,
         "rank": 173
       },
       {
@@ -3542,7 +3542,7 @@
         "team": "MIA",
         "injury": "Questionable",
         "status": "Active",
-        "depth": 1,
+        "depth": 2,
         "rank": 174
       },
       {
@@ -3634,7 +3634,7 @@
         "team": "HOU",
         "injury": "Out",
         "status": "Active",
-        "depth": 6,
+        "depth": 5,
         "rank": 164
       },
       {
@@ -3654,7 +3654,7 @@
         "team": "LV",
         "injury": null,
         "status": "Active",
-        "depth": 2,
+        "depth": 3,
         "rank": 171
       },
       {
@@ -3806,7 +3806,7 @@
         "team": "DAL",
         "injury": "Out",
         "status": "Active",
-        "depth": 4,
+        "depth": 1,
         "rank": 97
       },
       {
@@ -4065,7 +4065,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 597,
-      "adds": 207660
+      "adds": 204236
     },
     {
       "id": "5119",
@@ -4076,7 +4076,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 582,
-      "adds": 97215
+      "adds": 90955
     },
     {
       "id": "1433",
@@ -4087,7 +4087,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 674,
-      "adds": 86520
+      "adds": 81120
     },
     {
       "id": "8154",
@@ -4098,7 +4098,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 80,
-      "adds": 53970
+      "adds": 74172
     },
     {
       "id": "12502",
@@ -4109,7 +4109,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 153,
-      "adds": 52262
+      "adds": 68341
     },
     {
       "id": "12499",
@@ -4120,7 +4120,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 185,
-      "adds": 51492
+      "adds": 68052
     },
     {
       "id": "NO",
@@ -4131,18 +4131,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 49080
-    },
-    {
-      "id": "3271",
-      "name": "Tyler Higbee",
-      "pos": "TE",
-      "team": "LAR",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 652,
-      "adds": 38052
+      "adds": 64450
     },
     {
       "id": "DET",
@@ -4153,7 +4142,18 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 30861
+      "adds": 37260
+    },
+    {
+      "id": "3271",
+      "name": "Tyler Higbee",
+      "pos": "TE",
+      "team": "LAR",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 652,
+      "adds": 33777
     },
     {
       "id": "13424",
@@ -4164,7 +4164,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 375,
-      "adds": 30840
+      "adds": 28056
     },
     {
       "id": "3678",
@@ -4175,7 +4175,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 177,
-      "adds": 23535
+      "adds": 22685
     },
     {
       "id": "6865",
@@ -4186,7 +4186,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 136,
-      "adds": 19944
+      "adds": 22332
     },
     {
       "id": "6650",
@@ -4197,29 +4197,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 199,
-      "adds": 18848
-    },
-    {
-      "id": "NYJ",
-      "name": "New York Jets",
-      "pos": "DEF",
-      "team": "NYJ",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 14516
-    },
-    {
-      "id": "11237",
-      "name": "Jacob Saylors",
-      "pos": "RB",
-      "team": "DET",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 644,
-      "adds": 12470
+      "adds": 18664
     },
     {
       "id": "NE",
@@ -4230,7 +4208,29 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 12453
+      "adds": 14210
+    },
+    {
+      "id": "11579",
+      "name": "Audric Estime",
+      "pos": "RB",
+      "team": "NO",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 190,
+      "adds": 13788
+    },
+    {
+      "id": "NYJ",
+      "name": "New York Jets",
+      "pos": "DEF",
+      "team": "NYJ",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 13542
     },
     {
       "id": "11533",
@@ -4241,18 +4241,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 91,
-      "adds": 12327
-    },
-    {
-      "id": "12185",
-      "name": "Spencer Shrader",
-      "pos": "K",
-      "team": "IND",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 355,
-      "adds": 12034
+      "adds": 11536
     },
     {
       "id": "6528",
@@ -4263,18 +4252,29 @@
       "status": "Active",
       "depth": 1,
       "rank": 325,
-      "adds": 12006
+      "adds": 11385
     },
     {
-      "id": "11762",
-      "name": "Anthony Gould",
-      "pos": "WR",
-      "team": "IND",
+      "id": "11237",
+      "name": "Jacob Saylors",
+      "pos": "RB",
+      "team": "DET",
       "injury": null,
       "status": "Active",
       "depth": 2,
-      "rank": 573,
-      "adds": 11690
+      "rank": 644,
+      "adds": 10800
+    },
+    {
+      "id": "12185",
+      "name": "Spencer Shrader",
+      "pos": "K",
+      "team": "IND",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 355,
+      "adds": 10750
     }
   ]
 }
