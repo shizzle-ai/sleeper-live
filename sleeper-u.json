@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-22T10:39:26.068Z",
+  "generated_at": "2026-12-22T17:40:11.329Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -143,7 +143,7 @@
         "team": "MIN",
         "injury": null,
         "status": "Active",
-        "depth": 2,
+        "depth": 1,
         "rank": 85
       },
       {
@@ -215,7 +215,7 @@
         "team": "TB",
         "injury": null,
         "status": "Active",
-        "depth": 2,
+        "depth": 3,
         "rank": 655
       },
       {
@@ -247,7 +247,7 @@
         "team": "TB",
         "injury": "Out",
         "status": "Active",
-        "depth": 5,
+        "depth": 1,
         "rank": 32
       },
       {
@@ -257,7 +257,7 @@
         "team": "TB",
         "injury": "IR",
         "status": "Inactive",
-        "depth": 4,
+        "depth": 5,
         "rank": 86
       }
     ],
@@ -342,7 +342,7 @@
           "team": "MIN",
           "injury": null,
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 85
         },
         {
@@ -482,7 +482,7 @@
           "team": "CLE",
           "injury": null,
           "status": "Active",
-          "depth": 1,
+          "depth": 2,
           "rank": 111
         },
         {
@@ -723,7 +723,7 @@
           "team": "CLE",
           "injury": null,
           "status": "Active",
-          "depth": 1,
+          "depth": 2,
           "rank": 111
         },
         {
@@ -825,7 +825,7 @@
           "team": "CLE",
           "injury": null,
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 153
         },
         {
@@ -924,7 +924,7 @@
           "team": "PIT",
           "injury": "Out",
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 151
         },
         {
@@ -1006,7 +1006,7 @@
           "team": "CLE",
           "injury": "Out",
           "status": "Active",
-          "depth": 5,
+          "depth": 1,
           "rank": 45
         },
         {
@@ -1207,7 +1207,7 @@
           "team": "CLE",
           "injury": null,
           "status": "Active",
-          "depth": 1,
+          "depth": 3,
           "rank": 690
         },
         {
@@ -1239,7 +1239,7 @@
           "team": "CHI",
           "injury": "Out",
           "status": "Active",
-          "depth": 7,
+          "depth": 1,
           "rank": 37
         },
         {
@@ -1677,7 +1677,7 @@
           "team": "WAS",
           "injury": "IR",
           "status": "Inactive",
-          "depth": 1,
+          "depth": 2,
           "rank": 630
         },
         {
@@ -1769,7 +1769,7 @@
           "team": "JAX",
           "injury": null,
           "status": "Active",
-          "depth": 1,
+          "depth": 3,
           "rank": 532
         },
         {
@@ -1779,7 +1779,7 @@
           "team": "JAX",
           "injury": "Out",
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 42
         },
         {
@@ -1898,7 +1898,7 @@
           "team": "TB",
           "injury": null,
           "status": "Active",
-          "depth": 1,
+          "depth": 2,
           "rank": 155
         },
         {
@@ -1960,7 +1960,7 @@
           "team": "MIA",
           "injury": "Out",
           "status": "Active",
-          "depth": 6,
+          "depth": 1,
           "rank": 385
         },
         {
@@ -2181,7 +2181,7 @@
           "team": "WAS",
           "injury": "Doubtful",
           "status": "Active",
-          "depth": 3,
+          "depth": 5,
           "rank": 679
         },
         {
@@ -2300,7 +2300,7 @@
           "team": "MIN",
           "injury": null,
           "status": "Active",
-          "depth": 1,
+          "depth": 2,
           "rank": 91
         },
         {
@@ -2332,7 +2332,7 @@
           "team": "PHI",
           "injury": "Questionable",
           "status": "Active",
-          "depth": 4,
+          "depth": 3,
           "rank": 503
         },
         {
@@ -2352,7 +2352,7 @@
           "team": "DET",
           "injury": "Out",
           "status": "Active",
-          "depth": 4,
+          "depth": 2,
           "rank": 527
         },
         {
@@ -2404,7 +2404,7 @@
           "team": "HOU",
           "injury": "IR",
           "status": "Inactive",
-          "depth": 4,
+          "depth": 3,
           "rank": 42
         }
       ],
@@ -2543,7 +2543,7 @@
           "team": "PHI",
           "injury": null,
           "status": "Active",
-          "depth": 2,
+          "depth": 3,
           "rank": 91
         },
         {
@@ -2563,7 +2563,7 @@
           "team": "CAR",
           "injury": "Out",
           "status": "Active",
-          "depth": 4,
+          "depth": 2,
           "rank": 355
         },
         {
@@ -2661,7 +2661,7 @@
           "team": "MIN",
           "injury": null,
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 85
         },
         {
@@ -2733,7 +2733,7 @@
           "team": "TB",
           "injury": null,
           "status": "Active",
-          "depth": 2,
+          "depth": 3,
           "rank": 655
         },
         {
@@ -2765,7 +2765,7 @@
           "team": "TB",
           "injury": "Out",
           "status": "Active",
-          "depth": 5,
+          "depth": 1,
           "rank": 32
         },
         {
@@ -2775,7 +2775,7 @@
           "team": "TB",
           "injury": "IR",
           "status": "Inactive",
-          "depth": 4,
+          "depth": 5,
           "rank": 86
         }
       ],
@@ -2966,7 +2966,7 @@
           "team": "LAR",
           "injury": "IR",
           "status": "Inactive",
-          "depth": 5,
+          "depth": 6,
           "rank": 46
         }
       ],
@@ -3045,7 +3045,7 @@
         "team": "ARI",
         "injury": null,
         "status": "Active",
-        "depth": 4,
+        "depth": 1,
         "rank": 287
       },
       {
@@ -3137,7 +3137,7 @@
         "team": "GB",
         "injury": "Out",
         "status": "Active",
-        "depth": 4,
+        "depth": 3,
         "rank": 98
       },
       {
@@ -3197,7 +3197,7 @@
         "team": "PHI",
         "injury": null,
         "status": "Active",
-        "depth": 3,
+        "depth": 2,
         "rank": 147
       },
       {
@@ -3217,7 +3217,7 @@
         "team": "MIA",
         "injury": null,
         "status": "Active",
-        "depth": 2,
+        "depth": 3,
         "rank": 157
       },
       {
@@ -3267,7 +3267,7 @@
         "team": "GB",
         "injury": null,
         "status": "Active",
-        "depth": 3,
+        "depth": 4,
         "rank": 173
       },
       {
@@ -3277,7 +3277,7 @@
         "team": "MIA",
         "injury": "Questionable",
         "status": "Active",
-        "depth": 1,
+        "depth": 2,
         "rank": 174
       },
       {
@@ -3369,7 +3369,7 @@
         "team": "HOU",
         "injury": "Out",
         "status": "Active",
-        "depth": 6,
+        "depth": 5,
         "rank": 164
       },
       {
@@ -3379,7 +3379,7 @@
         "team": "TB",
         "injury": null,
         "status": "Active",
-        "depth": 5,
+        "depth": 4,
         "rank": 165
       },
       {
@@ -3389,7 +3389,7 @@
         "team": "LV",
         "injury": null,
         "status": "Active",
-        "depth": 2,
+        "depth": 3,
         "rank": 171
       },
       {
@@ -3409,7 +3409,7 @@
         "team": "LAC",
         "injury": "Out",
         "status": "Active",
-        "depth": 7,
+        "depth": 3,
         "rank": 179
       },
       {
@@ -3489,7 +3489,7 @@
         "team": "NYG",
         "injury": "Out",
         "status": "Active",
-        "depth": 7,
+        "depth": 3,
         "rank": 194
       },
       {
@@ -3521,7 +3521,7 @@
         "team": "PHI",
         "injury": "Out",
         "status": "Active",
-        "depth": 5,
+        "depth": 1,
         "rank": 94
       },
       {
@@ -3541,7 +3541,7 @@
         "team": "DAL",
         "injury": "Out",
         "status": "Active",
-        "depth": 4,
+        "depth": 1,
         "rank": 97
       },
       {
@@ -3581,7 +3581,7 @@
         "team": "LAR",
         "injury": null,
         "status": "Active",
-        "depth": 2,
+        "depth": 1,
         "rank": 136
       },
       {
@@ -3611,7 +3611,7 @@
         "team": "PHI",
         "injury": "Questionable",
         "status": "Active",
-        "depth": 1,
+        "depth": 3,
         "rank": 140
       },
       {
@@ -3792,17 +3792,6 @@
   },
   "trending_unrostered_adds": [
     {
-      "id": "8154",
-      "name": "Brian Robinson Jr.",
-      "pos": "RB",
-      "team": "ATL",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 80,
-      "adds": 201570
-    },
-    {
       "id": "NO",
       "name": "New Orleans Saints",
       "pos": "DEF",
@@ -3811,18 +3800,18 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 151670
+      "adds": 346280
     },
     {
-      "id": "7694",
-      "name": "Tommy Tremble",
-      "pos": "TE",
-      "team": "CAR",
+      "id": "8154",
+      "name": "Brian Robinson Jr.",
+      "pos": "RB",
+      "team": "ATL",
       "injury": null,
       "status": "Active",
-      "depth": 1,
-      "rank": 597,
-      "adds": 126028
+      "depth": 2,
+      "rank": 80,
+      "adds": 345270
     },
     {
       "id": "12499",
@@ -3833,18 +3822,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 185,
-      "adds": 124868
-    },
-    {
-      "id": "12511",
-      "name": "Will Howard",
-      "pos": "QB",
-      "team": "PIT",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 497,
-      "adds": 108740
+      "adds": 229940
     },
     {
       "id": "12502",
@@ -3855,7 +3833,29 @@
       "status": "Active",
       "depth": 1,
       "rank": 153,
-      "adds": 105791
+      "adds": 183218
+    },
+    {
+      "id": "12511",
+      "name": "Will Howard",
+      "pos": "QB",
+      "team": "PIT",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 497,
+      "adds": 168570
+    },
+    {
+      "id": "7694",
+      "name": "Tommy Tremble",
+      "pos": "TE",
+      "team": "CAR",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 597,
+      "adds": 165596
     },
     {
       "id": "DET",
@@ -3866,7 +3866,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 47097
+      "adds": 89415
     },
     {
       "id": "9230",
@@ -3875,9 +3875,9 @@
       "team": "PHI",
       "injury": null,
       "status": "Active",
-      "depth": 2,
+      "depth": 1,
       "rank": 677,
-      "adds": 33296
+      "adds": 76216
     },
     {
       "id": "9225",
@@ -3886,20 +3886,9 @@
       "team": "PHI",
       "injury": null,
       "status": "Active",
-      "depth": 3,
-      "rank": 147,
-      "adds": 28252
-    },
-    {
-      "id": "13421",
-      "name": "Eli Raridon",
-      "pos": "TE",
-      "team": "NE",
-      "injury": null,
-      "status": "Active",
       "depth": 2,
-      "rank": 363,
-      "adds": 27958
+      "rank": 147,
+      "adds": 72870
     },
     {
       "id": "12520",
@@ -3910,18 +3899,18 @@
       "status": "Active",
       "depth": 3,
       "rank": 633,
-      "adds": 24144
+      "adds": 46944
     },
     {
-      "id": "5119",
-      "name": "Jason Sanders",
-      "pos": "K",
-      "team": "NYJ",
+      "id": "13421",
+      "name": "Eli Raridon",
+      "pos": "TE",
+      "team": "NE",
       "injury": null,
       "status": "Active",
-      "depth": 1,
-      "rank": 582,
-      "adds": 23565
+      "depth": 2,
+      "rank": 363,
+      "adds": 45094
     },
     {
       "id": "12535",
@@ -3932,7 +3921,7 @@
       "status": "Active",
       "depth": 3,
       "rank": 184,
-      "adds": 20584
+      "adds": 34232
     },
     {
       "id": "2747",
@@ -3943,51 +3932,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 124,
-      "adds": 17510
-    },
-    {
-      "id": "11579",
-      "name": "Audric Estime",
-      "pos": "RB",
-      "team": "NO",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 190,
-      "adds": 16905
-    },
-    {
-      "id": "6865",
-      "name": "Colby Parkinson",
-      "pos": "TE",
-      "team": "LAR",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 136,
-      "adds": 15270
-    },
-    {
-      "id": "13320",
-      "name": "Zachariah Branch",
-      "pos": "WR",
-      "team": "ATL",
-      "injury": null,
-      "status": "Active",
-      "depth": 3,
-      "rank": 185,
-      "adds": 14824
-    },
-    {
-      "id": "8119",
-      "name": "Jahan Dotson",
-      "pos": "WR",
-      "team": "ATL",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 508,
-      "adds": 13536
+      "adds": 33540
     },
     {
       "id": "BAL",
@@ -3998,7 +3943,51 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 13290
+      "adds": 30150
+    },
+    {
+      "id": "5119",
+      "name": "Jason Sanders",
+      "pos": "K",
+      "team": "NYJ",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 582,
+      "adds": 29485
+    },
+    {
+      "id": "11579",
+      "name": "Audric Estime",
+      "pos": "RB",
+      "team": "NO",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 190,
+      "adds": 27645
+    },
+    {
+      "id": "13320",
+      "name": "Zachariah Branch",
+      "pos": "WR",
+      "team": "ATL",
+      "injury": null,
+      "status": "Active",
+      "depth": 3,
+      "rank": 185,
+      "adds": 22672
+    },
+    {
+      "id": "11653",
+      "name": "Charlie Smyth",
+      "pos": "K",
+      "team": "NO",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 242,
+      "adds": 21592
     },
     {
       "id": "NE",
@@ -4009,7 +3998,18 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 11655
+      "adds": 21518
+    },
+    {
+      "id": "8119",
+      "name": "Jahan Dotson",
+      "pos": "WR",
+      "team": "ATL",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 508,
+      "adds": 20247
     }
   ]
 }
