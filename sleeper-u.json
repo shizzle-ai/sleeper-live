@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-21T22:39:06.510Z",
+  "generated_at": "2026-12-22T03:29:58.865Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -273,7 +273,7 @@
       "team": "PimpShizzle",
       "is_me": true,
       "matchup_id": 2,
-      "points": 82.58,
+      "points": 86.32,
       "starters": [
         {
           "id": "6770",
@@ -384,14 +384,14 @@
         16.9,
         13.8,
         9.3,
-        0,
+        3.74,
         3,
         3
       ],
       "players_points": {
         "1166": 20.78,
         "2020": 3,
-        "4046": 0,
+        "4046": 3.74,
         "4199": 9.3,
         "4217": 13.8,
         "6770": 17.18,
@@ -972,7 +972,7 @@
           "name": "Tank Dell",
           "pos": "WR",
           "team": "HOU",
-          "injury": "IR",
+          "injury": "Questionable",
           "status": "Active",
           "depth": 4,
           "rank": 187
@@ -1185,7 +1185,7 @@
           "name": "Tommy DeVito",
           "pos": "QB",
           "team": "NE",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": 1,
           "rank": 656
@@ -1376,7 +1376,7 @@
           "name": "Xavier Hutchinson",
           "pos": "WR",
           "team": "HOU",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 3,
           "rank": 679
@@ -1620,7 +1620,7 @@
           "team": "NE",
           "injury": "Out",
           "status": "Active",
-          "depth": 2,
+          "depth": 3,
           "rank": 11
         },
         {
@@ -3260,7 +3260,7 @@
         "team": "ATL",
         "injury": null,
         "status": "Active",
-        "depth": 2,
+        "depth": null,
         "rank": 132
       },
       {
@@ -3300,7 +3300,7 @@
         "team": "JAX",
         "injury": null,
         "status": "Active",
-        "depth": 3,
+        "depth": null,
         "rank": 278
       },
       {
@@ -3452,7 +3452,7 @@
         "team": "LAC",
         "injury": "Out",
         "status": "Active",
-        "depth": 6,
+        "depth": 7,
         "rank": 141
       },
       {
@@ -3674,7 +3674,7 @@
         "team": "LAC",
         "injury": "Out",
         "status": "Active",
-        "depth": 5,
+        "depth": 7,
         "rank": 179
       },
       {
@@ -3874,7 +3874,7 @@
         "name": "Eli Stowers",
         "pos": "TE",
         "team": "PHI",
-        "injury": null,
+        "injury": "Questionable",
         "status": "Active",
         "depth": 1,
         "rank": 140
@@ -3936,7 +3936,7 @@
         "name": "Harrison Butker",
         "pos": "K",
         "team": "KC",
-        "injury": null,
+        "injury": "Out",
         "status": "Active",
         "depth": 2,
         "rank": 155
@@ -4057,17 +4057,6 @@
   },
   "trending_unrostered_adds": [
     {
-      "id": "7694",
-      "name": "Tommy Tremble",
-      "pos": "TE",
-      "team": "CAR",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 597,
-      "adds": 119360
-    },
-    {
       "id": "8154",
       "name": "Brian Robinson Jr.",
       "pos": "RB",
@@ -4076,18 +4065,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 80,
-      "adds": 103482
+      "adds": 133188
     },
     {
-      "id": "NO",
-      "name": "New Orleans Saints",
-      "pos": "DEF",
-      "team": "NO",
+      "id": "7694",
+      "name": "Tommy Tremble",
+      "pos": "TE",
+      "team": "CAR",
       "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 81275
+      "status": "Active",
+      "depth": 1,
+      "rank": 597,
+      "adds": 115712
     },
     {
       "id": "12499",
@@ -4098,18 +4087,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 185,
-      "adds": 79360
+      "adds": 88148
     },
     {
-      "id": "12502",
-      "name": "Gunnar Helm",
-      "pos": "TE",
-      "team": "TEN",
+      "id": "NO",
+      "name": "New Orleans Saints",
+      "pos": "DEF",
+      "team": "NO",
       "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 153,
-      "adds": 76440
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 86520
     },
     {
       "id": "12511",
@@ -4120,7 +4109,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 497,
-      "adds": 52990
+      "adds": 81925
+    },
+    {
+      "id": "12502",
+      "name": "Gunnar Helm",
+      "pos": "TE",
+      "team": "TEN",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 153,
+      "adds": 81298
     },
     {
       "id": "DET",
@@ -4131,7 +4131,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 38907
+      "adds": 39870
     },
     {
       "id": "5119",
@@ -4142,18 +4142,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 582,
-      "adds": 20710
-    },
-    {
-      "id": "6865",
-      "name": "Colby Parkinson",
-      "pos": "TE",
-      "team": "LAR",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 136,
-      "adds": 17100
+      "adds": 21430
     },
     {
       "id": "9230",
@@ -4164,18 +4153,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 677,
-      "adds": 14768
-    },
-    {
-      "id": "11579",
-      "name": "Audric Estime",
-      "pos": "RB",
-      "team": "NO",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 190,
-      "adds": 13716
+      "adds": 19208
     },
     {
       "id": "12535",
@@ -4186,7 +4164,7 @@
       "status": "Active",
       "depth": 3,
       "rank": 184,
-      "adds": 13296
+      "adds": 16624
     },
     {
       "id": "12520",
@@ -4197,73 +4175,29 @@
       "status": "Active",
       "depth": 3,
       "rank": 633,
-      "adds": 12842
+      "adds": 15094
     },
     {
-      "id": "NE",
-      "name": "New England Patriots",
-      "pos": "DEF",
+      "id": "6865",
+      "name": "Colby Parkinson",
+      "pos": "TE",
+      "team": "LAR",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 136,
+      "adds": 15072
+    },
+    {
+      "id": "13421",
+      "name": "Eli Raridon",
+      "pos": "TE",
       "team": "NE",
       "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 12558
-    },
-    {
-      "id": "13424",
-      "name": "Seth McGowan",
-      "pos": "RB",
-      "team": "IND",
-      "injury": null,
       "status": "Active",
       "depth": 2,
-      "rank": 375,
-      "adds": 11688
-    },
-    {
-      "id": "2747",
-      "name": "Jason Myers",
-      "pos": "K",
-      "team": "SEA",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 124,
-      "adds": 10310
-    },
-    {
-      "id": "13320",
-      "name": "Zachariah Branch",
-      "pos": "WR",
-      "team": "ATL",
-      "injury": null,
-      "status": "Active",
-      "depth": 3,
-      "rank": 185,
-      "adds": 9672
-    },
-    {
-      "id": "8119",
-      "name": "Jahan Dotson",
-      "pos": "WR",
-      "team": "ATL",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 508,
-      "adds": 9036
-    },
-    {
-      "id": "12482",
-      "name": "Savion Williams",
-      "pos": "WR",
-      "team": "GB",
-      "injury": null,
-      "status": "Active",
-      "depth": 3,
-      "rank": 679,
-      "adds": 8022
+      "rank": 363,
+      "adds": 14483
     },
     {
       "id": "9225",
@@ -4274,7 +4208,73 @@
       "status": "Active",
       "depth": 3,
       "rank": 147,
-      "adds": 7903
+      "adds": 13062
+    },
+    {
+      "id": "11579",
+      "name": "Audric Estime",
+      "pos": "RB",
+      "team": "NO",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 190,
+      "adds": 12798
+    },
+    {
+      "id": "2747",
+      "name": "Jason Myers",
+      "pos": "K",
+      "team": "SEA",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 124,
+      "adds": 11500
+    },
+    {
+      "id": "13320",
+      "name": "Zachariah Branch",
+      "pos": "WR",
+      "team": "ATL",
+      "injury": null,
+      "status": "Active",
+      "depth": 3,
+      "rank": 185,
+      "adds": 10744
+    },
+    {
+      "id": "NE",
+      "name": "New England Patriots",
+      "pos": "DEF",
+      "team": "NE",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 10318
+    },
+    {
+      "id": "13424",
+      "name": "Seth McGowan",
+      "pos": "RB",
+      "team": "IND",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 375,
+      "adds": 10256
+    },
+    {
+      "id": "8119",
+      "name": "Jahan Dotson",
+      "pos": "WR",
+      "team": "ATL",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 508,
+      "adds": 10089
     }
   ]
 }
