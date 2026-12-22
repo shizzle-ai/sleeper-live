@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-22T17:40:11.329Z",
+  "generated_at": "2026-12-22T22:26:08.023Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -141,7 +141,7 @@
         "name": "Aaron Jones Sr.",
         "pos": "RB",
         "team": "MIN",
-        "injury": null,
+        "injury": "Questionable",
         "status": "Active",
         "depth": 1,
         "rank": 85
@@ -161,7 +161,7 @@
         "name": "Joe Burrow",
         "pos": "QB",
         "team": "CIN",
-        "injury": null,
+        "injury": "Questionable",
         "status": "Active",
         "depth": 1,
         "rank": 15
@@ -233,7 +233,7 @@
         "name": "Brandon Aiyuk",
         "pos": "WR",
         "team": "WAS",
-        "injury": null,
+        "injury": "Questionable",
         "status": "Active",
         "depth": null,
         "rank": 177
@@ -280,7 +280,7 @@
           "name": "Joe Burrow",
           "pos": "QB",
           "team": "CIN",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 1,
           "rank": 15
@@ -340,7 +340,7 @@
           "name": "Aaron Jones Sr.",
           "pos": "RB",
           "team": "MIN",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 1,
           "rank": 85
@@ -482,7 +482,7 @@
           "team": "CLE",
           "injury": null,
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 111
         },
         {
@@ -723,7 +723,7 @@
           "team": "CLE",
           "injury": null,
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 111
         },
         {
@@ -825,7 +825,7 @@
           "team": "CLE",
           "injury": null,
           "status": "Active",
-          "depth": 1,
+          "depth": 2,
           "rank": 153
         },
         {
@@ -1324,9 +1324,9 @@
           "name": "Christian Watson",
           "pos": "WR",
           "team": "GB",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 64
         },
         {
@@ -2039,7 +2039,7 @@
           "team": "GB",
           "injury": null,
           "status": "Active",
-          "depth": 1,
+          "depth": 2,
           "rank": 118
         },
         {
@@ -2097,7 +2097,7 @@
           "name": "T.J. Hockenson",
           "pos": "TE",
           "team": "MIN",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 1,
           "rank": 128
@@ -2181,7 +2181,7 @@
           "team": "WAS",
           "injury": "Doubtful",
           "status": "Active",
-          "depth": 5,
+          "depth": 3,
           "rank": 679
         },
         {
@@ -2543,7 +2543,7 @@
           "team": "PHI",
           "injury": null,
           "status": "Active",
-          "depth": 3,
+          "depth": 2,
           "rank": 91
         },
         {
@@ -2659,7 +2659,7 @@
           "name": "Aaron Jones Sr.",
           "pos": "RB",
           "team": "MIN",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 1,
           "rank": 85
@@ -2679,7 +2679,7 @@
           "name": "Joe Burrow",
           "pos": "QB",
           "team": "CIN",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 1,
           "rank": 15
@@ -2751,7 +2751,7 @@
           "name": "Brandon Aiyuk",
           "pos": "WR",
           "team": "WAS",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": null,
           "rank": 177
@@ -3329,7 +3329,7 @@
         "team": "PIT",
         "injury": "Questionable",
         "status": "Active",
-        "depth": 3,
+        "depth": 4,
         "rank": 107
       },
       {
@@ -3339,7 +3339,7 @@
         "team": "BAL",
         "injury": null,
         "status": "Active",
-        "depth": 3,
+        "depth": 2,
         "rank": 147
       },
       {
@@ -3379,7 +3379,7 @@
         "team": "TB",
         "injury": null,
         "status": "Active",
-        "depth": 4,
+        "depth": 5,
         "rank": 165
       },
       {
@@ -3399,7 +3399,7 @@
         "team": "DEN",
         "injury": null,
         "status": "Active",
-        "depth": 5,
+        "depth": 4,
         "rank": 171
       },
       {
@@ -3469,7 +3469,7 @@
         "team": "DEN",
         "injury": null,
         "status": "Active",
-        "depth": 4,
+        "depth": 5,
         "rank": 192
       },
       {
@@ -3800,7 +3800,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 346280
+      "adds": 480820
     },
     {
       "id": "8154",
@@ -3811,7 +3811,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 80,
-      "adds": 345270
+      "adds": 417726
     },
     {
       "id": "12499",
@@ -3822,7 +3822,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 185,
-      "adds": 229940
+      "adds": 306596
     },
     {
       "id": "12502",
@@ -3833,18 +3833,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 153,
-      "adds": 183218
-    },
-    {
-      "id": "12511",
-      "name": "Will Howard",
-      "pos": "QB",
-      "team": "PIT",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 497,
-      "adds": 168570
+      "adds": 250292
     },
     {
       "id": "7694",
@@ -3855,7 +3844,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 597,
-      "adds": 165596
+      "adds": 192932
+    },
+    {
+      "id": "12511",
+      "name": "Will Howard",
+      "pos": "QB",
+      "team": "PIT",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 497,
+      "adds": 169865
     },
     {
       "id": "DET",
@@ -3866,18 +3866,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 89415
-    },
-    {
-      "id": "9230",
-      "name": "Tanner McKee",
-      "pos": "QB",
-      "team": "PHI",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 677,
-      "adds": 76216
+      "adds": 128520
     },
     {
       "id": "9225",
@@ -3888,7 +3877,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 147,
-      "adds": 72870
+      "adds": 112595
+    },
+    {
+      "id": "9230",
+      "name": "Tanner McKee",
+      "pos": "QB",
+      "team": "PHI",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 677,
+      "adds": 105560
     },
     {
       "id": "12520",
@@ -3899,7 +3899,7 @@
       "status": "Active",
       "depth": 3,
       "rank": 633,
-      "adds": 46944
+      "adds": 62458
     },
     {
       "id": "13421",
@@ -3910,7 +3910,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 363,
-      "adds": 45094
+      "adds": 57442
     },
     {
       "id": "12535",
@@ -3921,7 +3921,7 @@
       "status": "Active",
       "depth": 3,
       "rank": 184,
-      "adds": 34232
+      "adds": 46304
     },
     {
       "id": "2747",
@@ -3932,7 +3932,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 124,
-      "adds": 33540
+      "adds": 41520
     },
     {
       "id": "BAL",
@@ -3943,18 +3943,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 30150
-    },
-    {
-      "id": "5119",
-      "name": "Jason Sanders",
-      "pos": "K",
-      "team": "NYJ",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 582,
-      "adds": 29485
+      "adds": 41256
     },
     {
       "id": "11579",
@@ -3965,18 +3954,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 190,
-      "adds": 27645
+      "adds": 36390
     },
     {
-      "id": "13320",
-      "name": "Zachariah Branch",
-      "pos": "WR",
-      "team": "ATL",
+      "id": "5119",
+      "name": "Jason Sanders",
+      "pos": "K",
+      "team": "NYJ",
       "injury": null,
       "status": "Active",
-      "depth": 3,
-      "rank": 185,
-      "adds": 22672
+      "depth": 1,
+      "rank": 582,
+      "adds": 31385
     },
     {
       "id": "11653",
@@ -3987,7 +3976,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 242,
-      "adds": 21592
+      "adds": 30768
     },
     {
       "id": "NE",
@@ -3998,18 +3987,29 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 21518
+      "adds": 28266
     },
     {
-      "id": "8119",
-      "name": "Jahan Dotson",
+      "id": "13320",
+      "name": "Zachariah Branch",
       "pos": "WR",
       "team": "ATL",
       "injury": null,
       "status": "Active",
+      "depth": 3,
+      "rank": 185,
+      "adds": 26480
+    },
+    {
+      "id": "13424",
+      "name": "Seth McGowan",
+      "pos": "RB",
+      "team": "IND",
+      "injury": null,
+      "status": "Active",
       "depth": 2,
-      "rank": 508,
-      "adds": 20247
+      "rank": 375,
+      "adds": 24784
     }
   ]
 }
