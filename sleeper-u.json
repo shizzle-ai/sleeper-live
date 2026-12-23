@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-22T22:26:08.023Z",
+  "generated_at": "2026-12-23T02:40:52.128Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -247,7 +247,7 @@
         "team": "TB",
         "injury": "Out",
         "status": "Active",
-        "depth": 1,
+        "depth": 2,
         "rank": 32
       },
       {
@@ -1069,14 +1069,14 @@
       },
       "starters": [
         {
-          "id": "11566",
-          "name": "Jayden Daniels",
+          "id": "11292",
+          "name": "Tommy DeVito",
           "pos": "QB",
-          "team": "WAS",
-          "injury": "Questionable",
+          "team": "NE",
+          "injury": null,
           "status": "Active",
           "depth": 1,
-          "rank": 20
+          "rank": 656
         },
         {
           "id": "12492",
@@ -1119,14 +1119,14 @@
           "rank": 92
         },
         {
-          "id": "4866",
-          "name": "Saquon Barkley",
+          "id": "5995",
+          "name": "Justice Hill",
           "pos": "RB",
-          "team": "PHI",
-          "injury": "Out",
+          "team": "BAL",
+          "injury": "Questionable",
           "status": "Active",
-          "depth": 1,
-          "rank": 10
+          "depth": 2,
+          "rank": 220
         },
         {
           "id": "6083",
@@ -1181,16 +1181,6 @@
           "rank": 184
         },
         {
-          "id": "11292",
-          "name": "Tommy DeVito",
-          "pos": "QB",
-          "team": "NE",
-          "injury": null,
-          "status": "Active",
-          "depth": 1,
-          "rank": 656
-        },
-        {
           "id": "11435",
           "name": "Emanuel Wilson",
           "pos": "RB",
@@ -1199,6 +1189,16 @@
           "status": "Active",
           "depth": 2,
           "rank": 161
+        },
+        {
+          "id": "11566",
+          "name": "Jayden Daniels",
+          "pos": "QB",
+          "team": "WAS",
+          "injury": "Questionable",
+          "status": "Active",
+          "depth": 1,
+          "rank": 20
         },
         {
           "id": "12472",
@@ -1219,16 +1219,6 @@
           "status": "Active",
           "depth": 1,
           "rank": 396
-        },
-        {
-          "id": "5995",
-          "name": "Justice Hill",
-          "pos": "RB",
-          "team": "BAL",
-          "injury": "Questionable",
-          "status": "Active",
-          "depth": 2,
-          "rank": 220
         }
       ],
       "reserve": [
@@ -1243,14 +1233,14 @@
           "rank": 37
         },
         {
-          "id": "8126",
-          "name": "Wan'Dale Robinson",
-          "pos": "WR",
-          "team": "TEN",
-          "injury": "IR",
-          "status": "Inactive",
-          "depth": 7,
-          "rank": 105
+          "id": "4866",
+          "name": "Saquon Barkley",
+          "pos": "RB",
+          "team": "PHI",
+          "injury": "Out",
+          "status": "Active",
+          "depth": 1,
+          "rank": 10
         }
       ],
       "taxi": [],
@@ -1685,7 +1675,7 @@
           "name": "Stefon Diggs",
           "pos": "WR",
           "team": "WAS",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 1,
           "rank": 105
@@ -1898,7 +1888,7 @@
           "team": "TB",
           "injury": null,
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 155
         },
         {
@@ -2268,7 +2258,7 @@
           "name": "Samaje Perine",
           "pos": "RB",
           "team": "CIN",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 2,
           "rank": 456
@@ -2765,7 +2755,7 @@
           "team": "TB",
           "injury": "Out",
           "status": "Active",
-          "depth": 1,
+          "depth": 2,
           "rank": 32
         },
         {
@@ -2912,7 +2902,7 @@
           "name": "Antonio Williams",
           "pos": "WR",
           "team": "WAS",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 2,
           "rank": 156
@@ -3800,7 +3790,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 480820
+      "adds": 607920
     },
     {
       "id": "8154",
@@ -3811,7 +3801,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 80,
-      "adds": 417726
+      "adds": 512778
     },
     {
       "id": "12499",
@@ -3822,7 +3812,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 185,
-      "adds": 306596
+      "adds": 381020
     },
     {
       "id": "12502",
@@ -3833,7 +3823,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 153,
-      "adds": 250292
+      "adds": 317149
     },
     {
       "id": "7694",
@@ -3844,7 +3834,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 597,
-      "adds": 192932
+      "adds": 216292
     },
     {
       "id": "12511",
@@ -3855,7 +3845,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 497,
-      "adds": 169865
+      "adds": 173090
     },
     {
       "id": "DET",
@@ -3866,7 +3856,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 128520
+      "adds": 168507
     },
     {
       "id": "9225",
@@ -3877,7 +3867,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 147,
-      "adds": 112595
+      "adds": 161553
     },
     {
       "id": "9230",
@@ -3888,7 +3878,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 677,
-      "adds": 105560
+      "adds": 132624
     },
     {
       "id": "12520",
@@ -3899,7 +3889,7 @@
       "status": "Active",
       "depth": 3,
       "rank": 633,
-      "adds": 62458
+      "adds": 79052
     },
     {
       "id": "13421",
@@ -3910,7 +3900,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 363,
-      "adds": 57442
+      "adds": 62048
     },
     {
       "id": "12535",
@@ -3921,18 +3911,7 @@
       "status": "Active",
       "depth": 3,
       "rank": 184,
-      "adds": 46304
-    },
-    {
-      "id": "2747",
-      "name": "Jason Myers",
-      "pos": "K",
-      "team": "SEA",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 124,
-      "adds": 41520
+      "adds": 59456
     },
     {
       "id": "BAL",
@@ -3943,7 +3922,18 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 41256
+      "adds": 52485
+    },
+    {
+      "id": "2747",
+      "name": "Jason Myers",
+      "pos": "K",
+      "team": "SEA",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 124,
+      "adds": 46890
     },
     {
       "id": "11579",
@@ -3954,18 +3944,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 190,
-      "adds": 36390
-    },
-    {
-      "id": "5119",
-      "name": "Jason Sanders",
-      "pos": "K",
-      "team": "NYJ",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 582,
-      "adds": 31385
+      "adds": 45141
     },
     {
       "id": "11653",
@@ -3976,7 +3955,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 242,
-      "adds": 30768
+      "adds": 39304
     },
     {
       "id": "NE",
@@ -3987,18 +3966,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 28266
-    },
-    {
-      "id": "13320",
-      "name": "Zachariah Branch",
-      "pos": "WR",
-      "team": "ATL",
-      "injury": null,
-      "status": "Active",
-      "depth": 3,
-      "rank": 185,
-      "adds": 26480
+      "adds": 34496
     },
     {
       "id": "13424",
@@ -4009,7 +3977,29 @@
       "status": "Active",
       "depth": 2,
       "rank": 375,
-      "adds": 24784
+      "adds": 31512
+    },
+    {
+      "id": "LAC",
+      "name": "Los Angeles Chargers",
+      "pos": "DEF",
+      "team": "LAC",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 30182
+    },
+    {
+      "id": "13320",
+      "name": "Zachariah Branch",
+      "pos": "WR",
+      "team": "ATL",
+      "injury": null,
+      "status": "Active",
+      "depth": 3,
+      "rank": 185,
+      "adds": 29440
     }
   ]
 }
