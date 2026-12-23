@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-23T09:05:47.980Z",
+  "generated_at": "2026-12-23T16:29:28.100Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -1480,16 +1480,6 @@
           "rank": 44
         },
         {
-          "id": "13545",
-          "name": "Trey Smack",
-          "pos": "K",
-          "team": "GB",
-          "injury": null,
-          "status": "Active",
-          "depth": 1,
-          "rank": 194
-        },
-        {
           "id": "4034",
           "name": "Christian McCaffrey",
           "pos": "RB",
@@ -1508,6 +1498,16 @@
           "status": "Active",
           "depth": 1,
           "rank": 20
+        },
+        {
+          "id": "6650",
+          "name": "Chase McLaughlin",
+          "pos": "K",
+          "team": "TB",
+          "injury": null,
+          "status": "Active",
+          "depth": 1,
+          "rank": 199
         },
         {
           "id": "6801",
@@ -1540,10 +1540,10 @@
           "rank": 66
         },
         {
-          "id": "KC",
-          "name": "Kansas City Chiefs",
+          "id": "CIN",
+          "name": "Cincinnati Bengals",
           "pos": "DEF",
-          "team": "KC",
+          "team": "CIN",
           "injury": null,
           "status": null,
           "depth": null,
@@ -1602,10 +1602,10 @@
           "rank": 122
         },
         {
-          "id": "CIN",
-          "name": "Cincinnati Bengals",
+          "id": "KC",
+          "name": "Kansas City Chiefs",
           "pos": "DEF",
-          "team": "CIN",
+          "team": "KC",
           "injury": null,
           "status": null,
           "depth": null,
@@ -2264,16 +2264,6 @@
           "rank": 128
         },
         {
-          "id": "4147",
-          "name": "Samaje Perine",
-          "pos": "RB",
-          "team": "CIN",
-          "injury": "Questionable",
-          "status": "Active",
-          "depth": 2,
-          "rank": 456
-        },
-        {
           "id": "5846",
           "name": "DK Metcalf",
           "pos": "WR",
@@ -2282,6 +2272,16 @@
           "status": "Active",
           "depth": 1,
           "rank": 73
+        },
+        {
+          "id": "7021",
+          "name": "Rico Dowdle",
+          "pos": "RB",
+          "team": "PIT",
+          "injury": null,
+          "status": "Active",
+          "depth": 2,
+          "rank": 65
         },
         {
           "id": "8132",
@@ -2376,14 +2376,14 @@
           "rank": 180
         },
         {
-          "id": "7021",
-          "name": "Rico Dowdle",
+          "id": "4147",
+          "name": "Samaje Perine",
           "pos": "RB",
-          "team": "PIT",
-          "injury": null,
+          "team": "CIN",
+          "injury": "Questionable",
           "status": "Active",
           "depth": 2,
-          "rank": 65
+          "rank": 456
         }
       ],
       "reserve": [
@@ -2975,7 +2975,50 @@
       "faab_used": 0
     }
   ],
-  "recent_transactions": [],
+  "recent_transactions": [
+    {
+      "transaction_id": "1441466548001734656",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798034915499,
+      "adds": [
+        {
+          "player": {
+            "id": "6650",
+            "name": "Chase McLaughlin",
+            "pos": "K",
+            "team": "TB",
+            "injury": null,
+            "status": "Active",
+            "depth": 1,
+            "rank": 199
+          },
+          "roster_id": 5,
+          "team": "Grass-fed Beef"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "id": "13545",
+            "name": "Trey Smack",
+            "pos": "K",
+            "team": "GB",
+            "injury": null,
+            "status": "Active",
+            "depth": 1,
+            "rank": 194
+          },
+          "roster_id": 5,
+          "team": "Grass-fed Beef"
+        }
+      ],
+      "roster_ids": [
+        5
+      ],
+      "waiver_bid": null
+    }
+  ],
   "free_agents": {
     "QB": [
       {
@@ -3800,29 +3843,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 763200
-    },
-    {
-      "id": "7694",
-      "name": "Tommy Tremble",
-      "pos": "TE",
-      "team": "CAR",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 597,
-      "adds": 241348
-    },
-    {
-      "id": "9225",
-      "name": "Tank Bigsby",
-      "pos": "RB",
-      "team": "PHI",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 147,
-      "adds": 232064
+      "adds": 896605
     },
     {
       "id": "DET",
@@ -3833,7 +3854,29 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 220752
+      "adds": 275445
+    },
+    {
+      "id": "9225",
+      "name": "Tank Bigsby",
+      "pos": "RB",
+      "team": "PHI",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 147,
+      "adds": 252385
+    },
+    {
+      "id": "7694",
+      "name": "Tommy Tremble",
+      "pos": "TE",
+      "team": "CAR",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 597,
+      "adds": 249056
     },
     {
       "id": "12511",
@@ -3844,7 +3887,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 497,
-      "adds": 204320
+      "adds": 196265
     },
     {
       "id": "9230",
@@ -3855,7 +3898,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 677,
-      "adds": 172640
+      "adds": 178352
     },
     {
       "id": "12520",
@@ -3866,18 +3909,7 @@
       "status": "Active",
       "depth": 3,
       "rank": 633,
-      "adds": 105992
-    },
-    {
-      "id": "12535",
-      "name": "Isaac TeSlaa",
-      "pos": "WR",
-      "team": "DET",
-      "injury": null,
-      "status": "Active",
-      "depth": 3,
-      "rank": 184,
-      "adds": 78640
+      "adds": 112962
     },
     {
       "id": "BAL",
@@ -3888,40 +3920,18 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 68655
+      "adds": 99990
     },
     {
-      "id": "13421",
-      "name": "Eli Raridon",
-      "pos": "TE",
-      "team": "NE",
+      "id": "12535",
+      "name": "Isaac TeSlaa",
+      "pos": "WR",
+      "team": "DET",
       "injury": null,
       "status": "Active",
-      "depth": 2,
-      "rank": 363,
-      "adds": 64204
-    },
-    {
-      "id": "11579",
-      "name": "Audric Estime",
-      "pos": "RB",
-      "team": "NO",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 190,
-      "adds": 57492
-    },
-    {
-      "id": "2747",
-      "name": "Jason Myers",
-      "pos": "K",
-      "team": "SEA",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 124,
-      "adds": 56755
+      "depth": 3,
+      "rank": 184,
+      "adds": 89400
     },
     {
       "id": "11653",
@@ -3932,18 +3942,40 @@
       "status": "Active",
       "depth": 1,
       "rank": 242,
-      "adds": 51160
+      "adds": 87672
     },
     {
-      "id": "13424",
-      "name": "Seth McGowan",
-      "pos": "RB",
-      "team": "IND",
+      "id": "2747",
+      "name": "Jason Myers",
+      "pos": "K",
+      "team": "SEA",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 124,
+      "adds": 74875
+    },
+    {
+      "id": "13421",
+      "name": "Eli Raridon",
+      "pos": "TE",
+      "team": "NE",
       "injury": null,
       "status": "Active",
       "depth": 2,
-      "rank": 375,
-      "adds": 42280
+      "rank": 363,
+      "adds": 65555
+    },
+    {
+      "id": "11579",
+      "name": "Audric Estime",
+      "pos": "RB",
+      "team": "NO",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 190,
+      "adds": 62706
     },
     {
       "id": "NE",
@@ -3954,7 +3986,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 42133
+      "adds": 57190
     },
     {
       "id": "LAC",
@@ -3965,18 +3997,18 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 38651
+      "adds": 48102
     },
     {
-      "id": "12482",
-      "name": "Savion Williams",
-      "pos": "WR",
-      "team": "GB",
+      "id": "13424",
+      "name": "Seth McGowan",
+      "pos": "RB",
+      "team": "IND",
       "injury": null,
       "status": "Active",
-      "depth": 3,
-      "rank": 679,
-      "adds": 35567
+      "depth": 2,
+      "rank": 375,
+      "adds": 47032
     },
     {
       "id": "5870",
@@ -3987,29 +4019,40 @@
       "status": "Active",
       "depth": null,
       "rank": 132,
-      "adds": 33965
+      "adds": 43935
     },
     {
-      "id": "13320",
-      "name": "Zachariah Branch",
-      "pos": "WR",
-      "team": "ATL",
-      "injury": null,
-      "status": "Active",
-      "depth": 3,
-      "rank": 185,
-      "adds": 32152
-    },
-    {
-      "id": "6650",
-      "name": "Chase McLaughlin",
+      "id": "11533",
+      "name": "Brandon Aubrey",
       "pos": "K",
-      "team": "TB",
+      "team": "DAL",
       "injury": null,
       "status": "Active",
       "depth": 1,
-      "rank": 199,
-      "adds": 32056
+      "rank": 91,
+      "adds": 41727
+    },
+    {
+      "id": "12482",
+      "name": "Savion Williams",
+      "pos": "WR",
+      "team": "GB",
+      "injury": null,
+      "status": "Active",
+      "depth": 3,
+      "rank": 679,
+      "adds": 37660
+    },
+    {
+      "id": "5119",
+      "name": "Jason Sanders",
+      "pos": "K",
+      "team": "NYJ",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 582,
+      "adds": 37225
     }
   ]
 }
