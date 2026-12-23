@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-23T16:29:28.100Z",
+  "generated_at": "2026-12-23T21:26:55.526Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -245,7 +245,7 @@
         "name": "Bucky Irving",
         "pos": "RB",
         "team": "TB",
-        "injury": "Questionable",
+        "injury": "Doubtful",
         "status": "Active",
         "depth": 2,
         "rank": 32
@@ -1073,7 +1073,7 @@
           "name": "Tommy DeVito",
           "pos": "QB",
           "team": "NE",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 1,
           "rank": 656
@@ -1143,7 +1143,7 @@
           "name": "Rhamondre Stevenson",
           "pos": "RB",
           "team": "NE",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 1,
           "rank": 58
@@ -1237,7 +1237,7 @@
           "name": "Colston Loveland",
           "pos": "TE",
           "team": "CHI",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": 1,
           "rank": 37
@@ -1247,7 +1247,7 @@
           "name": "Saquon Barkley",
           "pos": "RB",
           "team": "PHI",
-          "injury": "Questionable",
+          "injury": "IR",
           "status": "Active",
           "depth": 1,
           "rank": 10
@@ -1524,7 +1524,7 @@
           "name": "Kyle Pitts Sr.",
           "pos": "TE",
           "team": "ATL",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 1,
           "rank": 67
@@ -1620,7 +1620,7 @@
           "team": "NE",
           "injury": "Out",
           "status": "Active",
-          "depth": 3,
+          "depth": 2,
           "rank": 11
         },
         {
@@ -1767,9 +1767,9 @@
           "name": "Quinn Ewers",
           "pos": "QB",
           "team": "JAX",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
-          "depth": 3,
+          "depth": 2,
           "rank": 532
         },
         {
@@ -1974,16 +1974,6 @@
           "rank": 61
         },
         {
-          "id": "3257",
-          "name": "Jacoby Brissett",
-          "pos": "QB",
-          "team": "BAL",
-          "injury": null,
-          "status": "Active",
-          "depth": 1,
-          "rank": 203
-        },
-        {
           "id": "8154",
           "name": "Brian Robinson Jr.",
           "pos": "RB",
@@ -1992,6 +1982,16 @@
           "status": "Active",
           "depth": 2,
           "rank": 80
+        },
+        {
+          "id": "9225",
+          "name": "Tank Bigsby",
+          "pos": "RB",
+          "team": "PHI",
+          "injury": null,
+          "status": "Active",
+          "depth": 2,
+          "rank": 147
         },
         {
           "id": "9754",
@@ -2330,7 +2330,7 @@
           "name": "Joe Milton",
           "pos": "QB",
           "team": "PHI",
-          "injury": "Doubtful",
+          "injury": "Out",
           "status": "Active",
           "depth": 3,
           "rank": 503
@@ -2763,7 +2763,7 @@
           "name": "Bucky Irving",
           "pos": "RB",
           "team": "TB",
-          "injury": "Questionable",
+          "injury": "Doubtful",
           "status": "Active",
           "depth": 2,
           "rank": 32
@@ -2977,6 +2977,48 @@
   ],
   "recent_transactions": [
     {
+      "transaction_id": "1441572604639977472",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798060201372,
+      "adds": [
+        {
+          "player": {
+            "id": "9225",
+            "name": "Tank Bigsby",
+            "pos": "RB",
+            "team": "PHI",
+            "injury": null,
+            "status": "Active",
+            "depth": 2,
+            "rank": 147
+          },
+          "roster_id": 7,
+          "team": "Bijan Mustard"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "id": "3257",
+            "name": "Jacoby Brissett",
+            "pos": "QB",
+            "team": "BAL",
+            "injury": null,
+            "status": "Active",
+            "depth": 1,
+            "rank": 203
+          },
+          "roster_id": 7,
+          "team": "Bijan Mustard"
+        }
+      ],
+      "roster_ids": [
+        7
+      ],
+      "waiver_bid": null
+    },
+    {
       "transaction_id": "1441466548001734656",
       "type": "free_agent",
       "status": "complete",
@@ -3050,6 +3092,16 @@
         "status": "Active",
         "depth": null,
         "rank": 176
+      },
+      {
+        "id": "3257",
+        "name": "Jacoby Brissett",
+        "pos": "QB",
+        "team": "BAL",
+        "injury": null,
+        "status": "Active",
+        "depth": 1,
+        "rank": 203
       },
       {
         "id": "12688",
@@ -3130,16 +3182,6 @@
         "status": "Active",
         "depth": 3,
         "rank": 371
-      },
-      {
-        "id": "13303",
-        "name": "Cade Klubnik",
-        "pos": "QB",
-        "team": "NYJ",
-        "injury": null,
-        "status": "Active",
-        "depth": 3,
-        "rank": 398
       }
     ],
     "RB": [
@@ -3208,7 +3250,7 @@
         "name": "Chris Rodriguez Jr.",
         "pos": "RB",
         "team": "JAX",
-        "injury": null,
+        "injury": "Questionable",
         "status": "Active",
         "depth": 3,
         "rank": 125
@@ -3222,16 +3264,6 @@
         "status": "Active",
         "depth": 7,
         "rank": 141
-      },
-      {
-        "id": "9225",
-        "name": "Tank Bigsby",
-        "pos": "RB",
-        "team": "PHI",
-        "injury": null,
-        "status": "Active",
-        "depth": 2,
-        "rank": 147
       },
       {
         "id": "8205",
@@ -3342,6 +3374,16 @@
         "status": "Active",
         "depth": 2,
         "rank": 190
+      },
+      {
+        "id": "12467",
+        "name": "Jordan James",
+        "pos": "RB",
+        "team": "SF",
+        "injury": null,
+        "status": "Active",
+        "depth": 4,
+        "rank": 222
       }
     ],
     "WR": [
@@ -3578,16 +3620,6 @@
         "rank": 96
       },
       {
-        "id": "8110",
-        "name": "Jake Ferguson",
-        "pos": "TE",
-        "team": "DAL",
-        "injury": "Questionable",
-        "status": "Active",
-        "depth": 1,
-        "rank": 97
-      },
-      {
         "id": "13330",
         "name": "Kenyon Sadiq",
         "pos": "TE",
@@ -3652,7 +3684,7 @@
         "name": "Eli Stowers",
         "pos": "TE",
         "team": "PHI",
-        "injury": "Questionable",
+        "injury": null,
         "status": "Active",
         "depth": 3,
         "rank": 140
@@ -3666,6 +3698,16 @@
         "status": "Active",
         "depth": 2,
         "rank": 144
+      },
+      {
+        "id": "13278",
+        "name": "Max Klare",
+        "pos": "TE",
+        "team": "LAR",
+        "injury": null,
+        "status": "Active",
+        "depth": 3,
+        "rank": 212
       }
     ],
     "K": [
@@ -3843,7 +3885,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 896605
+      "adds": 894420
     },
     {
       "id": "DET",
@@ -3854,18 +3896,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 275445
-    },
-    {
-      "id": "9225",
-      "name": "Tank Bigsby",
-      "pos": "RB",
-      "team": "PHI",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 147,
-      "adds": 252385
+      "adds": 290259
     },
     {
       "id": "7694",
@@ -3876,7 +3907,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 597,
-      "adds": 249056
+      "adds": 234048
     },
     {
       "id": "12511",
@@ -3887,7 +3918,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 497,
-      "adds": 196265
+      "adds": 169465
     },
     {
       "id": "9230",
@@ -3898,40 +3929,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 677,
-      "adds": 178352
-    },
-    {
-      "id": "12520",
-      "name": "Xavier Restrepo",
-      "pos": "WR",
-      "team": "TEN",
-      "injury": null,
-      "status": "Active",
-      "depth": 3,
-      "rank": 633,
-      "adds": 112962
-    },
-    {
-      "id": "BAL",
-      "name": "Baltimore Ravens",
-      "pos": "DEF",
-      "team": "BAL",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 99990
-    },
-    {
-      "id": "12535",
-      "name": "Isaac TeSlaa",
-      "pos": "WR",
-      "team": "DET",
-      "injury": null,
-      "status": "Active",
-      "depth": 3,
-      "rank": 184,
-      "adds": 89400
+      "adds": 160872
     },
     {
       "id": "11653",
@@ -3942,7 +3940,40 @@
       "status": "Active",
       "depth": 1,
       "rank": 242,
-      "adds": 87672
+      "adds": 118152
+    },
+    {
+      "id": "BAL",
+      "name": "Baltimore Ravens",
+      "pos": "DEF",
+      "team": "BAL",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 115392
+    },
+    {
+      "id": "12520",
+      "name": "Xavier Restrepo",
+      "pos": "WR",
+      "team": "TEN",
+      "injury": null,
+      "status": "Active",
+      "depth": 3,
+      "rank": 633,
+      "adds": 107892
+    },
+    {
+      "id": "12535",
+      "name": "Isaac TeSlaa",
+      "pos": "WR",
+      "team": "DET",
+      "injury": null,
+      "status": "Active",
+      "depth": 3,
+      "rank": 184,
+      "adds": 88720
     },
     {
       "id": "2747",
@@ -3953,29 +3984,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 124,
-      "adds": 74875
-    },
-    {
-      "id": "13421",
-      "name": "Eli Raridon",
-      "pos": "TE",
-      "team": "NE",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 363,
-      "adds": 65555
-    },
-    {
-      "id": "11579",
-      "name": "Audric Estime",
-      "pos": "RB",
-      "team": "NO",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 190,
-      "adds": 62706
+      "adds": 80780
     },
     {
       "id": "NE",
@@ -3986,7 +3995,29 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 57190
+      "adds": 63238
+    },
+    {
+      "id": "11579",
+      "name": "Audric Estime",
+      "pos": "RB",
+      "team": "NO",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 190,
+      "adds": 61833
+    },
+    {
+      "id": "13421",
+      "name": "Eli Raridon",
+      "pos": "TE",
+      "team": "NE",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 363,
+      "adds": 61446
     },
     {
       "id": "LAC",
@@ -3997,29 +4028,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 48102
-    },
-    {
-      "id": "13424",
-      "name": "Seth McGowan",
-      "pos": "RB",
-      "team": "IND",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 375,
-      "adds": 47032
-    },
-    {
-      "id": "5870",
-      "name": "Daniel Jones",
-      "pos": "QB",
-      "team": "ATL",
-      "injury": null,
-      "status": "Active",
-      "depth": null,
-      "rank": 132,
-      "adds": 43935
+      "adds": 50464
     },
     {
       "id": "11533",
@@ -4030,18 +4039,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 91,
-      "adds": 41727
+      "adds": 49861
     },
     {
-      "id": "12482",
-      "name": "Savion Williams",
-      "pos": "WR",
-      "team": "GB",
+      "id": "13424",
+      "name": "Seth McGowan",
+      "pos": "RB",
+      "team": "IND",
       "injury": null,
       "status": "Active",
-      "depth": 3,
-      "rank": 679,
-      "adds": 37660
+      "depth": 2,
+      "rank": 375,
+      "adds": 48048
     },
     {
       "id": "5119",
@@ -4052,7 +4061,40 @@
       "status": "Active",
       "depth": 1,
       "rank": 582,
-      "adds": 37225
+      "adds": 39275
+    },
+    {
+      "id": "12482",
+      "name": "Savion Williams",
+      "pos": "WR",
+      "team": "GB",
+      "injury": null,
+      "status": "Active",
+      "depth": 3,
+      "rank": 679,
+      "adds": 37422
+    },
+    {
+      "id": "5870",
+      "name": "Daniel Jones",
+      "pos": "QB",
+      "team": "ATL",
+      "injury": null,
+      "status": "Active",
+      "depth": null,
+      "rank": 132,
+      "adds": 37070
+    },
+    {
+      "id": "NYJ",
+      "name": "New York Jets",
+      "pos": "DEF",
+      "team": "NYJ",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 30586
     }
   ]
 }
