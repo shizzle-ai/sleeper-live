@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-23T21:26:55.526Z",
+  "generated_at": "2026-12-24T01:39:09.512Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -215,7 +215,7 @@
         "team": "TB",
         "injury": null,
         "status": "Active",
-        "depth": 3,
+        "depth": 2,
         "rank": 655
       },
       {
@@ -247,7 +247,7 @@
         "team": "TB",
         "injury": "Doubtful",
         "status": "Active",
-        "depth": 2,
+        "depth": 3,
         "rank": 32
       },
       {
@@ -721,7 +721,7 @@
           "name": "KC Concepcion Jr.",
           "pos": "WR",
           "team": "CLE",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 1,
           "rank": 111
@@ -783,7 +783,7 @@
           "team": "SEA",
           "injury": "Questionable",
           "status": "Active",
-          "depth": 1,
+          "depth": 2,
           "rank": 101
         },
         {
@@ -803,9 +803,9 @@
           "name": "Jordyn Tyson",
           "pos": "WR",
           "team": "NO",
-          "injury": "IR",
+          "injury": "Questionable",
           "status": "Active",
-          "depth": 3,
+          "depth": 2,
           "rank": 62
         },
         {
@@ -853,7 +853,7 @@
           "name": "Michael Mayer",
           "pos": "TE",
           "team": "LV",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 2,
           "rank": 418
@@ -1187,7 +1187,7 @@
           "team": "SEA",
           "injury": null,
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 161
         },
         {
@@ -1248,8 +1248,8 @@
           "pos": "RB",
           "team": "PHI",
           "injury": "IR",
-          "status": "Active",
-          "depth": 1,
+          "status": "Inactive",
+          "depth": 3,
           "rank": 10
         }
       ],
@@ -1284,7 +1284,7 @@
           "name": "Brock Bowers",
           "pos": "TE",
           "team": "LV",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 1,
           "rank": 19
@@ -1558,7 +1558,7 @@
           "team": "NO",
           "injury": null,
           "status": "Active",
-          "depth": 2,
+          "depth": 3,
           "rank": 209
         },
         {
@@ -1620,7 +1620,7 @@
           "team": "NE",
           "injury": "Out",
           "status": "Active",
-          "depth": 2,
+          "depth": 3,
           "rank": 11
         },
         {
@@ -1769,7 +1769,7 @@
           "team": "JAX",
           "injury": "Questionable",
           "status": "Active",
-          "depth": 2,
+          "depth": 3,
           "rank": 532
         },
         {
@@ -1990,7 +1990,7 @@
           "team": "PHI",
           "injury": null,
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 147
         },
         {
@@ -2097,7 +2097,7 @@
           "name": "T.J. Hockenson",
           "pos": "TE",
           "team": "MIN",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": 1,
           "rank": 128
@@ -2330,8 +2330,8 @@
           "name": "Joe Milton",
           "pos": "QB",
           "team": "PHI",
-          "injury": "Out",
-          "status": "Active",
+          "injury": "IR",
+          "status": "Inactive",
           "depth": 3,
           "rank": 503
         },
@@ -2733,7 +2733,7 @@
           "team": "TB",
           "injury": null,
           "status": "Active",
-          "depth": 3,
+          "depth": 2,
           "rank": 655
         },
         {
@@ -2765,7 +2765,7 @@
           "team": "TB",
           "injury": "Doubtful",
           "status": "Active",
-          "depth": 2,
+          "depth": 3,
           "rank": 32
         },
         {
@@ -2860,7 +2860,7 @@
           "name": "Pat Freiermuth",
           "pos": "TE",
           "team": "PIT",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 1,
           "rank": 230
@@ -2990,7 +2990,7 @@
             "team": "PHI",
             "injury": null,
             "status": "Active",
-            "depth": 2,
+            "depth": 1,
             "rank": 147
           },
           "roster_id": 7,
@@ -3170,7 +3170,7 @@
         "team": "PIT",
         "injury": null,
         "status": "Active",
-        "depth": 3,
+        "depth": 4,
         "rank": 362
       },
       {
@@ -3260,9 +3260,9 @@
         "name": "Kimani Vidal",
         "pos": "RB",
         "team": "LAC",
-        "injury": "Doubtful",
+        "injury": "Questionable",
         "status": "Active",
-        "depth": 7,
+        "depth": 3,
         "rank": 141
       },
       {
@@ -3404,7 +3404,7 @@
         "team": "TB",
         "injury": null,
         "status": "Active",
-        "depth": 3,
+        "depth": 4,
         "rank": 88
       },
       {
@@ -3474,7 +3474,7 @@
         "team": "TB",
         "injury": null,
         "status": "Active",
-        "depth": 5,
+        "depth": 3,
         "rank": 165
       },
       {
@@ -3644,7 +3644,7 @@
         "name": "David Njoku",
         "pos": "TE",
         "team": "LAC",
-        "injury": null,
+        "injury": "Questionable",
         "status": "Active",
         "depth": 1,
         "rank": 131
@@ -3686,7 +3686,7 @@
         "team": "PHI",
         "injury": null,
         "status": "Active",
-        "depth": 3,
+        "depth": 2,
         "rank": 140
       },
       {
@@ -3885,7 +3885,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 894420
+      "adds": 824925
     },
     {
       "id": "DET",
@@ -3896,7 +3896,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 290259
+      "adds": 276345
     },
     {
       "id": "7694",
@@ -3907,7 +3907,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 597,
-      "adds": 234048
+      "adds": 209216
     },
     {
       "id": "12511",
@@ -3918,7 +3918,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 497,
-      "adds": 169465
+      "adds": 141890
     },
     {
       "id": "9230",
@@ -3929,7 +3929,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 677,
-      "adds": 160872
+      "adds": 141144
     },
     {
       "id": "11653",
@@ -3940,7 +3940,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 242,
-      "adds": 118152
+      "adds": 135360
     },
     {
       "id": "BAL",
@@ -3951,7 +3951,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 115392
+      "adds": 119829
     },
     {
       "id": "12520",
@@ -3962,7 +3962,7 @@
       "status": "Active",
       "depth": 3,
       "rank": 633,
-      "adds": 107892
+      "adds": 97864
     },
     {
       "id": "12535",
@@ -3973,7 +3973,7 @@
       "status": "Active",
       "depth": 3,
       "rank": 184,
-      "adds": 88720
+      "adds": 81512
     },
     {
       "id": "2747",
@@ -3984,7 +3984,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 124,
-      "adds": 80780
+      "adds": 80950
     },
     {
       "id": "NE",
@@ -3995,7 +3995,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 63238
+      "adds": 64057
     },
     {
       "id": "11579",
@@ -4006,29 +4006,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 190,
-      "adds": 61833
-    },
-    {
-      "id": "13421",
-      "name": "Eli Raridon",
-      "pos": "TE",
-      "team": "NE",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 363,
-      "adds": 61446
-    },
-    {
-      "id": "LAC",
-      "name": "Los Angeles Chargers",
-      "pos": "DEF",
-      "team": "LAC",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 50464
+      "adds": 56277
     },
     {
       "id": "11533",
@@ -4039,7 +4017,29 @@
       "status": "Active",
       "depth": 1,
       "rank": 91,
-      "adds": 49861
+      "adds": 54173
+    },
+    {
+      "id": "13421",
+      "name": "Eli Raridon",
+      "pos": "TE",
+      "team": "NE",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 363,
+      "adds": 52710
+    },
+    {
+      "id": "LAC",
+      "name": "Los Angeles Chargers",
+      "pos": "DEF",
+      "team": "LAC",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 48815
     },
     {
       "id": "13424",
@@ -4050,7 +4050,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 375,
-      "adds": 48048
+      "adds": 45496
     },
     {
       "id": "5119",
@@ -4061,7 +4061,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 582,
-      "adds": 39275
+      "adds": 39960
     },
     {
       "id": "12482",
@@ -4072,7 +4072,7 @@
       "status": "Active",
       "depth": 3,
       "rank": 679,
-      "adds": 37422
+      "adds": 34615
     },
     {
       "id": "5870",
@@ -4083,7 +4083,7 @@
       "status": "Active",
       "depth": null,
       "rank": 132,
-      "adds": 37070
+      "adds": 33440
     },
     {
       "id": "NYJ",
@@ -4094,7 +4094,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 30586
+      "adds": 30896
     }
   ]
 }
