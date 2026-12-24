@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-24T07:51:11.824Z",
+  "generated_at": "2026-12-24T15:08:45.520Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -723,7 +723,7 @@
           "team": "CLE",
           "injury": "Questionable",
           "status": "Active",
-          "depth": 1,
+          "depth": 2,
           "rank": 111
         },
         {
@@ -805,7 +805,7 @@
           "team": "NO",
           "injury": "Questionable",
           "status": "Active",
-          "depth": 2,
+          "depth": 3,
           "rank": 62
         },
         {
@@ -825,7 +825,7 @@
           "team": "CLE",
           "injury": null,
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 153
         },
         {
@@ -1558,7 +1558,7 @@
           "team": "NO",
           "injury": null,
           "status": "Active",
-          "depth": 3,
+          "depth": 2,
           "rank": 209
         },
         {
@@ -1809,7 +1809,7 @@
           "team": "LAC",
           "injury": null,
           "status": "Active",
-          "depth": 2,
+          "depth": 3,
           "rank": 148
         }
       ],
@@ -2181,7 +2181,7 @@
           "team": "WAS",
           "injury": "Doubtful",
           "status": "Active",
-          "depth": 3,
+          "depth": 4,
           "rank": 679
         },
         {
@@ -3262,7 +3262,7 @@
         "team": "LAC",
         "injury": "Questionable",
         "status": "Active",
-        "depth": 3,
+        "depth": 2,
         "rank": 141
       },
       {
@@ -3404,7 +3404,7 @@
         "team": "TB",
         "injury": null,
         "status": "Active",
-        "depth": 4,
+        "depth": 5,
         "rank": 88
       },
       {
@@ -3474,7 +3474,7 @@
         "team": "TB",
         "injury": null,
         "status": "Active",
-        "depth": 3,
+        "depth": 4,
         "rank": 165
       },
       {
@@ -3885,7 +3885,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 689190
+      "adds": 474375
     },
     {
       "id": "DET",
@@ -3896,18 +3896,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 237168
-    },
-    {
-      "id": "7694",
-      "name": "Tommy Tremble",
-      "pos": "TE",
-      "team": "CAR",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 597,
-      "adds": 158580
+      "adds": 177462
     },
     {
       "id": "11653",
@@ -3918,7 +3907,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 242,
-      "adds": 145984
+      "adds": 125056
+    },
+    {
+      "id": "7694",
+      "name": "Tommy Tremble",
+      "pos": "TE",
+      "team": "CAR",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 597,
+      "adds": 119416
     },
     {
       "id": "BAL",
@@ -3929,7 +3929,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 116103
+      "adds": 87807
     },
     {
       "id": "9230",
@@ -3940,7 +3940,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 677,
-      "adds": 98704
+      "adds": 75576
     },
     {
       "id": "12511",
@@ -3951,29 +3951,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 497,
-      "adds": 91355
-    },
-    {
-      "id": "2747",
-      "name": "Jason Myers",
-      "pos": "K",
-      "team": "SEA",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 124,
-      "adds": 77245
-    },
-    {
-      "id": "12520",
-      "name": "Xavier Restrepo",
-      "pos": "WR",
-      "team": "TEN",
-      "injury": null,
-      "status": "Active",
-      "depth": 3,
-      "rank": 633,
-      "adds": 70414
+      "adds": 67955
     },
     {
       "id": "12535",
@@ -3984,7 +3962,29 @@
       "status": "Active",
       "depth": 3,
       "rank": 184,
-      "adds": 68776
+      "adds": 59744
+    },
+    {
+      "id": "2747",
+      "name": "Jason Myers",
+      "pos": "K",
+      "team": "SEA",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 124,
+      "adds": 55595
+    },
+    {
+      "id": "12520",
+      "name": "Xavier Restrepo",
+      "pos": "WR",
+      "team": "TEN",
+      "injury": null,
+      "status": "Active",
+      "depth": 3,
+      "rank": 633,
+      "adds": 52194
     },
     {
       "id": "NE",
@@ -3995,7 +3995,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 61383
+      "adds": 47369
     },
     {
       "id": "11533",
@@ -4006,18 +4006,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 91,
-      "adds": 55020
-    },
-    {
-      "id": "LAC",
-      "name": "Los Angeles Chargers",
-      "pos": "DEF",
-      "team": "LAC",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 43102
+      "adds": 44198
     },
     {
       "id": "11579",
@@ -4028,18 +4017,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 190,
-      "adds": 42891
+      "adds": 32187
     },
     {
-      "id": "13421",
-      "name": "Eli Raridon",
-      "pos": "TE",
-      "team": "NE",
+      "id": "LAC",
+      "name": "Los Angeles Chargers",
+      "pos": "DEF",
+      "team": "LAC",
       "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 363,
-      "adds": 39998
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 31074
     },
     {
       "id": "5119",
@@ -4050,7 +4039,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 582,
-      "adds": 38535
+      "adds": 30930
+    },
+    {
+      "id": "13421",
+      "name": "Eli Raridon",
+      "pos": "TE",
+      "team": "NE",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 363,
+      "adds": 29183
     },
     {
       "id": "13424",
@@ -4061,7 +4061,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 375,
-      "adds": 35096
+      "adds": 27664
     },
     {
       "id": "NYJ",
@@ -4072,7 +4072,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 29238
+      "adds": 23088
     },
     {
       "id": "CAR",
@@ -4083,18 +4083,18 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 27137
+      "adds": 20026
     },
     {
-      "id": "5870",
-      "name": "Daniel Jones",
-      "pos": "QB",
-      "team": "ATL",
+      "id": "6828",
+      "name": "A.J. Dillon",
+      "pos": "RB",
+      "team": "PHI",
       "injury": null,
       "status": "Active",
-      "depth": null,
-      "rank": 132,
-      "adds": 25385
+      "depth": 2,
+      "rank": 688,
+      "adds": 19552
     }
   ]
 }
