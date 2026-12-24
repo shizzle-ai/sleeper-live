@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-24T01:39:09.512Z",
+  "generated_at": "2026-12-24T07:51:11.824Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -3885,7 +3885,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 824925
+      "adds": 689190
     },
     {
       "id": "DET",
@@ -3896,7 +3896,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 276345
+      "adds": 237168
     },
     {
       "id": "7694",
@@ -3907,29 +3907,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 597,
-      "adds": 209216
-    },
-    {
-      "id": "12511",
-      "name": "Will Howard",
-      "pos": "QB",
-      "team": "PIT",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 497,
-      "adds": 141890
-    },
-    {
-      "id": "9230",
-      "name": "Tanner McKee",
-      "pos": "QB",
-      "team": "PHI",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 677,
-      "adds": 141144
+      "adds": 158580
     },
     {
       "id": "11653",
@@ -3940,7 +3918,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 242,
-      "adds": 135360
+      "adds": 145984
     },
     {
       "id": "BAL",
@@ -3951,29 +3929,29 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 119829
+      "adds": 116103
     },
     {
-      "id": "12520",
-      "name": "Xavier Restrepo",
-      "pos": "WR",
-      "team": "TEN",
+      "id": "9230",
+      "name": "Tanner McKee",
+      "pos": "QB",
+      "team": "PHI",
       "injury": null,
       "status": "Active",
-      "depth": 3,
-      "rank": 633,
-      "adds": 97864
+      "depth": 1,
+      "rank": 677,
+      "adds": 98704
     },
     {
-      "id": "12535",
-      "name": "Isaac TeSlaa",
-      "pos": "WR",
-      "team": "DET",
+      "id": "12511",
+      "name": "Will Howard",
+      "pos": "QB",
+      "team": "PIT",
       "injury": null,
       "status": "Active",
-      "depth": 3,
-      "rank": 184,
-      "adds": 81512
+      "depth": 1,
+      "rank": 497,
+      "adds": 91355
     },
     {
       "id": "2747",
@@ -3984,7 +3962,29 @@
       "status": "Active",
       "depth": 1,
       "rank": 124,
-      "adds": 80950
+      "adds": 77245
+    },
+    {
+      "id": "12520",
+      "name": "Xavier Restrepo",
+      "pos": "WR",
+      "team": "TEN",
+      "injury": null,
+      "status": "Active",
+      "depth": 3,
+      "rank": 633,
+      "adds": 70414
+    },
+    {
+      "id": "12535",
+      "name": "Isaac TeSlaa",
+      "pos": "WR",
+      "team": "DET",
+      "injury": null,
+      "status": "Active",
+      "depth": 3,
+      "rank": 184,
+      "adds": 68776
     },
     {
       "id": "NE",
@@ -3995,18 +3995,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 64057
-    },
-    {
-      "id": "11579",
-      "name": "Audric Estime",
-      "pos": "RB",
-      "team": "NO",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 190,
-      "adds": 56277
+      "adds": 61383
     },
     {
       "id": "11533",
@@ -4017,18 +4006,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 91,
-      "adds": 54173
-    },
-    {
-      "id": "13421",
-      "name": "Eli Raridon",
-      "pos": "TE",
-      "team": "NE",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 363,
-      "adds": 52710
+      "adds": 55020
     },
     {
       "id": "LAC",
@@ -4039,18 +4017,29 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 48815
+      "adds": 43102
     },
     {
-      "id": "13424",
-      "name": "Seth McGowan",
+      "id": "11579",
+      "name": "Audric Estime",
       "pos": "RB",
-      "team": "IND",
+      "team": "NO",
       "injury": null,
       "status": "Active",
       "depth": 2,
-      "rank": 375,
-      "adds": 45496
+      "rank": 190,
+      "adds": 42891
+    },
+    {
+      "id": "13421",
+      "name": "Eli Raridon",
+      "pos": "TE",
+      "team": "NE",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 363,
+      "adds": 39998
     },
     {
       "id": "5119",
@@ -4061,29 +4050,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 582,
-      "adds": 39960
+      "adds": 38535
     },
     {
-      "id": "12482",
-      "name": "Savion Williams",
-      "pos": "WR",
-      "team": "GB",
+      "id": "13424",
+      "name": "Seth McGowan",
+      "pos": "RB",
+      "team": "IND",
       "injury": null,
       "status": "Active",
-      "depth": 3,
-      "rank": 679,
-      "adds": 34615
-    },
-    {
-      "id": "5870",
-      "name": "Daniel Jones",
-      "pos": "QB",
-      "team": "ATL",
-      "injury": null,
-      "status": "Active",
-      "depth": null,
-      "rank": 132,
-      "adds": 33440
+      "depth": 2,
+      "rank": 375,
+      "adds": 35096
     },
     {
       "id": "NYJ",
@@ -4094,7 +4072,29 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 30896
+      "adds": 29238
+    },
+    {
+      "id": "CAR",
+      "name": "Carolina Panthers",
+      "pos": "DEF",
+      "team": "CAR",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 27137
+    },
+    {
+      "id": "5870",
+      "name": "Daniel Jones",
+      "pos": "QB",
+      "team": "ATL",
+      "injury": null,
+      "status": "Active",
+      "depth": null,
+      "rank": 132,
+      "adds": 25385
     }
   ]
 }
