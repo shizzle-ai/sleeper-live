@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-25T14:29:26.356Z",
+  "generated_at": "2026-12-25T20:01:12.170Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -273,7 +273,7 @@
       "team": "PimpShizzle",
       "is_me": true,
       "matchup_id": 3,
-      "points": 0,
+      "points": 1,
       "starters": [
         {
           "id": "6770",
@@ -385,12 +385,12 @@
         0,
         0,
         0,
-        0,
+        1,
         0
       ],
       "players_points": {
         "1166": 0,
-        "2020": 0,
+        "2020": 1,
         "4046": 0,
         "4199": 0,
         "4217": 0,
@@ -413,7 +413,7 @@
       "team": "BlackLightning1",
       "is_me": false,
       "matchup_id": 3,
-      "points": 0,
+      "points": 8.4,
       "starters": [
         {
           "id": "6804",
@@ -517,7 +517,7 @@
         }
       ],
       "starters_points": [
-        0,
+        8.4,
         0,
         0,
         0,
@@ -531,7 +531,7 @@
       "players_points": {
         "2449": 0,
         "6786": 0,
-        "6804": 0,
+        "6804": 8.4,
         "7523": 0,
         "8112": 0,
         "8121": 0,
@@ -721,7 +721,7 @@
           "name": "KC Concepcion Jr.",
           "pos": "WR",
           "team": "CLE",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": 2,
           "rank": 111
@@ -994,7 +994,7 @@
           "name": "Quinshon Judkins",
           "pos": "RB",
           "team": "CLE",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": 1,
           "rank": 45
@@ -1026,7 +1026,7 @@
           "team": "HOU",
           "injury": "Out",
           "status": "Active",
-          "depth": 4,
+          "depth": 6,
           "rank": 187
         },
         {
@@ -1239,7 +1239,7 @@
           "team": "PHI",
           "injury": "IR",
           "status": "Inactive",
-          "depth": 3,
+          "depth": 4,
           "rank": 10
         }
       ],
@@ -2383,7 +2383,7 @@
           "team": "HOU",
           "injury": "IR",
           "status": "Inactive",
-          "depth": 3,
+          "depth": 4,
           "rank": 42
         }
       ],
@@ -3447,7 +3447,7 @@
         "name": "Kaleb Johnson",
         "pos": "RB",
         "team": "GB",
-        "injury": null,
+        "injury": "Out",
         "status": "Active",
         "depth": 4,
         "rank": 173
@@ -3581,7 +3581,7 @@
         "team": "HOU",
         "injury": null,
         "status": "Active",
-        "depth": 5,
+        "depth": 4,
         "rank": 164
       },
       {
@@ -4002,7 +4002,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 242,
-      "adds": 111848
+      "adds": 104448
     },
     {
       "id": "DET",
@@ -4013,7 +4013,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 111573
+      "adds": 100125
     },
     {
       "id": "12535",
@@ -4024,7 +4024,18 @@
       "status": "Active",
       "depth": 3,
       "rank": 184,
-      "adds": 94544
+      "adds": 99832
+    },
+    {
+      "id": "4018",
+      "name": "Joe Mixon",
+      "pos": "RB",
+      "team": "SEA",
+      "injury": null,
+      "status": "Active",
+      "depth": null,
+      "rank": 164,
+      "adds": 72964
     },
     {
       "id": "7694",
@@ -4035,7 +4046,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 597,
-      "adds": 71228
+      "adds": 60712
     },
     {
       "id": "2747",
@@ -4046,18 +4057,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 124,
-      "adds": 42360
-    },
-    {
-      "id": "12520",
-      "name": "Xavier Restrepo",
-      "pos": "WR",
-      "team": "TEN",
-      "injury": null,
-      "status": "Active",
-      "depth": 3,
-      "rank": 633,
-      "adds": 33948
+      "adds": 35590
     },
     {
       "id": "NE",
@@ -4068,18 +4068,18 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 33740
+      "adds": 31199
     },
     {
-      "id": "12511",
-      "name": "Will Howard",
-      "pos": "QB",
-      "team": "PIT",
+      "id": "12520",
+      "name": "Xavier Restrepo",
+      "pos": "WR",
+      "team": "TEN",
       "injury": null,
       "status": "Active",
-      "depth": 1,
-      "rank": 497,
-      "adds": 33370
+      "depth": 3,
+      "rank": 633,
+      "adds": 29882
     },
     {
       "id": "11533",
@@ -4090,40 +4090,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 91,
-      "adds": 33082
+      "adds": 28455
     },
     {
-      "id": "9230",
-      "name": "Tanner McKee",
+      "id": "12511",
+      "name": "Will Howard",
       "pos": "QB",
-      "team": "PHI",
+      "team": "PIT",
       "injury": null,
       "status": "Active",
       "depth": 1,
-      "rank": 677,
-      "adds": 29944
-    },
-    {
-      "id": "6828",
-      "name": "A.J. Dillon",
-      "pos": "RB",
-      "team": "PHI",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 688,
-      "adds": 24744
-    },
-    {
-      "id": "5119",
-      "name": "Jason Sanders",
-      "pos": "K",
-      "team": "NYJ",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 582,
-      "adds": 23765
+      "rank": 497,
+      "adds": 26520
     },
     {
       "id": "10213",
@@ -4134,7 +4112,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 184,
-      "adds": 23358
+      "adds": 20910
+    },
+    {
+      "id": "5119",
+      "name": "Jason Sanders",
+      "pos": "K",
+      "team": "NYJ",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 582,
+      "adds": 19525
     },
     {
       "id": "LAC",
@@ -4145,7 +4134,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 21447
+      "adds": 19391
     },
     {
       "id": "NYJ",
@@ -4156,7 +4145,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 19804
+      "adds": 18652
     },
     {
       "id": "11579",
@@ -4167,7 +4156,29 @@
       "status": "Active",
       "depth": 2,
       "rank": 190,
-      "adds": 19773
+      "adds": 18057
+    },
+    {
+      "id": "9230",
+      "name": "Tanner McKee",
+      "pos": "QB",
+      "team": "PHI",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 677,
+      "adds": 17512
+    },
+    {
+      "id": "6828",
+      "name": "A.J. Dillon",
+      "pos": "RB",
+      "team": "PHI",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 688,
+      "adds": 16784
     },
     {
       "id": "13424",
@@ -4178,7 +4189,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 375,
-      "adds": 18112
+      "adds": 15760
     },
     {
       "id": "13421",
@@ -4189,18 +4200,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 363,
-      "adds": 17528
-    },
-    {
-      "id": "CAR",
-      "name": "Carolina Panthers",
-      "pos": "DEF",
-      "team": "CAR",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 13215
+      "adds": 13153
     },
     {
       "id": "11655",
@@ -4211,7 +4211,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 110,
-      "adds": 12964
+      "adds": 13102
     }
   ]
 }
