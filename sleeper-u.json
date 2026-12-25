@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-25T06:56:55.478Z",
+  "generated_at": "2026-12-25T14:29:26.356Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -1026,7 +1026,7 @@
           "team": "HOU",
           "injury": "Out",
           "status": "Active",
-          "depth": 6,
+          "depth": 4,
           "rank": 187
         },
         {
@@ -1239,7 +1239,7 @@
           "team": "PHI",
           "injury": "IR",
           "status": "Inactive",
-          "depth": 4,
+          "depth": 3,
           "rank": 10
         }
       ],
@@ -2383,7 +2383,7 @@
           "team": "HOU",
           "injury": "IR",
           "status": "Inactive",
-          "depth": 4,
+          "depth": 3,
           "rank": 42
         }
       ],
@@ -3581,7 +3581,7 @@
         "team": "HOU",
         "injury": null,
         "status": "Active",
-        "depth": 4,
+        "depth": 5,
         "rank": 164
       },
       {
@@ -3994,17 +3994,6 @@
   },
   "trending_unrostered_adds": [
     {
-      "id": "DET",
-      "name": "Detroit Lions",
-      "pos": "DEF",
-      "team": "DET",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 116919
-    },
-    {
       "id": "11653",
       "name": "Charlie Smyth",
       "pos": "K",
@@ -4013,7 +4002,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 242,
-      "adds": 114272
+      "adds": 111848
+    },
+    {
+      "id": "DET",
+      "name": "Detroit Lions",
+      "pos": "DEF",
+      "team": "DET",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 111573
     },
     {
       "id": "12535",
@@ -4024,7 +4024,7 @@
       "status": "Active",
       "depth": 3,
       "rank": 184,
-      "adds": 93312
+      "adds": 94544
     },
     {
       "id": "7694",
@@ -4035,7 +4035,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 597,
-      "adds": 76064
+      "adds": 71228
     },
     {
       "id": "2747",
@@ -4046,29 +4046,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 124,
-      "adds": 44330
-    },
-    {
-      "id": "12511",
-      "name": "Will Howard",
-      "pos": "QB",
-      "team": "PIT",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 497,
-      "adds": 36430
-    },
-    {
-      "id": "9230",
-      "name": "Tanner McKee",
-      "pos": "QB",
-      "team": "PHI",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 677,
-      "adds": 35832
+      "adds": 42360
     },
     {
       "id": "12520",
@@ -4079,7 +4057,7 @@
       "status": "Active",
       "depth": 3,
       "rank": 633,
-      "adds": 35520
+      "adds": 33948
     },
     {
       "id": "NE",
@@ -4090,7 +4068,18 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 34874
+      "adds": 33740
+    },
+    {
+      "id": "12511",
+      "name": "Will Howard",
+      "pos": "QB",
+      "team": "PIT",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 497,
+      "adds": 33370
     },
     {
       "id": "11533",
@@ -4101,7 +4090,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 91,
-      "adds": 34300
+      "adds": 33082
+    },
+    {
+      "id": "9230",
+      "name": "Tanner McKee",
+      "pos": "QB",
+      "team": "PHI",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 677,
+      "adds": 29944
     },
     {
       "id": "6828",
@@ -4112,7 +4112,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 688,
-      "adds": 27880
+      "adds": 24744
     },
     {
       "id": "5119",
@@ -4123,7 +4123,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 582,
-      "adds": 25215
+      "adds": 23765
     },
     {
       "id": "10213",
@@ -4134,7 +4134,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 184,
-      "adds": 24390
+      "adds": 23358
     },
     {
       "id": "LAC",
@@ -4145,18 +4145,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 22142
-    },
-    {
-      "id": "11579",
-      "name": "Audric Estime",
-      "pos": "RB",
-      "team": "NO",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 190,
-      "adds": 20805
+      "adds": 21447
     },
     {
       "id": "NYJ",
@@ -4167,7 +4156,18 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 20166
+      "adds": 19804
+    },
+    {
+      "id": "11579",
+      "name": "Audric Estime",
+      "pos": "RB",
+      "team": "NO",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 190,
+      "adds": 19773
     },
     {
       "id": "13424",
@@ -4178,7 +4178,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 375,
-      "adds": 19000
+      "adds": 18112
     },
     {
       "id": "13421",
@@ -4189,7 +4189,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 363,
-      "adds": 18921
+      "adds": 17528
     },
     {
       "id": "CAR",
@@ -4200,7 +4200,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 13768
+      "adds": 13215
     },
     {
       "id": "11655",
@@ -4211,7 +4211,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 110,
-      "adds": 12918
+      "adds": 12964
     }
   ]
 }
