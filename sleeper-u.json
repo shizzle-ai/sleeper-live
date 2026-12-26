@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-26T03:25:34.745Z",
+  "generated_at": "2026-12-26T10:26:14.085Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -193,7 +193,7 @@
         "name": "Dalton Kincaid",
         "pos": "TE",
         "team": "BUF",
-        "injury": null,
+        "injury": "Questionable",
         "status": "Active",
         "depth": 1,
         "rank": 81
@@ -273,7 +273,7 @@
       "team": "PimpShizzle",
       "is_me": true,
       "matchup_id": 3,
-      "points": 15.4,
+      "points": 26.9,
       "starters": [
         {
           "id": "6770",
@@ -378,10 +378,10 @@
       ],
       "starters_points": [
         0,
-        2.8,
+        10.6,
         0,
         0,
-        9.6,
+        13.3,
         0,
         0,
         0,
@@ -397,12 +397,12 @@
         "6770": 0,
         "6803": 0,
         "7567": 0,
-        "8150": 2.8,
+        "8150": 10.6,
         "10236": 18.1,
         "11584": 0,
         "12514": 0,
         "12533": 0,
-        "12718": 9.6,
+        "12718": 13.3,
         "12787": 0,
         "13670": 0,
         "CLE": 0
@@ -2468,7 +2468,7 @@
           "name": "DJ Moore",
           "pos": "WR",
           "team": "BUF",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 1,
           "rank": 49
@@ -2700,7 +2700,7 @@
           "name": "Dalton Kincaid",
           "pos": "TE",
           "team": "BUF",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 1,
           "rank": 81
@@ -4081,7 +4081,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 164,
-      "adds": 103358
+      "adds": 103453
     },
     {
       "id": "8119",
@@ -4092,18 +4092,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 508,
-      "adds": 74310
-    },
-    {
-      "id": "DET",
-      "name": "Detroit Lions",
-      "pos": "DEF",
-      "team": "DET",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 72999
+      "adds": 86703
     },
     {
       "id": "12520",
@@ -4114,18 +4103,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 633,
-      "adds": 64352
+      "adds": 67252
     },
     {
-      "id": "7694",
-      "name": "Tommy Tremble",
-      "pos": "TE",
-      "team": "CAR",
+      "id": "DET",
+      "name": "Detroit Lions",
+      "pos": "DEF",
+      "team": "DET",
       "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 597,
-      "adds": 45896
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 61965
     },
     {
       "id": "12482",
@@ -4136,7 +4125,18 @@
       "status": "Active",
       "depth": 3,
       "rank": 679,
-      "adds": 40831
+      "adds": 46508
+    },
+    {
+      "id": "7694",
+      "name": "Tommy Tremble",
+      "pos": "TE",
+      "team": "CAR",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 597,
+      "adds": 41092
     },
     {
       "id": "10213",
@@ -4147,51 +4147,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 184,
-      "adds": 29520
-    },
-    {
-      "id": "2747",
-      "name": "Jason Myers",
-      "pos": "K",
-      "team": "SEA",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 124,
-      "adds": 25340
-    },
-    {
-      "id": "NE",
-      "name": "New England Patriots",
-      "pos": "DEF",
-      "team": "NE",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 23289
-    },
-    {
-      "id": "11579",
-      "name": "Audric Estime",
-      "pos": "RB",
-      "team": "NO",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 190,
-      "adds": 21804
-    },
-    {
-      "id": "11533",
-      "name": "Brandon Aubrey",
-      "pos": "K",
-      "team": "DAL",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 91,
-      "adds": 20986
+      "adds": 28866
     },
     {
       "id": "7608",
@@ -4202,40 +4158,40 @@
       "status": "Active",
       "depth": 2,
       "rank": 684,
-      "adds": 19197
+      "adds": 23760
     },
     {
-      "id": "12511",
-      "name": "Will Howard",
-      "pos": "QB",
-      "team": "PIT",
+      "id": "11579",
+      "name": "Audric Estime",
+      "pos": "RB",
+      "team": "NO",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 190,
+      "adds": 21258
+    },
+    {
+      "id": "2747",
+      "name": "Jason Myers",
+      "pos": "K",
+      "team": "SEA",
       "injury": null,
       "status": "Active",
       "depth": 1,
-      "rank": 497,
-      "adds": 18775
+      "rank": 124,
+      "adds": 20440
     },
     {
-      "id": "11655",
-      "name": "Tyrone Tracy Jr.",
-      "pos": "RB",
-      "team": "NYG",
+      "id": "NE",
+      "name": "New England Patriots",
+      "pos": "DEF",
+      "team": "NE",
       "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 110,
-      "adds": 16576
-    },
-    {
-      "id": "13424",
-      "name": "Seth McGowan",
-      "pos": "RB",
-      "team": "IND",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 375,
-      "adds": 16128
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 20335
     },
     {
       "id": "13320",
@@ -4246,40 +4202,51 @@
       "status": "Active",
       "depth": 2,
       "rank": 185,
-      "adds": 15712
+      "adds": 18784
     },
     {
-      "id": "NYJ",
-      "name": "New York Jets",
-      "pos": "DEF",
-      "team": "NYJ",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 14172
-    },
-    {
-      "id": "LAC",
-      "name": "Los Angeles Chargers",
-      "pos": "DEF",
-      "team": "LAC",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 14002
-    },
-    {
-      "id": "5119",
-      "name": "Jason Sanders",
+      "id": "11533",
+      "name": "Brandon Aubrey",
       "pos": "K",
-      "team": "NYJ",
+      "team": "DAL",
       "injury": null,
       "status": "Active",
       "depth": 1,
-      "rank": 582,
-      "adds": 12920
+      "rank": 91,
+      "adds": 18508
+    },
+    {
+      "id": "12511",
+      "name": "Will Howard",
+      "pos": "QB",
+      "team": "PIT",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 497,
+      "adds": 16580
+    },
+    {
+      "id": "11655",
+      "name": "Tyrone Tracy Jr.",
+      "pos": "RB",
+      "team": "NYG",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 110,
+      "adds": 16372
+    },
+    {
+      "id": "13424",
+      "name": "Seth McGowan",
+      "pos": "RB",
+      "team": "IND",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 375,
+      "adds": 15896
     },
     {
       "id": "4981",
@@ -4290,7 +4257,40 @@
       "status": "Active",
       "depth": 3,
       "rank": 180,
-      "adds": 12364
+      "adds": 14432
+    },
+    {
+      "id": "NYJ",
+      "name": "New York Jets",
+      "pos": "DEF",
+      "team": "NYJ",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 12168
+    },
+    {
+      "id": "LAC",
+      "name": "Los Angeles Chargers",
+      "pos": "DEF",
+      "team": "LAC",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 11795
+    },
+    {
+      "id": "5119",
+      "name": "Jason Sanders",
+      "pos": "K",
+      "team": "NYJ",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 582,
+      "adds": 11240
     }
   ]
 }
