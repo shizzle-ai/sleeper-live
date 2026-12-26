@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-25T23:50:30.186Z",
+  "generated_at": "2026-12-26T03:25:34.745Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -205,7 +205,7 @@
         "team": "TB",
         "injury": "Out",
         "status": "Active",
-        "depth": 3,
+        "depth": 5,
         "rank": 32
       },
       {
@@ -257,7 +257,7 @@
         "team": "TB",
         "injury": "IR",
         "status": "Inactive",
-        "depth": 5,
+        "depth": 4,
         "rank": 86
       }
     ],
@@ -273,7 +273,7 @@
       "team": "PimpShizzle",
       "is_me": true,
       "matchup_id": 3,
-      "points": 3,
+      "points": 15.4,
       "starters": [
         {
           "id": "6770",
@@ -378,10 +378,10 @@
       ],
       "starters_points": [
         0,
+        2.8,
         0,
         0,
-        0,
-        0,
+        9.6,
         0,
         0,
         0,
@@ -397,12 +397,12 @@
         "6770": 0,
         "6803": 0,
         "7567": 0,
-        "8150": 0,
-        "10236": 16.3,
+        "8150": 2.8,
+        "10236": 18.1,
         "11584": 0,
         "12514": 0,
         "12533": 0,
-        "12718": 0,
+        "12718": 9.6,
         "12787": 0,
         "13670": 0,
         "CLE": 0
@@ -713,7 +713,7 @@
           "team": "TEN",
           "injury": "Out",
           "status": "Active",
-          "depth": 1,
+          "depth": 9,
           "rank": 61
         },
         {
@@ -853,9 +853,9 @@
           "name": "Michael Mayer",
           "pos": "TE",
           "team": "LV",
-          "injury": "Questionable",
+          "injury": "Out",
           "status": "Active",
-          "depth": 2,
+          "depth": 4,
           "rank": 418
         }
       ],
@@ -1105,7 +1105,7 @@
           "team": "TEN",
           "injury": null,
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 185
         },
         {
@@ -1211,14 +1211,14 @@
           "rank": 37
         },
         {
-          "id": "2216",
-          "name": "Mike Evans",
+          "id": "12535",
+          "name": "Isaac TeSlaa",
           "pos": "WR",
-          "team": "SF",
-          "injury": "Out",
+          "team": "DET",
+          "injury": null,
           "status": "Active",
-          "depth": 1,
-          "rank": 60
+          "depth": 3,
+          "rank": 184
         },
         {
           "id": "5995",
@@ -1232,6 +1232,16 @@
         }
       ],
       "reserve": [
+        {
+          "id": "2216",
+          "name": "Mike Evans",
+          "pos": "WR",
+          "team": "SF",
+          "injury": "Out",
+          "status": "Active",
+          "depth": 6,
+          "rank": 60
+        },
         {
           "id": "4866",
           "name": "Saquon Barkley",
@@ -1568,7 +1578,7 @@
           "team": "SF",
           "injury": "Out",
           "status": "Active",
-          "depth": 2,
+          "depth": 9,
           "rank": 130
         },
         {
@@ -1757,7 +1767,7 @@
           "name": "Quinn Ewers",
           "pos": "QB",
           "team": "JAX",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": 3,
           "rank": 532
@@ -1769,7 +1779,7 @@
           "team": "ATL",
           "injury": "Out",
           "status": "Active",
-          "depth": 1,
+          "depth": 5,
           "rank": 19
         },
         {
@@ -1960,7 +1970,7 @@
           "team": "ATL",
           "injury": null,
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 80
         },
         {
@@ -1980,7 +1990,7 @@
           "team": "ATL",
           "injury": "Out",
           "status": "Active",
-          "depth": 1,
+          "depth": 5,
           "rank": 1
         },
         {
@@ -2351,7 +2361,7 @@
           "team": "SF",
           "injury": null,
           "status": "Active",
-          "depth": 3,
+          "depth": 1,
           "rank": 180
         },
         {
@@ -2702,7 +2712,7 @@
           "team": "TB",
           "injury": "Out",
           "status": "Active",
-          "depth": 3,
+          "depth": 5,
           "rank": 32
         },
         {
@@ -2754,7 +2764,7 @@
           "team": "TB",
           "injury": "IR",
           "status": "Inactive",
-          "depth": 5,
+          "depth": 4,
           "rank": 86
         }
       ],
@@ -2945,7 +2955,7 @@
           "team": "LAR",
           "injury": "IR",
           "status": "Inactive",
-          "depth": 6,
+          "depth": 5,
           "rank": 46
         }
       ],
@@ -2955,6 +2965,33 @@
     }
   ],
   "recent_transactions": [
+    {
+      "transaction_id": "1442363888455680000",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798248858134,
+      "adds": [
+        {
+          "player": {
+            "id": "12535",
+            "name": "Isaac TeSlaa",
+            "pos": "WR",
+            "team": "DET",
+            "injury": null,
+            "status": "Active",
+            "depth": 3,
+            "rank": 184
+          },
+          "roster_id": 3,
+          "team": "D’s Nuts"
+        }
+      ],
+      "drops": [],
+      "roster_ids": [
+        3
+      ],
+      "waiver_bid": null
+    },
     {
       "transaction_id": "1442282665788047360",
       "type": "free_agent",
@@ -3277,7 +3314,7 @@
         "name": "Ty Simpson",
         "pos": "QB",
         "team": "LAR",
-        "injury": null,
+        "injury": "Out",
         "status": "Active",
         "depth": 3,
         "rank": 242
@@ -3451,7 +3488,7 @@
         "team": "SEA",
         "injury": null,
         "status": "Active",
-        "depth": null,
+        "depth": 2,
         "rank": 164
       },
       {
@@ -3663,7 +3700,7 @@
         "team": "LAC",
         "injury": "Out",
         "status": "Active",
-        "depth": 3,
+        "depth": 7,
         "rank": 179
       },
       {
@@ -3673,7 +3710,7 @@
         "team": "TEN",
         "injury": null,
         "status": "Active",
-        "depth": 4,
+        "depth": 3,
         "rank": 180
       },
       {
@@ -3697,23 +3734,13 @@
         "rank": 184
       },
       {
-        "id": "12535",
-        "name": "Isaac TeSlaa",
-        "pos": "WR",
-        "team": "DET",
-        "injury": null,
-        "status": "Active",
-        "depth": 3,
-        "rank": 184
-      },
-      {
         "id": "13320",
         "name": "Zachariah Branch",
         "pos": "WR",
         "team": "ATL",
         "injury": null,
         "status": "Active",
-        "depth": 3,
+        "depth": 2,
         "rank": 185
       },
       {
@@ -3745,6 +3772,16 @@
         "status": "Active",
         "depth": 3,
         "rank": 194
+      },
+      {
+        "id": "12547",
+        "name": "Kyle Williams",
+        "pos": "WR",
+        "team": "NE",
+        "injury": null,
+        "status": "Active",
+        "depth": 4,
+        "rank": 195
       }
     ],
     "TE": [
@@ -4036,26 +4073,26 @@
   },
   "trending_unrostered_adds": [
     {
-      "id": "12535",
-      "name": "Isaac TeSlaa",
-      "pos": "WR",
-      "team": "DET",
-      "injury": null,
-      "status": "Active",
-      "depth": 3,
-      "rank": 184,
-      "adds": 130248
-    },
-    {
       "id": "4018",
       "name": "Joe Mixon",
       "pos": "RB",
       "team": "SEA",
       "injury": null,
       "status": "Active",
-      "depth": null,
+      "depth": 2,
       "rank": 164,
-      "adds": 96311
+      "adds": 103358
+    },
+    {
+      "id": "8119",
+      "name": "Jahan Dotson",
+      "pos": "WR",
+      "team": "ATL",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 508,
+      "adds": 74310
     },
     {
       "id": "DET",
@@ -4066,7 +4103,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 86112
+      "adds": 72999
     },
     {
       "id": "12520",
@@ -4075,20 +4112,9 @@
       "team": "TEN",
       "injury": null,
       "status": "Active",
-      "depth": 3,
-      "rank": 633,
-      "adds": 56676
-    },
-    {
-      "id": "8119",
-      "name": "Jahan Dotson",
-      "pos": "WR",
-      "team": "ATL",
-      "injury": null,
-      "status": "Active",
       "depth": 2,
-      "rank": 508,
-      "adds": 52095
+      "rank": 633,
+      "adds": 64352
     },
     {
       "id": "7694",
@@ -4099,7 +4125,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 597,
-      "adds": 51808
+      "adds": 45896
     },
     {
       "id": "12482",
@@ -4110,18 +4136,7 @@
       "status": "Active",
       "depth": 3,
       "rank": 679,
-      "adds": 35315
-    },
-    {
-      "id": "2747",
-      "name": "Jason Myers",
-      "pos": "K",
-      "team": "SEA",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 124,
-      "adds": 30680
+      "adds": 40831
     },
     {
       "id": "10213",
@@ -4132,7 +4147,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 184,
-      "adds": 29160
+      "adds": 29520
+    },
+    {
+      "id": "2747",
+      "name": "Jason Myers",
+      "pos": "K",
+      "team": "SEA",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 124,
+      "adds": 25340
     },
     {
       "id": "NE",
@@ -4143,29 +4169,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 27398
-    },
-    {
-      "id": "11533",
-      "name": "Brandon Aubrey",
-      "pos": "K",
-      "team": "DAL",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 91,
-      "adds": 24934
-    },
-    {
-      "id": "12511",
-      "name": "Will Howard",
-      "pos": "QB",
-      "team": "PIT",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 497,
-      "adds": 22375
+      "adds": 23289
     },
     {
       "id": "11579",
@@ -4176,18 +4180,40 @@
       "status": "Active",
       "depth": 2,
       "rank": 190,
-      "adds": 22194
+      "adds": 21804
     },
     {
-      "id": "13424",
-      "name": "Seth McGowan",
+      "id": "11533",
+      "name": "Brandon Aubrey",
+      "pos": "K",
+      "team": "DAL",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 91,
+      "adds": 20986
+    },
+    {
+      "id": "7608",
+      "name": "Khalil Herbert",
       "pos": "RB",
-      "team": "IND",
+      "team": "ATL",
       "injury": null,
       "status": "Active",
       "depth": 2,
-      "rank": 375,
-      "adds": 17016
+      "rank": 684,
+      "adds": 19197
+    },
+    {
+      "id": "12511",
+      "name": "Will Howard",
+      "pos": "QB",
+      "team": "PIT",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 497,
+      "adds": 18775
     },
     {
       "id": "11655",
@@ -4198,7 +4224,29 @@
       "status": "Active",
       "depth": 2,
       "rank": 110,
-      "adds": 16922
+      "adds": 16576
+    },
+    {
+      "id": "13424",
+      "name": "Seth McGowan",
+      "pos": "RB",
+      "team": "IND",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 375,
+      "adds": 16128
+    },
+    {
+      "id": "13320",
+      "name": "Zachariah Branch",
+      "pos": "WR",
+      "team": "ATL",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 185,
+      "adds": 15712
     },
     {
       "id": "NYJ",
@@ -4209,7 +4257,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 16654
+      "adds": 14172
     },
     {
       "id": "LAC",
@@ -4220,7 +4268,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 16572
+      "adds": 14002
     },
     {
       "id": "5119",
@@ -4231,29 +4279,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 582,
-      "adds": 15705
+      "adds": 12920
     },
     {
-      "id": "7608",
-      "name": "Khalil Herbert",
-      "pos": "RB",
-      "team": "ATL",
-      "injury": null,
-      "status": "Active",
-      "depth": 3,
-      "rank": 684,
-      "adds": 14076
-    },
-    {
-      "id": "13320",
-      "name": "Zachariah Branch",
+      "id": "4981",
+      "name": "Calvin Ridley",
       "pos": "WR",
-      "team": "ATL",
+      "team": "TEN",
       "injury": null,
       "status": "Active",
       "depth": 3,
-      "rank": 185,
-      "adds": 12768
+      "rank": 180,
+      "adds": 12364
     }
   ]
 }
