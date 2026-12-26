@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-26T10:26:14.085Z",
+  "generated_at": "2026-12-26T16:33:02.793Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -1249,7 +1249,7 @@
           "team": "PHI",
           "injury": "IR",
           "status": "Inactive",
-          "depth": 4,
+          "depth": 3,
           "rank": 10
         }
       ],
@@ -2393,7 +2393,7 @@
           "team": "HOU",
           "injury": "IR",
           "status": "Inactive",
-          "depth": 4,
+          "depth": 3,
           "rank": 42
         }
       ],
@@ -3488,7 +3488,7 @@
         "team": "SEA",
         "injury": null,
         "status": "Active",
-        "depth": 2,
+        "depth": null,
         "rank": 164
       },
       {
@@ -4073,17 +4073,6 @@
   },
   "trending_unrostered_adds": [
     {
-      "id": "4018",
-      "name": "Joe Mixon",
-      "pos": "RB",
-      "team": "SEA",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 164,
-      "adds": 103453
-    },
-    {
       "id": "8119",
       "name": "Jahan Dotson",
       "pos": "WR",
@@ -4092,7 +4081,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 508,
-      "adds": 86703
+      "adds": 91986
     },
     {
       "id": "12520",
@@ -4103,7 +4092,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 633,
-      "adds": 67252
+      "adds": 69024
+    },
+    {
+      "id": "4018",
+      "name": "Joe Mixon",
+      "pos": "RB",
+      "team": "SEA",
+      "injury": null,
+      "status": "Active",
+      "depth": null,
+      "rank": 164,
+      "adds": 62287
     },
     {
       "id": "DET",
@@ -4114,7 +4114,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 61965
+      "adds": 53370
     },
     {
       "id": "12482",
@@ -4125,7 +4125,7 @@
       "status": "Active",
       "depth": 3,
       "rank": 679,
-      "adds": 46508
+      "adds": 50589
     },
     {
       "id": "7694",
@@ -4136,7 +4136,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 597,
-      "adds": 41092
+      "adds": 36532
     },
     {
       "id": "10213",
@@ -4147,7 +4147,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 184,
-      "adds": 28866
+      "adds": 27924
     },
     {
       "id": "7608",
@@ -4158,40 +4158,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 684,
-      "adds": 23760
-    },
-    {
-      "id": "11579",
-      "name": "Audric Estime",
-      "pos": "RB",
-      "team": "NO",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 190,
-      "adds": 21258
-    },
-    {
-      "id": "2747",
-      "name": "Jason Myers",
-      "pos": "K",
-      "team": "SEA",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 124,
-      "adds": 20440
-    },
-    {
-      "id": "NE",
-      "name": "New England Patriots",
-      "pos": "DEF",
-      "team": "NE",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 20335
+      "adds": 26145
     },
     {
       "id": "13320",
@@ -4202,7 +4169,29 @@
       "status": "Active",
       "depth": 2,
       "rank": 185,
-      "adds": 18784
+      "adds": 22536
+    },
+    {
+      "id": "11579",
+      "name": "Audric Estime",
+      "pos": "RB",
+      "team": "NO",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 190,
+      "adds": 20481
+    },
+    {
+      "id": "NE",
+      "name": "New England Patriots",
+      "pos": "DEF",
+      "team": "NE",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 17864
     },
     {
       "id": "11533",
@@ -4213,40 +4202,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 91,
-      "adds": 18508
+      "adds": 16702
     },
     {
-      "id": "12511",
-      "name": "Will Howard",
-      "pos": "QB",
-      "team": "PIT",
+      "id": "2747",
+      "name": "Jason Myers",
+      "pos": "K",
+      "team": "SEA",
       "injury": null,
       "status": "Active",
       "depth": 1,
-      "rank": 497,
-      "adds": 16580
-    },
-    {
-      "id": "11655",
-      "name": "Tyrone Tracy Jr.",
-      "pos": "RB",
-      "team": "NYG",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 110,
-      "adds": 16372
-    },
-    {
-      "id": "13424",
-      "name": "Seth McGowan",
-      "pos": "RB",
-      "team": "IND",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 375,
-      "adds": 15896
+      "rank": 124,
+      "adds": 16605
     },
     {
       "id": "4981",
@@ -4257,7 +4224,51 @@
       "status": "Active",
       "depth": 3,
       "rank": 180,
-      "adds": 14432
+      "adds": 16412
+    },
+    {
+      "id": "13424",
+      "name": "Seth McGowan",
+      "pos": "RB",
+      "team": "IND",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 375,
+      "adds": 16112
+    },
+    {
+      "id": "11655",
+      "name": "Tyrone Tracy Jr.",
+      "pos": "RB",
+      "team": "NYG",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 110,
+      "adds": 15964
+    },
+    {
+      "id": "12511",
+      "name": "Will Howard",
+      "pos": "QB",
+      "team": "PIT",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 497,
+      "adds": 14935
+    },
+    {
+      "id": "12491",
+      "name": "Corey Kiner",
+      "pos": "RB",
+      "team": "NE",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 487,
+      "adds": 11112
     },
     {
       "id": "NYJ",
@@ -4268,18 +4279,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 12168
-    },
-    {
-      "id": "LAC",
-      "name": "Los Angeles Chargers",
-      "pos": "DEF",
-      "team": "LAC",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 11795
+      "adds": 10372
     },
     {
       "id": "5119",
@@ -4290,7 +4290,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 582,
-      "adds": 11240
+      "adds": 10355
     }
   ]
 }
