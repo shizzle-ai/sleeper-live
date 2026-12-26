@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-26T20:19:37.391Z",
+  "generated_at": "2026-12-26T23:45:39.329Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -243,7 +243,7 @@
         "name": "Brandon Aiyuk",
         "pos": "WR",
         "team": "WAS",
-        "injury": "Questionable",
+        "injury": "Out",
         "status": "Active",
         "depth": null,
         "rank": 177
@@ -273,7 +273,7 @@
       "team": "PimpShizzle",
       "is_me": true,
       "matchup_id": 3,
-      "points": 26.9,
+      "points": 38.98,
       "starters": [
         {
           "id": "6770",
@@ -377,7 +377,7 @@
         }
       ],
       "starters_points": [
-        0,
+        12.08,
         10.6,
         0,
         0,
@@ -394,7 +394,7 @@
         "4046": 0,
         "4199": 0,
         "4217": 0,
-        "6770": 0,
+        "6770": 12.08,
         "6803": 0,
         "7567": 0,
         "8150": 10.6,
@@ -713,7 +713,7 @@
           "team": "TEN",
           "injury": "Out",
           "status": "Active",
-          "depth": 9,
+          "depth": 7,
           "rank": 61
         },
         {
@@ -867,7 +867,7 @@
           "team": "SF",
           "injury": "IR",
           "status": "Inactive",
-          "depth": 11,
+          "depth": 10,
           "rank": 112
         }
       ],
@@ -1578,7 +1578,7 @@
           "team": "SF",
           "injury": "Out",
           "status": "Active",
-          "depth": 9,
+          "depth": 8,
           "rank": 130
         },
         {
@@ -2233,6 +2233,16 @@
           "rank": 38
         },
         {
+          "id": "1479",
+          "name": "Keenan Allen",
+          "pos": "WR",
+          "team": "SF",
+          "injury": null,
+          "status": "Active",
+          "depth": 1,
+          "rank": 180
+        },
+        {
           "id": "3294",
           "name": "Dak Prescott",
           "pos": "QB",
@@ -2253,24 +2263,14 @@
           "rank": 128
         },
         {
-          "id": "5846",
-          "name": "DK Metcalf",
-          "pos": "WR",
-          "team": "PIT",
-          "injury": "Questionable",
-          "status": "Active",
-          "depth": 1,
-          "rank": 73
-        },
-        {
-          "id": "7021",
-          "name": "Rico Dowdle",
+          "id": "4147",
+          "name": "Samaje Perine",
           "pos": "RB",
-          "team": "PIT",
+          "team": "CIN",
           "injury": null,
           "status": "Active",
           "depth": 2,
-          "rank": 65
+          "rank": 456
         },
         {
           "id": "8132",
@@ -2355,24 +2355,24 @@
           "rank": 113
         },
         {
-          "id": "1479",
-          "name": "Keenan Allen",
+          "id": "5846",
+          "name": "DK Metcalf",
           "pos": "WR",
-          "team": "SF",
-          "injury": null,
+          "team": "PIT",
+          "injury": "Questionable",
           "status": "Active",
           "depth": 1,
-          "rank": 180
+          "rank": 73
         },
         {
-          "id": "4147",
-          "name": "Samaje Perine",
+          "id": "7021",
+          "name": "Rico Dowdle",
           "pos": "RB",
-          "team": "CIN",
+          "team": "PIT",
           "injury": null,
           "status": "Active",
           "depth": 2,
-          "rank": 456
+          "rank": 65
         }
       ],
       "reserve": [
@@ -2750,7 +2750,7 @@
           "name": "Brandon Aiyuk",
           "pos": "WR",
           "team": "WAS",
-          "injury": "Questionable",
+          "injury": "Out",
           "status": "Active",
           "depth": null,
           "rank": 177
@@ -2851,7 +2851,7 @@
           "team": "PIT",
           "injury": "Out",
           "status": "Active",
-          "depth": 1,
+          "depth": 3,
           "rank": 230
         },
         {
@@ -3810,7 +3810,7 @@
         "name": "Darnell Mooney",
         "pos": "WR",
         "team": "NYG",
-        "injury": "Questionable",
+        "injury": "Out",
         "status": "Active",
         "depth": 3,
         "rank": 194
@@ -4123,7 +4123,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 508,
-      "adds": 100047
+      "adds": 61380
     },
     {
       "id": "12520",
@@ -4134,18 +4134,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 633,
-      "adds": 74578
-    },
-    {
-      "id": "12482",
-      "name": "Savion Williams",
-      "pos": "WR",
-      "team": "GB",
-      "injury": null,
-      "status": "Active",
-      "depth": 3,
-      "rank": 679,
-      "adds": 55363
+      "adds": 48880
     },
     {
       "id": "7694",
@@ -4156,7 +4145,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 597,
-      "adds": 40236
+      "adds": 35588
+    },
+    {
+      "id": "12482",
+      "name": "Savion Williams",
+      "pos": "WR",
+      "team": "GB",
+      "injury": null,
+      "status": "Active",
+      "depth": 3,
+      "rank": 679,
+      "adds": 30100
     },
     {
       "id": "DET",
@@ -4167,18 +4167,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 40158
-    },
-    {
-      "id": "4018",
-      "name": "Joe Mixon",
-      "pos": "RB",
-      "team": "SEA",
-      "injury": null,
-      "status": "Active",
-      "depth": null,
-      "rank": 164,
-      "adds": 34756
+      "adds": 28548
     },
     {
       "id": "7608",
@@ -4189,7 +4178,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 684,
-      "adds": 32202
+      "adds": 27243
     },
     {
       "id": "13320",
@@ -4200,18 +4189,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 185,
-      "adds": 27280
-    },
-    {
-      "id": "10213",
-      "name": "Tre Tucker",
-      "pos": "WR",
-      "team": "LV",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 184,
-      "adds": 27168
+      "adds": 22120
     },
     {
       "id": "11579",
@@ -4222,7 +4200,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 190,
-      "adds": 22578
+      "adds": 18993
     },
     {
       "id": "4981",
@@ -4233,7 +4211,7 @@
       "status": "Active",
       "depth": 3,
       "rank": 180,
-      "adds": 20208
+      "adds": 17728
     },
     {
       "id": "13424",
@@ -4244,7 +4222,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 375,
-      "adds": 19144
+      "adds": 17192
     },
     {
       "id": "11655",
@@ -4255,29 +4233,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 110,
-      "adds": 18114
-    },
-    {
-      "id": "NE",
-      "name": "New England Patriots",
-      "pos": "DEF",
-      "team": "NE",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 13825
-    },
-    {
-      "id": "12511",
-      "name": "Will Howard",
-      "pos": "QB",
-      "team": "PIT",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 497,
-      "adds": 13740
+      "adds": 16338
     },
     {
       "id": "3286",
@@ -4288,7 +4244,40 @@
       "status": "Active",
       "depth": 3,
       "rank": 679,
-      "adds": 13644
+      "adds": 14856
+    },
+    {
+      "id": "10213",
+      "name": "Tre Tucker",
+      "pos": "WR",
+      "team": "LV",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 184,
+      "adds": 14196
+    },
+    {
+      "id": "9479",
+      "name": "Darnell Washington",
+      "pos": "TE",
+      "team": "PIT",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 471,
+      "adds": 12765
+    },
+    {
+      "id": "12511",
+      "name": "Will Howard",
+      "pos": "QB",
+      "team": "PIT",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 497,
+      "adds": 11125
     },
     {
       "id": "12491",
@@ -4299,18 +4288,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 487,
-      "adds": 11838
+      "adds": 10932
     },
     {
-      "id": "2747",
-      "name": "Jason Myers",
-      "pos": "K",
-      "team": "SEA",
+      "id": "NE",
+      "name": "New England Patriots",
+      "pos": "DEF",
+      "team": "NE",
       "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 124,
-      "adds": 11695
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 9870
     },
     {
       "id": "12634",
@@ -4321,7 +4310,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 999,
-      "adds": 10276
+      "adds": 9476
+    },
+    {
+      "id": "4018",
+      "name": "Joe Mixon",
+      "pos": "RB",
+      "team": "SEA",
+      "injury": null,
+      "status": "Active",
+      "depth": null,
+      "rank": 164,
+      "adds": 8999
     },
     {
       "id": "13285",
@@ -4332,7 +4332,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 201,
-      "adds": 10145
+      "adds": 8895
     }
   ]
 }
