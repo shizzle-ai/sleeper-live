@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-26T16:33:02.793Z",
+  "generated_at": "2026-12-26T20:19:37.391Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -771,7 +771,7 @@
           "name": "Chase Brown",
           "pos": "RB",
           "team": "CIN",
-          "injury": "Questionable",
+          "injury": "Out",
           "status": "Active",
           "depth": 1,
           "rank": 14
@@ -932,7 +932,7 @@
           "name": "Chris Boswell",
           "pos": "K",
           "team": "PIT",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": 1,
           "rank": 151
@@ -2033,6 +2033,16 @@
       },
       "starters": [
         {
+          "id": "11533",
+          "name": "Brandon Aubrey",
+          "pos": "K",
+          "team": "DAL",
+          "injury": null,
+          "status": "Active",
+          "depth": 1,
+          "rank": 91
+        },
+        {
           "id": "12501",
           "name": "Matthew Golden",
           "pos": "WR",
@@ -2061,16 +2071,6 @@
           "status": "Active",
           "depth": 1,
           "rank": 12
-        },
-        {
-          "id": "1264",
-          "name": "Justin Tucker",
-          "pos": "K",
-          "team": "KC",
-          "injury": null,
-          "status": "Active",
-          "depth": 1,
-          "rank": 660
         },
         {
           "id": "13345",
@@ -2849,7 +2849,7 @@
           "name": "Pat Freiermuth",
           "pos": "TE",
           "team": "PIT",
-          "injury": "Questionable",
+          "injury": "Out",
           "status": "Active",
           "depth": 1,
           "rank": 230
@@ -2965,6 +2965,48 @@
     }
   ],
   "recent_transactions": [
+    {
+      "transaction_id": "1442626920003956736",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798311569742,
+      "adds": [
+        {
+          "player": {
+            "id": "11533",
+            "name": "Brandon Aubrey",
+            "pos": "K",
+            "team": "DAL",
+            "injury": null,
+            "status": "Active",
+            "depth": 1,
+            "rank": 91
+          },
+          "roster_id": 8,
+          "team": "Kingz of Paulys"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "id": "1264",
+            "name": "Justin Tucker",
+            "pos": "K",
+            "team": "KC",
+            "injury": null,
+            "status": "Active",
+            "depth": 1,
+            "rank": 660
+          },
+          "roster_id": 8,
+          "team": "Kingz of Paulys"
+        }
+      ],
+      "roster_ids": [
+        8
+      ],
+      "waiver_bid": null
+    },
     {
       "transaction_id": "1442363888455680000",
       "type": "free_agent",
@@ -3908,16 +3950,6 @@
     ],
     "K": [
       {
-        "id": "11533",
-        "name": "Brandon Aubrey",
-        "pos": "K",
-        "team": "DAL",
-        "injury": null,
-        "status": "Active",
-        "depth": 1,
-        "rank": 91
-      },
-      {
         "id": "8259",
         "name": "Cameron Dicker",
         "pos": "K",
@@ -3986,6 +4018,16 @@
         "status": "Active",
         "depth": 1,
         "rank": 177
+      },
+      {
+        "id": "13545",
+        "name": "Trey Smack",
+        "pos": "K",
+        "team": "GB",
+        "injury": null,
+        "status": "Active",
+        "depth": 1,
+        "rank": 194
       }
     ],
     "DEF": [
@@ -4081,7 +4123,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 508,
-      "adds": 91986
+      "adds": 100047
     },
     {
       "id": "12520",
@@ -4092,29 +4134,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 633,
-      "adds": 69024
-    },
-    {
-      "id": "4018",
-      "name": "Joe Mixon",
-      "pos": "RB",
-      "team": "SEA",
-      "injury": null,
-      "status": "Active",
-      "depth": null,
-      "rank": 164,
-      "adds": 62287
-    },
-    {
-      "id": "DET",
-      "name": "Detroit Lions",
-      "pos": "DEF",
-      "team": "DET",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 53370
+      "adds": 74578
     },
     {
       "id": "12482",
@@ -4125,7 +4145,7 @@
       "status": "Active",
       "depth": 3,
       "rank": 679,
-      "adds": 50589
+      "adds": 55363
     },
     {
       "id": "7694",
@@ -4136,18 +4156,29 @@
       "status": "Active",
       "depth": 1,
       "rank": 597,
-      "adds": 36532
+      "adds": 40236
     },
     {
-      "id": "10213",
-      "name": "Tre Tucker",
-      "pos": "WR",
-      "team": "LV",
+      "id": "DET",
+      "name": "Detroit Lions",
+      "pos": "DEF",
+      "team": "DET",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 40158
+    },
+    {
+      "id": "4018",
+      "name": "Joe Mixon",
+      "pos": "RB",
+      "team": "SEA",
       "injury": null,
       "status": "Active",
-      "depth": 1,
-      "rank": 184,
-      "adds": 27924
+      "depth": null,
+      "rank": 164,
+      "adds": 34756
     },
     {
       "id": "7608",
@@ -4158,7 +4189,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 684,
-      "adds": 26145
+      "adds": 32202
     },
     {
       "id": "13320",
@@ -4169,7 +4200,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 185,
-      "adds": 22536
+      "adds": 27280
+    },
+    {
+      "id": "10213",
+      "name": "Tre Tucker",
+      "pos": "WR",
+      "team": "LV",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 184,
+      "adds": 27168
     },
     {
       "id": "11579",
@@ -4180,40 +4222,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 190,
-      "adds": 20481
-    },
-    {
-      "id": "NE",
-      "name": "New England Patriots",
-      "pos": "DEF",
-      "team": "NE",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 17864
-    },
-    {
-      "id": "11533",
-      "name": "Brandon Aubrey",
-      "pos": "K",
-      "team": "DAL",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 91,
-      "adds": 16702
-    },
-    {
-      "id": "2747",
-      "name": "Jason Myers",
-      "pos": "K",
-      "team": "SEA",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 124,
-      "adds": 16605
+      "adds": 22578
     },
     {
       "id": "4981",
@@ -4224,7 +4233,7 @@
       "status": "Active",
       "depth": 3,
       "rank": 180,
-      "adds": 16412
+      "adds": 20208
     },
     {
       "id": "13424",
@@ -4235,7 +4244,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 375,
-      "adds": 16112
+      "adds": 19144
     },
     {
       "id": "11655",
@@ -4246,7 +4255,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 110,
-      "adds": 15964
+      "adds": 18114
+    },
+    {
+      "id": "NE",
+      "name": "New England Patriots",
+      "pos": "DEF",
+      "team": "NE",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 13825
     },
     {
       "id": "12511",
@@ -4257,7 +4277,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 497,
-      "adds": 14935
+      "adds": 13740
+    },
+    {
+      "id": "3286",
+      "name": "Demarcus Robinson",
+      "pos": "WR",
+      "team": "SF",
+      "injury": null,
+      "status": "Active",
+      "depth": 3,
+      "rank": 679,
+      "adds": 13644
     },
     {
       "id": "12491",
@@ -4268,29 +4299,40 @@
       "status": "Active",
       "depth": 2,
       "rank": 487,
-      "adds": 11112
+      "adds": 11838
     },
     {
-      "id": "NYJ",
-      "name": "New York Jets",
-      "pos": "DEF",
-      "team": "NYJ",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 10372
-    },
-    {
-      "id": "5119",
-      "name": "Jason Sanders",
+      "id": "2747",
+      "name": "Jason Myers",
       "pos": "K",
-      "team": "NYJ",
+      "team": "SEA",
       "injury": null,
       "status": "Active",
       "depth": 1,
-      "rank": 582,
-      "adds": 10355
+      "rank": 124,
+      "adds": 11695
+    },
+    {
+      "id": "12634",
+      "name": "Jordan Watkins",
+      "pos": "WR",
+      "team": "SF",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 999,
+      "adds": 10276
+    },
+    {
+      "id": "13285",
+      "name": "Malachi Fields",
+      "pos": "WR",
+      "team": "NYG",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 201,
+      "adds": 10145
     }
   ]
 }
