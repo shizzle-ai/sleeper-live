@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-27T09:31:40.968Z",
+  "generated_at": "2026-12-27T16:30:54.646Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -3642,7 +3642,7 @@
         "team": "TB",
         "injury": null,
         "status": "Active",
-        "depth": 5,
+        "depth": 4,
         "rank": 88
       },
       {
@@ -3712,7 +3712,7 @@
         "team": "TB",
         "injury": null,
         "status": "Active",
-        "depth": 4,
+        "depth": 5,
         "rank": 165
       },
       {
@@ -3752,7 +3752,7 @@
         "team": "TEN",
         "injury": null,
         "status": "Active",
-        "depth": 3,
+        "depth": 2,
         "rank": 180
       },
       {
@@ -4121,20 +4121,9 @@
       "team": "TEN",
       "injury": null,
       "status": "Active",
-      "depth": 2,
+      "depth": 3,
       "rank": 633,
-      "adds": 37268
-    },
-    {
-      "id": "8119",
-      "name": "Jahan Dotson",
-      "pos": "WR",
-      "team": "ATL",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 508,
-      "adds": 32553
+      "adds": 38326
     },
     {
       "id": "7694",
@@ -4145,7 +4134,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 597,
-      "adds": 31640
+      "adds": 31948
+    },
+    {
+      "id": "8119",
+      "name": "Jahan Dotson",
+      "pos": "WR",
+      "team": "ATL",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 508,
+      "adds": 30540
     },
     {
       "id": "DET",
@@ -4156,40 +4156,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 24840
-    },
-    {
-      "id": "12482",
-      "name": "Savion Williams",
-      "pos": "WR",
-      "team": "GB",
-      "injury": null,
-      "status": "Active",
-      "depth": 3,
-      "rank": 679,
-      "adds": 24220
-    },
-    {
-      "id": "13320",
-      "name": "Zachariah Branch",
-      "pos": "WR",
-      "team": "ATL",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 185,
-      "adds": 21456
-    },
-    {
-      "id": "7608",
-      "name": "Khalil Herbert",
-      "pos": "RB",
-      "team": "ATL",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 684,
-      "adds": 21420
+      "adds": 26703
     },
     {
       "id": "9479",
@@ -4200,7 +4167,40 @@
       "status": "Active",
       "depth": 1,
       "rank": 471,
-      "adds": 20575
+      "adds": 23745
+    },
+    {
+      "id": "12482",
+      "name": "Savion Williams",
+      "pos": "WR",
+      "team": "GB",
+      "injury": null,
+      "status": "Active",
+      "depth": 3,
+      "rank": 679,
+      "adds": 22169
+    },
+    {
+      "id": "7608",
+      "name": "Khalil Herbert",
+      "pos": "RB",
+      "team": "ATL",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 684,
+      "adds": 21033
+    },
+    {
+      "id": "13320",
+      "name": "Zachariah Branch",
+      "pos": "WR",
+      "team": "ATL",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 185,
+      "adds": 20304
     },
     {
       "id": "4981",
@@ -4209,20 +4209,9 @@
       "team": "TEN",
       "injury": null,
       "status": "Active",
-      "depth": 3,
+      "depth": 2,
       "rank": 180,
-      "adds": 17036
-    },
-    {
-      "id": "3286",
-      "name": "Demarcus Robinson",
-      "pos": "WR",
-      "team": "SF",
-      "injury": null,
-      "status": "Active",
-      "depth": 3,
-      "rank": 679,
-      "adds": 16566
+      "adds": 17112
     },
     {
       "id": "11579",
@@ -4233,7 +4222,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 190,
-      "adds": 16023
+      "adds": 16239
     },
     {
       "id": "11655",
@@ -4244,18 +4233,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 110,
-      "adds": 15034
+      "adds": 16238
     },
     {
-      "id": "13424",
-      "name": "Seth McGowan",
-      "pos": "RB",
-      "team": "IND",
+      "id": "3286",
+      "name": "Demarcus Robinson",
+      "pos": "WR",
+      "team": "SF",
       "injury": null,
       "status": "Active",
-      "depth": 2,
-      "rank": 375,
-      "adds": 12256
+      "depth": 3,
+      "rank": 679,
+      "adds": 15900
     },
     {
       "id": "13285",
@@ -4266,40 +4255,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 201,
-      "adds": 10530
-    },
-    {
-      "id": "12634",
-      "name": "Jordan Watkins",
-      "pos": "WR",
-      "team": "SF",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 999,
-      "adds": 10372
-    },
-    {
-      "id": "10213",
-      "name": "Tre Tucker",
-      "pos": "WR",
-      "team": "LV",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 184,
-      "adds": 10020
-    },
-    {
-      "id": "12491",
-      "name": "Corey Kiner",
-      "pos": "RB",
-      "team": "NE",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 487,
-      "adds": 9924
+      "adds": 13435
     },
     {
       "id": "12511",
@@ -4310,7 +4266,51 @@
       "status": "Active",
       "depth": 1,
       "rank": 497,
-      "adds": 9750
+      "adds": 10840
+    },
+    {
+      "id": "12634",
+      "name": "Jordan Watkins",
+      "pos": "WR",
+      "team": "SF",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 999,
+      "adds": 10668
+    },
+    {
+      "id": "12491",
+      "name": "Corey Kiner",
+      "pos": "RB",
+      "team": "NE",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 487,
+      "adds": 10656
+    },
+    {
+      "id": "13424",
+      "name": "Seth McGowan",
+      "pos": "RB",
+      "team": "IND",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 375,
+      "adds": 10432
+    },
+    {
+      "id": "10213",
+      "name": "Tre Tucker",
+      "pos": "WR",
+      "team": "LV",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 184,
+      "adds": 10230
     },
     {
       "id": "13421",
@@ -4321,18 +4321,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 363,
-      "adds": 8400
+      "adds": 8596
     },
     {
-      "id": "NE",
-      "name": "New England Patriots",
-      "pos": "DEF",
-      "team": "NE",
+      "id": "8250",
+      "name": "Tay Martin",
+      "pos": "WR",
+      "team": "DET",
       "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 7525
+      "status": "Active",
+      "depth": 4,
+      "rank": 534,
+      "adds": 7976
     }
   ]
 }
