@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-27T02:53:09.141Z",
+  "generated_at": "2026-12-27T09:31:40.968Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -273,7 +273,7 @@
       "team": "PimpShizzle",
       "is_me": true,
       "matchup_id": 3,
-      "points": 81.52,
+      "points": 96.42,
       "starters": [
         {
           "id": "6770",
@@ -379,20 +379,20 @@
       "starters_points": [
         21.48,
         10.6,
-        16.2,
+        21.2,
         0,
         13.3,
         0,
-        8,
-        8.94,
+        12.5,
+        14.34,
         3,
         0
       ],
       "players_points": {
-        "1166": 8.94,
+        "1166": 14.34,
         "2020": 3,
         "4046": 0,
-        "4199": 8,
+        "4199": 12.5,
         "4217": 0,
         "6770": 21.48,
         "6803": 0,
@@ -401,7 +401,7 @@
         "10236": 18.1,
         "11584": 0,
         "12514": 0,
-        "12533": 16.2,
+        "12533": 21.2,
         "12718": 13.3,
         "12787": 0,
         "13670": 0,
@@ -4115,17 +4115,6 @@
   },
   "trending_unrostered_adds": [
     {
-      "id": "8119",
-      "name": "Jahan Dotson",
-      "pos": "WR",
-      "team": "ATL",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 508,
-      "adds": 45303
-    },
-    {
       "id": "12520",
       "name": "Xavier Restrepo",
       "pos": "WR",
@@ -4134,7 +4123,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 633,
-      "adds": 41112
+      "adds": 37268
+    },
+    {
+      "id": "8119",
+      "name": "Jahan Dotson",
+      "pos": "WR",
+      "team": "ATL",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 508,
+      "adds": 32553
     },
     {
       "id": "7694",
@@ -4145,18 +4145,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 597,
-      "adds": 33244
-    },
-    {
-      "id": "12482",
-      "name": "Savion Williams",
-      "pos": "WR",
-      "team": "GB",
-      "injury": null,
-      "status": "Active",
-      "depth": 3,
-      "rank": 679,
-      "adds": 27874
+      "adds": 31640
     },
     {
       "id": "DET",
@@ -4167,18 +4156,18 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 25983
+      "adds": 24840
     },
     {
-      "id": "7608",
-      "name": "Khalil Herbert",
-      "pos": "RB",
-      "team": "ATL",
+      "id": "12482",
+      "name": "Savion Williams",
+      "pos": "WR",
+      "team": "GB",
       "injury": null,
       "status": "Active",
-      "depth": 2,
-      "rank": 684,
-      "adds": 24948
+      "depth": 3,
+      "rank": 679,
+      "adds": 24220
     },
     {
       "id": "13320",
@@ -4189,29 +4178,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 185,
-      "adds": 22360
+      "adds": 21456
     },
     {
-      "id": "4981",
-      "name": "Calvin Ridley",
-      "pos": "WR",
-      "team": "TEN",
-      "injury": null,
-      "status": "Active",
-      "depth": 3,
-      "rank": 180,
-      "adds": 17288
-    },
-    {
-      "id": "11579",
-      "name": "Audric Estime",
+      "id": "7608",
+      "name": "Khalil Herbert",
       "pos": "RB",
-      "team": "NO",
+      "team": "ATL",
       "injury": null,
       "status": "Active",
       "depth": 2,
-      "rank": 190,
-      "adds": 17280
+      "rank": 684,
+      "adds": 21420
     },
     {
       "id": "9479",
@@ -4222,7 +4200,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 471,
-      "adds": 17270
+      "adds": 20575
+    },
+    {
+      "id": "4981",
+      "name": "Calvin Ridley",
+      "pos": "WR",
+      "team": "TEN",
+      "injury": null,
+      "status": "Active",
+      "depth": 3,
+      "rank": 180,
+      "adds": 17036
     },
     {
       "id": "3286",
@@ -4233,7 +4222,18 @@
       "status": "Active",
       "depth": 3,
       "rank": 679,
-      "adds": 16524
+      "adds": 16566
+    },
+    {
+      "id": "11579",
+      "name": "Audric Estime",
+      "pos": "RB",
+      "team": "NO",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 190,
+      "adds": 16023
     },
     {
       "id": "11655",
@@ -4244,7 +4244,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 110,
-      "adds": 15566
+      "adds": 15034
     },
     {
       "id": "13424",
@@ -4255,51 +4255,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 375,
-      "adds": 14896
-    },
-    {
-      "id": "10213",
-      "name": "Tre Tucker",
-      "pos": "WR",
-      "team": "LV",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 184,
-      "adds": 11646
-    },
-    {
-      "id": "12511",
-      "name": "Will Howard",
-      "pos": "QB",
-      "team": "PIT",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 497,
-      "adds": 10510
-    },
-    {
-      "id": "12491",
-      "name": "Corey Kiner",
-      "pos": "RB",
-      "team": "NE",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 487,
-      "adds": 10260
-    },
-    {
-      "id": "12634",
-      "name": "Jordan Watkins",
-      "pos": "WR",
-      "team": "SF",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 999,
-      "adds": 10088
+      "adds": 12256
     },
     {
       "id": "13285",
@@ -4310,18 +4266,51 @@
       "status": "Active",
       "depth": 2,
       "rank": 201,
-      "adds": 9625
+      "adds": 10530
     },
     {
-      "id": "NE",
-      "name": "New England Patriots",
-      "pos": "DEF",
+      "id": "12634",
+      "name": "Jordan Watkins",
+      "pos": "WR",
+      "team": "SF",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 999,
+      "adds": 10372
+    },
+    {
+      "id": "10213",
+      "name": "Tre Tucker",
+      "pos": "WR",
+      "team": "LV",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 184,
+      "adds": 10020
+    },
+    {
+      "id": "12491",
+      "name": "Corey Kiner",
+      "pos": "RB",
       "team": "NE",
       "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 8624
+      "status": "Active",
+      "depth": 2,
+      "rank": 487,
+      "adds": 9924
+    },
+    {
+      "id": "12511",
+      "name": "Will Howard",
+      "pos": "QB",
+      "team": "PIT",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 497,
+      "adds": 9750
     },
     {
       "id": "13421",
@@ -4332,7 +4321,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 363,
-      "adds": 8561
+      "adds": 8400
+    },
+    {
+      "id": "NE",
+      "name": "New England Patriots",
+      "pos": "DEF",
+      "team": "NE",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 7525
     }
   ]
 }
