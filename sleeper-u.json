@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-26T23:45:39.329Z",
+  "generated_at": "2026-12-27T02:53:09.141Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -273,7 +273,7 @@
       "team": "PimpShizzle",
       "is_me": true,
       "matchup_id": 3,
-      "points": 38.98,
+      "points": 81.52,
       "starters": [
         {
           "id": "6770",
@@ -377,31 +377,31 @@
         }
       ],
       "starters_points": [
-        12.08,
+        21.48,
         10.6,
-        0,
+        16.2,
         0,
         13.3,
         0,
-        0,
-        0,
+        8,
+        8.94,
         3,
         0
       ],
       "players_points": {
-        "1166": 0,
+        "1166": 8.94,
         "2020": 3,
         "4046": 0,
-        "4199": 0,
+        "4199": 8,
         "4217": 0,
-        "6770": 12.08,
+        "6770": 21.48,
         "6803": 0,
         "7567": 0,
         "8150": 10.6,
         "10236": 18.1,
         "11584": 0,
         "12514": 0,
-        "12533": 0,
+        "12533": 16.2,
         "12718": 13.3,
         "12787": 0,
         "13670": 0,
@@ -413,7 +413,7 @@
       "team": "BlackLightning1",
       "is_me": false,
       "matchup_id": 3,
-      "points": 17.2,
+      "points": 18.9,
       "starters": [
         {
           "id": "6804",
@@ -521,7 +521,7 @@
         0,
         0,
         0,
-        0,
+        1.7,
         0,
         0,
         0,
@@ -529,7 +529,7 @@
         0
       ],
       "players_points": {
-        "2449": 0,
+        "2449": 1.7,
         "6786": 0,
         "6804": 17.2,
         "7523": 0,
@@ -713,7 +713,7 @@
           "team": "TEN",
           "injury": "Out",
           "status": "Active",
-          "depth": 7,
+          "depth": 9,
           "rank": 61
         },
         {
@@ -773,7 +773,7 @@
           "team": "CIN",
           "injury": "Out",
           "status": "Active",
-          "depth": 1,
+          "depth": 4,
           "rank": 14
         },
         {
@@ -867,7 +867,7 @@
           "team": "SF",
           "injury": "IR",
           "status": "Inactive",
-          "depth": 10,
+          "depth": 11,
           "rank": 112
         }
       ],
@@ -1578,7 +1578,7 @@
           "team": "SF",
           "injury": "Out",
           "status": "Active",
-          "depth": 8,
+          "depth": 9,
           "rank": 130
         },
         {
@@ -2269,7 +2269,7 @@
           "team": "CIN",
           "injury": null,
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 456
         },
         {
@@ -2498,7 +2498,7 @@
           "name": "Anthony Richardson Sr.",
           "pos": "QB",
           "team": "IND",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 1,
           "rank": 473
@@ -3318,7 +3318,7 @@
         "team": "ATL",
         "injury": null,
         "status": "Active",
-        "depth": null,
+        "depth": 1,
         "rank": 132
       },
       {
@@ -3812,7 +3812,7 @@
         "team": "NYG",
         "injury": "Out",
         "status": "Active",
-        "depth": 3,
+        "depth": 7,
         "rank": 194
       },
       {
@@ -4123,7 +4123,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 508,
-      "adds": 61380
+      "adds": 45303
     },
     {
       "id": "12520",
@@ -4134,7 +4134,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 633,
-      "adds": 48880
+      "adds": 41112
     },
     {
       "id": "7694",
@@ -4145,7 +4145,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 597,
-      "adds": 35588
+      "adds": 33244
     },
     {
       "id": "12482",
@@ -4156,7 +4156,7 @@
       "status": "Active",
       "depth": 3,
       "rank": 679,
-      "adds": 30100
+      "adds": 27874
     },
     {
       "id": "DET",
@@ -4167,7 +4167,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 28548
+      "adds": 25983
     },
     {
       "id": "7608",
@@ -4178,7 +4178,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 684,
-      "adds": 27243
+      "adds": 24948
     },
     {
       "id": "13320",
@@ -4189,18 +4189,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 185,
-      "adds": 22120
-    },
-    {
-      "id": "11579",
-      "name": "Audric Estime",
-      "pos": "RB",
-      "team": "NO",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 190,
-      "adds": 18993
+      "adds": 22360
     },
     {
       "id": "4981",
@@ -4211,51 +4200,18 @@
       "status": "Active",
       "depth": 3,
       "rank": 180,
-      "adds": 17728
+      "adds": 17288
     },
     {
-      "id": "13424",
-      "name": "Seth McGowan",
+      "id": "11579",
+      "name": "Audric Estime",
       "pos": "RB",
-      "team": "IND",
+      "team": "NO",
       "injury": null,
       "status": "Active",
       "depth": 2,
-      "rank": 375,
-      "adds": 17192
-    },
-    {
-      "id": "11655",
-      "name": "Tyrone Tracy Jr.",
-      "pos": "RB",
-      "team": "NYG",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 110,
-      "adds": 16338
-    },
-    {
-      "id": "3286",
-      "name": "Demarcus Robinson",
-      "pos": "WR",
-      "team": "SF",
-      "injury": null,
-      "status": "Active",
-      "depth": 3,
-      "rank": 679,
-      "adds": 14856
-    },
-    {
-      "id": "10213",
-      "name": "Tre Tucker",
-      "pos": "WR",
-      "team": "LV",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 184,
-      "adds": 14196
+      "rank": 190,
+      "adds": 17280
     },
     {
       "id": "9479",
@@ -4266,7 +4222,51 @@
       "status": "Active",
       "depth": 1,
       "rank": 471,
-      "adds": 12765
+      "adds": 17270
+    },
+    {
+      "id": "3286",
+      "name": "Demarcus Robinson",
+      "pos": "WR",
+      "team": "SF",
+      "injury": null,
+      "status": "Active",
+      "depth": 3,
+      "rank": 679,
+      "adds": 16524
+    },
+    {
+      "id": "11655",
+      "name": "Tyrone Tracy Jr.",
+      "pos": "RB",
+      "team": "NYG",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 110,
+      "adds": 15566
+    },
+    {
+      "id": "13424",
+      "name": "Seth McGowan",
+      "pos": "RB",
+      "team": "IND",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 375,
+      "adds": 14896
+    },
+    {
+      "id": "10213",
+      "name": "Tre Tucker",
+      "pos": "WR",
+      "team": "LV",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 184,
+      "adds": 11646
     },
     {
       "id": "12511",
@@ -4277,7 +4277,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 497,
-      "adds": 11125
+      "adds": 10510
     },
     {
       "id": "12491",
@@ -4288,18 +4288,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 487,
-      "adds": 10932
-    },
-    {
-      "id": "NE",
-      "name": "New England Patriots",
-      "pos": "DEF",
-      "team": "NE",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 9870
+      "adds": 10260
     },
     {
       "id": "12634",
@@ -4310,18 +4299,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 999,
-      "adds": 9476
-    },
-    {
-      "id": "4018",
-      "name": "Joe Mixon",
-      "pos": "RB",
-      "team": "SEA",
-      "injury": null,
-      "status": "Active",
-      "depth": null,
-      "rank": 164,
-      "adds": 8999
+      "adds": 10088
     },
     {
       "id": "13285",
@@ -4332,7 +4310,29 @@
       "status": "Active",
       "depth": 2,
       "rank": 201,
-      "adds": 8895
+      "adds": 9625
+    },
+    {
+      "id": "NE",
+      "name": "New England Patriots",
+      "pos": "DEF",
+      "team": "NE",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 8624
+    },
+    {
+      "id": "13421",
+      "name": "Eli Raridon",
+      "pos": "TE",
+      "team": "NE",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 363,
+      "adds": 8561
     }
   ]
 }
