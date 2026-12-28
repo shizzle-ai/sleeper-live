@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-28T07:08:26.619Z",
+  "generated_at": "2026-12-28T17:40:53.063Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -3642,7 +3642,7 @@
         "team": "TB",
         "injury": null,
         "status": "Active",
-        "depth": 5,
+        "depth": 4,
         "rank": 88
       },
       {
@@ -3712,7 +3712,7 @@
         "team": "TB",
         "injury": null,
         "status": "Active",
-        "depth": 4,
+        "depth": 5,
         "rank": 165
       },
       {
@@ -4123,7 +4123,7 @@
       "status": "Active",
       "depth": 3,
       "rank": 398,
-      "adds": 105768
+      "adds": 149499
     },
     {
       "id": "13289",
@@ -4134,7 +4134,7 @@
       "status": "Active",
       "depth": 4,
       "rank": 362,
-      "adds": 60039
+      "adds": 76239
     },
     {
       "id": "11579",
@@ -4145,29 +4145,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 190,
-      "adds": 47331
-    },
-    {
-      "id": "13285",
-      "name": "Malachi Fields",
-      "pos": "WR",
-      "team": "NYG",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 201,
-      "adds": 44435
-    },
-    {
-      "id": "DET",
-      "name": "Detroit Lions",
-      "pos": "DEF",
-      "team": "DET",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 38889
+      "adds": 59046
     },
     {
       "id": "12482",
@@ -4178,51 +4156,29 @@
       "status": "Active",
       "depth": 3,
       "rank": 679,
-      "adds": 35539
+      "adds": 43750
     },
     {
-      "id": "12520",
-      "name": "Xavier Restrepo",
+      "id": "13285",
+      "name": "Malachi Fields",
       "pos": "WR",
-      "team": "TEN",
-      "injury": null,
-      "status": "Active",
-      "depth": 3,
-      "rank": 633,
-      "adds": 27022
-    },
-    {
-      "id": "11655",
-      "name": "Tyrone Tracy Jr.",
-      "pos": "RB",
       "team": "NYG",
       "injury": null,
       "status": "Active",
       "depth": 2,
-      "rank": 110,
-      "adds": 21892
+      "rank": 201,
+      "adds": 43395
     },
     {
-      "id": "8250",
-      "name": "Tay Martin",
-      "pos": "WR",
+      "id": "DET",
+      "name": "Detroit Lions",
+      "pos": "DEF",
       "team": "DET",
       "injury": null,
-      "status": "Active",
-      "depth": 4,
-      "rank": 534,
-      "adds": 18824
-    },
-    {
-      "id": "4981",
-      "name": "Calvin Ridley",
-      "pos": "WR",
-      "team": "TEN",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 180,
-      "adds": 18684
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 29952
     },
     {
       "id": "LV",
@@ -4233,51 +4189,51 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 18468
+      "adds": 25314
     },
     {
-      "id": "3286",
-      "name": "Demarcus Robinson",
+      "id": "11655",
+      "name": "Tyrone Tracy Jr.",
+      "pos": "RB",
+      "team": "NYG",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 110,
+      "adds": 19334
+    },
+    {
+      "id": "8250",
+      "name": "Tay Martin",
       "pos": "WR",
-      "team": "SF",
+      "team": "DET",
+      "injury": null,
+      "status": "Active",
+      "depth": 4,
+      "rank": 534,
+      "adds": 16496
+    },
+    {
+      "id": "4981",
+      "name": "Calvin Ridley",
+      "pos": "WR",
+      "team": "TEN",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 180,
+      "adds": 15180
+    },
+    {
+      "id": "12520",
+      "name": "Xavier Restrepo",
+      "pos": "WR",
+      "team": "TEN",
       "injury": null,
       "status": "Active",
       "depth": 3,
-      "rank": 679,
-      "adds": 14910
-    },
-    {
-      "id": "7694",
-      "name": "Tommy Tremble",
-      "pos": "TE",
-      "team": "CAR",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 597,
-      "adds": 13776
-    },
-    {
-      "id": "8119",
-      "name": "Jahan Dotson",
-      "pos": "WR",
-      "team": "ATL",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 508,
-      "adds": 12585
-    },
-    {
-      "id": "9479",
-      "name": "Darnell Washington",
-      "pos": "TE",
-      "team": "PIT",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 471,
-      "adds": 12315
+      "rank": 633,
+      "adds": 13982
     },
     {
       "id": "9497",
@@ -4288,29 +4244,18 @@
       "status": "Active",
       "depth": 4,
       "rank": 686,
-      "adds": 10926
+      "adds": 12645
     },
     {
-      "id": "13320",
-      "name": "Zachariah Branch",
+      "id": "3286",
+      "name": "Demarcus Robinson",
       "pos": "WR",
-      "team": "ATL",
+      "team": "SF",
       "injury": null,
       "status": "Active",
-      "depth": 2,
-      "rank": 185,
-      "adds": 10744
-    },
-    {
-      "id": "10213",
-      "name": "Tre Tucker",
-      "pos": "WR",
-      "team": "LV",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 184,
-      "adds": 9216
+      "depth": 3,
+      "rank": 679,
+      "adds": 11502
     },
     {
       "id": "5372",
@@ -4321,18 +4266,73 @@
       "status": "Active",
       "depth": 1,
       "rank": 9999999,
-      "adds": 8589
+      "adds": 8351
     },
     {
-      "id": "7608",
-      "name": "Khalil Herbert",
-      "pos": "RB",
+      "id": "1264",
+      "name": "Justin Tucker",
+      "pos": "K",
+      "team": "KC",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 660,
+      "adds": 7320
+    },
+    {
+      "id": "5017",
+      "name": "Jessie Bates III",
+      "pos": "DB",
+      "team": "JAX",
+      "injury": "Questionable",
+      "status": "Active",
+      "depth": 1,
+      "rank": 297,
+      "adds": 7098
+    },
+    {
+      "id": "13376",
+      "name": "Caleb Downs",
+      "pos": "DB",
+      "team": "DAL",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 138,
+      "adds": 6256
+    },
+    {
+      "id": "10213",
+      "name": "Tre Tucker",
+      "pos": "WR",
+      "team": "LV",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 184,
+      "adds": 5886
+    },
+    {
+      "id": "8119",
+      "name": "Jahan Dotson",
+      "pos": "WR",
       "team": "ATL",
       "injury": null,
       "status": "Active",
-      "depth": 2,
-      "rank": 684,
-      "adds": 8559
+      "depth": 1,
+      "rank": 508,
+      "adds": 5601
+    },
+    {
+      "id": "PIT",
+      "name": "Pittsburgh Steelers",
+      "pos": "DEF",
+      "team": "PIT",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 5217
     }
   ]
 }
