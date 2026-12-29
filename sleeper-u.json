@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-29T16:38:28.721Z",
+  "generated_at": "2026-12-29T22:23:39.516Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -892,7 +892,7 @@
           "name": "J.J. McCarthy",
           "pos": "QB",
           "team": "NYG",
-          "injury": "Questionable",
+          "injury": "Out",
           "status": "Active",
           "depth": 1,
           "rank": 224
@@ -902,7 +902,7 @@
           "name": "Xavier Worthy",
           "pos": "WR",
           "team": "KC",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 3,
           "rank": 122
@@ -1360,10 +1360,10 @@
           "rank": 6
         },
         {
-          "id": "HOU",
-          "name": "Houston Texans",
+          "id": "BUF",
+          "name": "Buffalo Bills",
           "pos": "DEF",
-          "team": "HOU",
+          "team": "BUF",
           "injury": null,
           "status": null,
           "depth": null,
@@ -1422,10 +1422,10 @@
           "rank": 30
         },
         {
-          "id": "BUF",
-          "name": "Buffalo Bills",
+          "id": "HOU",
+          "name": "Houston Texans",
           "pos": "DEF",
-          "team": "BUF",
+          "team": "HOU",
           "injury": null,
           "status": null,
           "depth": null,
@@ -1540,10 +1540,10 @@
           "rank": 66
         },
         {
-          "id": "BAL",
-          "name": "Baltimore Ravens",
+          "id": "KC",
+          "name": "Kansas City Chiefs",
           "pos": "DEF",
-          "team": "BAL",
+          "team": "KC",
           "injury": null,
           "status": null,
           "depth": null,
@@ -1592,20 +1592,10 @@
           "rank": 34
         },
         {
-          "id": "8161",
-          "name": "Malik Willis",
-          "pos": "QB",
-          "team": "MIA",
-          "injury": "Out",
-          "status": "Inactive",
-          "depth": 2,
-          "rank": 122
-        },
-        {
-          "id": "KC",
-          "name": "Kansas City Chiefs",
+          "id": "BAL",
+          "name": "Baltimore Ravens",
           "pos": "DEF",
-          "team": "KC",
+          "team": "BAL",
           "injury": null,
           "status": null,
           "depth": null,
@@ -3789,18 +3779,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 190,
-      "adds": 209493
-    },
-    {
-      "id": "13303",
-      "name": "Cade Klubnik",
-      "pos": "QB",
-      "team": "NYJ",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 398,
-      "adds": 190584
+      "adds": 307563
     },
     {
       "id": "12482",
@@ -3811,7 +3790,18 @@
       "status": "Active",
       "depth": 3,
       "rank": 679,
-      "adds": 145712
+      "adds": 230405
+    },
+    {
+      "id": "13303",
+      "name": "Cade Klubnik",
+      "pos": "QB",
+      "team": "NYJ",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 398,
+      "adds": 229041
     },
     {
       "id": "LV",
@@ -3822,7 +3812,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 117744
+      "adds": 165660
     },
     {
       "id": "13289",
@@ -3833,7 +3823,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 362,
-      "adds": 99144
+      "adds": 130140
     },
     {
       "id": "1264",
@@ -3844,18 +3834,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 660,
-      "adds": 33078
-    },
-    {
-      "id": "13285",
-      "name": "Malachi Fields",
-      "pos": "WR",
-      "team": "NYG",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 201,
-      "adds": 24115
+      "adds": 48474
     },
     {
       "id": "11655",
@@ -3866,7 +3845,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 110,
-      "adds": 21988
+      "adds": 46720
+    },
+    {
+      "id": "2306",
+      "name": "Jameis Winston",
+      "pos": "QB",
+      "team": "NYG",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 468,
+      "adds": 38586
     },
     {
       "id": "2747",
@@ -3877,7 +3867,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 124,
-      "adds": 16645
+      "adds": 27005
     },
     {
       "id": "PIT",
@@ -3888,18 +3878,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 16278
-    },
-    {
-      "id": "3286",
-      "name": "Demarcus Robinson",
-      "pos": "WR",
-      "team": "SF",
-      "injury": null,
-      "status": "Active",
-      "depth": 5,
-      "rank": 679,
-      "adds": 14916
+      "adds": 24579
     },
     {
       "id": "13293",
@@ -3910,7 +3889,29 @@
       "status": "Active",
       "depth": 2,
       "rank": 147,
-      "adds": 13280
+      "adds": 22848
+    },
+    {
+      "id": "13285",
+      "name": "Malachi Fields",
+      "pos": "WR",
+      "team": "NYG",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 201,
+      "adds": 19830
+    },
+    {
+      "id": "3286",
+      "name": "Demarcus Robinson",
+      "pos": "WR",
+      "team": "SF",
+      "injury": null,
+      "status": "Active",
+      "depth": 5,
+      "rank": 679,
+      "adds": 19236
     },
     {
       "id": "5012",
@@ -3921,18 +3922,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 96,
-      "adds": 11007
-    },
-    {
-      "id": "8250",
-      "name": "Tay Martin",
-      "pos": "WR",
-      "team": "DET",
-      "injury": null,
-      "status": "Active",
-      "depth": 4,
-      "rank": 534,
-      "adds": 10952
+      "adds": 17775
     },
     {
       "id": "12494",
@@ -3943,7 +3933,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 608,
-      "adds": 10436
+      "adds": 16944
     },
     {
       "id": "11603",
@@ -3954,18 +3944,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 126,
-      "adds": 10038
+      "adds": 15498
     },
     {
-      "id": "4981",
-      "name": "Calvin Ridley",
-      "pos": "WR",
-      "team": "TEN",
+      "id": "4993",
+      "name": "Mike Gesicki",
+      "pos": "TE",
+      "team": "CIN",
       "injury": null,
       "status": "Active",
-      "depth": 4,
-      "rank": 180,
-      "adds": 9192
+      "depth": 1,
+      "rank": 396,
+      "adds": 10976
     },
     {
       "id": "9230",
@@ -3976,29 +3966,29 @@
       "status": "Active",
       "depth": 1,
       "rank": 677,
-      "adds": 8056
+      "adds": 10848
     },
     {
-      "id": "5113",
-      "name": "Cedrick Wilson Jr.",
+      "id": "4981",
+      "name": "Calvin Ridley",
       "pos": "WR",
-      "team": "DET",
+      "team": "TEN",
       "injury": null,
       "status": "Active",
-      "depth": null,
-      "rank": 353,
-      "adds": 8008
+      "depth": 4,
+      "rank": 180,
+      "adds": 9788
     },
     {
-      "id": "9497",
-      "name": "Jalin Hyatt",
-      "pos": "WR",
-      "team": "NYG",
+      "id": "5189",
+      "name": "Eddy Pineiro",
+      "pos": "K",
+      "team": "SF",
       "injury": null,
       "status": "Active",
-      "depth": 5,
-      "rank": 686,
-      "adds": 7686
+      "depth": 1,
+      "rank": 174,
+      "adds": 9768
     }
   ]
 }
