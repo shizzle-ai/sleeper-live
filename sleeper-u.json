@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-28T17:40:53.063Z",
+  "generated_at": "2026-12-29T01:15:43.149Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -952,7 +952,7 @@
           "name": "Amon-Ra St. Brown",
           "pos": "WR",
           "team": "DET",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": 1,
           "rank": 7
@@ -1215,7 +1215,7 @@
           "name": "Isaac TeSlaa",
           "pos": "WR",
           "team": "DET",
-          "injury": null,
+          "injury": "Out",
           "status": "Active",
           "depth": 3,
           "rank": 184
@@ -1596,8 +1596,8 @@
           "name": "Malik Willis",
           "pos": "QB",
           "team": "MIA",
-          "injury": null,
-          "status": "Active",
+          "injury": "Out",
+          "status": "Inactive",
           "depth": 1,
           "rank": 122
         },
@@ -2267,7 +2267,7 @@
           "name": "Samaje Perine",
           "pos": "RB",
           "team": "CIN",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 1,
           "rank": 456
@@ -3019,7 +3019,7 @@
             "name": "Isaac TeSlaa",
             "pos": "WR",
             "team": "DET",
-            "injury": null,
+            "injury": "Out",
             "status": "Active",
             "depth": 3,
             "rank": 184
@@ -3318,7 +3318,7 @@
         "team": "ATL",
         "injury": null,
         "status": "Active",
-        "depth": 1,
+        "depth": null,
         "rank": 132
       },
       {
@@ -3508,7 +3508,7 @@
         "name": "Isiah Pacheco",
         "pos": "RB",
         "team": "DET",
-        "injury": "Questionable",
+        "injury": "Out",
         "status": "Active",
         "depth": 3,
         "rank": 151
@@ -3654,6 +3654,16 @@
         "status": "Active",
         "depth": 4,
         "rank": 107
+      },
+      {
+        "id": "7049",
+        "name": "Jauan Jennings",
+        "pos": "WR",
+        "team": "WAS",
+        "injury": null,
+        "status": "Active",
+        "depth": null,
+        "rank": 123
       },
       {
         "id": "13293",
@@ -3814,16 +3824,6 @@
         "status": "Active",
         "depth": 7,
         "rank": 194
-      },
-      {
-        "id": "12547",
-        "name": "Kyle Williams",
-        "pos": "WR",
-        "team": "NE",
-        "injury": null,
-        "status": "Active",
-        "depth": 4,
-        "rank": 195
       }
     ],
     "TE": [
@@ -3892,7 +3892,7 @@
         "name": "Colby Parkinson",
         "pos": "TE",
         "team": "LAR",
-        "injury": null,
+        "injury": "Questionable",
         "status": "Active",
         "depth": 1,
         "rank": 136
@@ -4123,18 +4123,7 @@
       "status": "Active",
       "depth": 3,
       "rank": 398,
-      "adds": 149499
-    },
-    {
-      "id": "13289",
-      "name": "Drew Allar",
-      "pos": "QB",
-      "team": "PIT",
-      "injury": null,
-      "status": "Active",
-      "depth": 4,
-      "rank": 362,
-      "adds": 76239
+      "adds": 137331
     },
     {
       "id": "11579",
@@ -4145,7 +4134,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 190,
-      "adds": 59046
+      "adds": 60585
+    },
+    {
+      "id": "13289",
+      "name": "Drew Allar",
+      "pos": "QB",
+      "team": "PIT",
+      "injury": null,
+      "status": "Active",
+      "depth": 4,
+      "rank": 362,
+      "adds": 55953
     },
     {
       "id": "12482",
@@ -4156,7 +4156,7 @@
       "status": "Active",
       "depth": 3,
       "rank": 679,
-      "adds": 43750
+      "adds": 50778
     },
     {
       "id": "13285",
@@ -4167,18 +4167,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 201,
-      "adds": 43395
-    },
-    {
-      "id": "DET",
-      "name": "Detroit Lions",
-      "pos": "DEF",
-      "team": "DET",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 29952
+      "adds": 42380
     },
     {
       "id": "LV",
@@ -4189,18 +4178,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 25314
-    },
-    {
-      "id": "11655",
-      "name": "Tyrone Tracy Jr.",
-      "pos": "RB",
-      "team": "NYG",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 110,
-      "adds": 19334
+      "adds": 27162
     },
     {
       "id": "8250",
@@ -4211,29 +4189,18 @@
       "status": "Active",
       "depth": 4,
       "rank": 534,
-      "adds": 16496
+      "adds": 19520
     },
     {
-      "id": "4981",
-      "name": "Calvin Ridley",
-      "pos": "WR",
-      "team": "TEN",
+      "id": "11655",
+      "name": "Tyrone Tracy Jr.",
+      "pos": "RB",
+      "team": "NYG",
       "injury": null,
       "status": "Active",
       "depth": 2,
-      "rank": 180,
-      "adds": 15180
-    },
-    {
-      "id": "12520",
-      "name": "Xavier Restrepo",
-      "pos": "WR",
-      "team": "TEN",
-      "injury": null,
-      "status": "Active",
-      "depth": 3,
-      "rank": 633,
-      "adds": 13982
+      "rank": 110,
+      "adds": 15750
     },
     {
       "id": "9497",
@@ -4244,7 +4211,40 @@
       "status": "Active",
       "depth": 4,
       "rank": 686,
-      "adds": 12645
+      "adds": 13662
+    },
+    {
+      "id": "5113",
+      "name": "Cedrick Wilson Jr.",
+      "pos": "WR",
+      "team": "DET",
+      "injury": null,
+      "status": "Active",
+      "depth": null,
+      "rank": 353,
+      "adds": 8152
+    },
+    {
+      "id": "DET",
+      "name": "Detroit Lions",
+      "pos": "DEF",
+      "team": "DET",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 7074
+    },
+    {
+      "id": "4981",
+      "name": "Calvin Ridley",
+      "pos": "WR",
+      "team": "TEN",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 180,
+      "adds": 6568
     },
     {
       "id": "3286",
@@ -4255,18 +4255,7 @@
       "status": "Active",
       "depth": 3,
       "rank": 679,
-      "adds": 11502
-    },
-    {
-      "id": "5372",
-      "name": "D.J. Reed",
-      "pos": "CB",
-      "team": "DET",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 9999999,
-      "adds": 8351
+      "adds": 6204
     },
     {
       "id": "1264",
@@ -4277,51 +4266,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 660,
-      "adds": 7320
-    },
-    {
-      "id": "5017",
-      "name": "Jessie Bates III",
-      "pos": "DB",
-      "team": "JAX",
-      "injury": "Questionable",
-      "status": "Active",
-      "depth": 1,
-      "rank": 297,
-      "adds": 7098
-    },
-    {
-      "id": "13376",
-      "name": "Caleb Downs",
-      "pos": "DB",
-      "team": "DAL",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 138,
-      "adds": 6256
-    },
-    {
-      "id": "10213",
-      "name": "Tre Tucker",
-      "pos": "WR",
-      "team": "LV",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 184,
-      "adds": 5886
-    },
-    {
-      "id": "8119",
-      "name": "Jahan Dotson",
-      "pos": "WR",
-      "team": "ATL",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 508,
-      "adds": 5601
+      "adds": 5418
     },
     {
       "id": "PIT",
@@ -4332,7 +4277,62 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 5217
+      "adds": 4662
+    },
+    {
+      "id": "8205",
+      "name": "Isiah Pacheco",
+      "pos": "RB",
+      "team": "DET",
+      "injury": "Out",
+      "status": "Active",
+      "depth": 3,
+      "rank": 151,
+      "adds": 4624
+    },
+    {
+      "id": "7891",
+      "name": "Brock Wright",
+      "pos": "TE",
+      "team": "DET",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 691,
+      "adds": 3776
+    },
+    {
+      "id": "11603",
+      "name": "AJ Barner",
+      "pos": "TE",
+      "team": "SEA",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 126,
+      "adds": 3552
+    },
+    {
+      "id": "9230",
+      "name": "Tanner McKee",
+      "pos": "QB",
+      "team": "PHI",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 677,
+      "adds": 3512
+    },
+    {
+      "id": "13276",
+      "name": "Omar Cooper Jr.",
+      "pos": "WR",
+      "team": "NYJ",
+      "injury": null,
+      "status": "Active",
+      "depth": 3,
+      "rank": 151,
+      "adds": 3456
     }
   ]
 }
