@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-29T22:23:39.516Z",
+  "generated_at": "2026-12-30T02:50:45.129Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -205,7 +205,7 @@
         "team": "TB",
         "injury": "Out",
         "status": "Active",
-        "depth": 5,
+        "depth": 3,
         "rank": 32
       },
       {
@@ -257,7 +257,7 @@
         "team": "TB",
         "injury": "IR",
         "status": "Inactive",
-        "depth": 4,
+        "depth": 5,
         "rank": 86
       }
     ],
@@ -853,9 +853,9 @@
           "name": "Michael Mayer",
           "pos": "TE",
           "team": "LV",
-          "injury": "Out",
-          "status": "Active",
-          "depth": 2,
+          "injury": "IR",
+          "status": "Inactive",
+          "depth": 4,
           "rank": 418
         }
       ],
@@ -894,7 +894,7 @@
           "team": "NYG",
           "injury": "Out",
           "status": "Active",
-          "depth": 1,
+          "depth": 3,
           "rank": 224
         },
         {
@@ -1326,7 +1326,7 @@
           "team": "GB",
           "injury": null,
           "status": "Active",
-          "depth": 1,
+          "depth": 2,
           "rank": 64
         },
         {
@@ -1675,7 +1675,7 @@
           "name": "Stefon Diggs",
           "pos": "WR",
           "team": "WAS",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 1,
           "rank": 105
@@ -2039,7 +2039,7 @@
           "team": "GB",
           "injury": null,
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 118
         },
         {
@@ -2151,7 +2151,7 @@
           "team": "ARI",
           "injury": "Questionable",
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 15
         },
         {
@@ -2269,7 +2269,7 @@
           "team": "ARI",
           "injury": null,
           "status": "Active",
-          "depth": 1,
+          "depth": 2,
           "rank": 89
         },
         {
@@ -2542,7 +2542,7 @@
           "team": "CAR",
           "injury": "Out",
           "status": "Active",
-          "depth": 1,
+          "depth": 2,
           "rank": 355
         },
         {
@@ -2702,7 +2702,7 @@
           "team": "TB",
           "injury": "Out",
           "status": "Active",
-          "depth": 5,
+          "depth": 3,
           "rank": 32
         },
         {
@@ -2754,7 +2754,7 @@
           "team": "TB",
           "injury": "IR",
           "status": "Inactive",
-          "depth": 4,
+          "depth": 5,
           "rank": 86
         }
       ],
@@ -2861,7 +2861,7 @@
           "team": "NYJ",
           "injury": "Questionable",
           "status": "Active",
-          "depth": 1,
+          "depth": 2,
           "rank": 27
         },
         {
@@ -2883,7 +2883,7 @@
           "team": "NYJ",
           "injury": null,
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 135
         },
         {
@@ -3144,7 +3144,7 @@
         "name": "Chris Rodriguez Jr.",
         "pos": "RB",
         "team": "JAX",
-        "injury": null,
+        "injury": "Questionable",
         "status": "Active",
         "depth": 3,
         "rank": 125
@@ -3176,7 +3176,7 @@
         "team": "MIA",
         "injury": null,
         "status": "Active",
-        "depth": 3,
+        "depth": 2,
         "rank": 157
       },
       {
@@ -3236,7 +3236,7 @@
         "team": "MIA",
         "injury": null,
         "status": "Active",
-        "depth": 2,
+        "depth": 3,
         "rank": 174
       },
       {
@@ -3779,7 +3779,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 190,
-      "adds": 307563
+      "adds": 376764
     },
     {
       "id": "12482",
@@ -3790,7 +3790,7 @@
       "status": "Active",
       "depth": 3,
       "rank": 679,
-      "adds": 230405
+      "adds": 311920
     },
     {
       "id": "13303",
@@ -3801,7 +3801,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 398,
-      "adds": 229041
+      "adds": 249192
     },
     {
       "id": "LV",
@@ -3812,7 +3812,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 165660
+      "adds": 204510
     },
     {
       "id": "13289",
@@ -3823,18 +3823,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 362,
-      "adds": 130140
-    },
-    {
-      "id": "1264",
-      "name": "Justin Tucker",
-      "pos": "K",
-      "team": "KC",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 660,
-      "adds": 48474
+      "adds": 148959
     },
     {
       "id": "11655",
@@ -3845,7 +3834,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 110,
-      "adds": 46720
+      "adds": 63482
+    },
+    {
+      "id": "1264",
+      "name": "Justin Tucker",
+      "pos": "K",
+      "team": "KC",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 660,
+      "adds": 60654
     },
     {
       "id": "2306",
@@ -3854,9 +3854,9 @@
       "team": "NYG",
       "injury": null,
       "status": "Active",
-      "depth": 2,
+      "depth": 1,
       "rank": 468,
-      "adds": 38586
+      "adds": 57084
     },
     {
       "id": "2747",
@@ -3867,18 +3867,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 124,
-      "adds": 27005
-    },
-    {
-      "id": "PIT",
-      "name": "Pittsburgh Steelers",
-      "pos": "DEF",
-      "team": "PIT",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 24579
+      "adds": 35050
     },
     {
       "id": "13293",
@@ -3889,18 +3878,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 147,
-      "adds": 22848
+      "adds": 31706
     },
     {
-      "id": "13285",
-      "name": "Malachi Fields",
-      "pos": "WR",
-      "team": "NYG",
+      "id": "PIT",
+      "name": "Pittsburgh Steelers",
+      "pos": "DEF",
+      "team": "PIT",
       "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 201,
-      "adds": 19830
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 31260
     },
     {
       "id": "3286",
@@ -3911,18 +3900,7 @@
       "status": "Active",
       "depth": 5,
       "rank": 679,
-      "adds": 19236
-    },
-    {
-      "id": "5012",
-      "name": "Mark Andrews",
-      "pos": "TE",
-      "team": "BAL",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 96,
-      "adds": 17775
+      "adds": 23370
     },
     {
       "id": "12494",
@@ -3933,7 +3911,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 608,
-      "adds": 16944
+      "adds": 21204
+    },
+    {
+      "id": "5012",
+      "name": "Mark Andrews",
+      "pos": "TE",
+      "team": "BAL",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 96,
+      "adds": 19944
     },
     {
       "id": "11603",
@@ -3944,7 +3933,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 126,
-      "adds": 15498
+      "adds": 19548
+    },
+    {
+      "id": "4144",
+      "name": "Jonnu Smith",
+      "pos": "TE",
+      "team": "GB",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 695,
+      "adds": 13314
     },
     {
       "id": "4993",
@@ -3955,7 +3955,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 396,
-      "adds": 10976
+      "adds": 13176
     },
     {
       "id": "9230",
@@ -3966,18 +3966,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 677,
-      "adds": 10848
-    },
-    {
-      "id": "4981",
-      "name": "Calvin Ridley",
-      "pos": "WR",
-      "team": "TEN",
-      "injury": null,
-      "status": "Active",
-      "depth": 4,
-      "rank": 180,
-      "adds": 9788
+      "adds": 12416
     },
     {
       "id": "5189",
@@ -3988,7 +3977,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 174,
-      "adds": 9768
+      "adds": 12237
+    },
+    {
+      "id": "11762",
+      "name": "Anthony Gould",
+      "pos": "WR",
+      "team": "IND",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 573,
+      "adds": 11032
     }
   ]
 }
