@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-30T09:58:28.595Z",
+  "generated_at": "2026-12-30T17:28:00.565Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -205,7 +205,7 @@
         "team": "TB",
         "injury": "Out",
         "status": "Active",
-        "depth": 3,
+        "depth": 5,
         "rank": 32
       },
       {
@@ -257,7 +257,7 @@
         "team": "TB",
         "injury": "IR",
         "status": "Inactive",
-        "depth": 5,
+        "depth": 4,
         "rank": 86
       }
     ],
@@ -855,7 +855,7 @@
           "team": "LV",
           "injury": "IR",
           "status": "Inactive",
-          "depth": 4,
+          "depth": 5,
           "rank": 418
         }
       ],
@@ -2043,6 +2043,16 @@
           "rank": 91
         },
         {
+          "id": "11579",
+          "name": "Audric Estime",
+          "pos": "RB",
+          "team": "NO",
+          "injury": null,
+          "status": "Active",
+          "depth": 2,
+          "rank": 190
+        },
+        {
           "id": "12501",
           "name": "Matthew Golden",
           "pos": "WR",
@@ -2051,16 +2061,6 @@
           "status": "Active",
           "depth": 1,
           "rank": 118
-        },
-        {
-          "id": "12522",
-          "name": "Cam Ward",
-          "pos": "QB",
-          "team": "TEN",
-          "injury": null,
-          "status": "Active",
-          "depth": 1,
-          "rank": 116
         },
         {
           "id": "12527",
@@ -2145,16 +2145,6 @@
           "rank": 30
         },
         {
-          "id": "11579",
-          "name": "Audric Estime",
-          "pos": "RB",
-          "team": "NO",
-          "injury": null,
-          "status": "Active",
-          "depth": 2,
-          "rank": 190
-        },
-        {
           "id": "12518",
           "name": "Tyler Warren",
           "pos": "TE",
@@ -2163,6 +2153,16 @@
           "status": "Active",
           "depth": 1,
           "rank": 49
+        },
+        {
+          "id": "12522",
+          "name": "Cam Ward",
+          "pos": "QB",
+          "team": "TEN",
+          "injury": null,
+          "status": "Active",
+          "depth": 1,
+          "rank": 116
         },
         {
           "id": "13287",
@@ -2321,7 +2321,7 @@
           "team": "PHI",
           "injury": "IR",
           "status": "Inactive",
-          "depth": 3,
+          "depth": 4,
           "rank": 503
         },
         {
@@ -2712,7 +2712,7 @@
           "team": "TB",
           "injury": "Out",
           "status": "Active",
-          "depth": 3,
+          "depth": 5,
           "rank": 32
         },
         {
@@ -2764,7 +2764,7 @@
           "team": "TB",
           "injury": "IR",
           "status": "Inactive",
-          "depth": 5,
+          "depth": 4,
           "rank": 86
         }
       ],
@@ -3280,14 +3280,14 @@
         "rank": 222
       },
       {
-        "id": "3309",
-        "name": "Wendell Smallwood",
+        "id": "11186",
+        "name": "Carlos Washington Jr.",
         "pos": "RB",
-        "team": "WAS",
+        "team": "MIA",
         "injury": null,
         "status": "Active",
         "depth": null,
-        "rank": 334
+        "rank": 270
       }
     ],
     "WR": [
@@ -3789,7 +3789,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 235614
+      "adds": 284628
     },
     {
       "id": "13289",
@@ -3800,7 +3800,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 362,
-      "adds": 164088
+      "adds": 164313
     },
     {
       "id": "11655",
@@ -3811,18 +3811,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 110,
-      "adds": 94254
-    },
-    {
-      "id": "2306",
-      "name": "Jameis Winston",
-      "pos": "QB",
-      "team": "NYG",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 468,
-      "adds": 80543
+      "adds": 129354
     },
     {
       "id": "1264",
@@ -3833,7 +3822,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 660,
-      "adds": 74160
+      "adds": 103878
+    },
+    {
+      "id": "2306",
+      "name": "Jameis Winston",
+      "pos": "QB",
+      "team": "NYG",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 468,
+      "adds": 101031
     },
     {
       "id": "2747",
@@ -3844,7 +3844,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 124,
-      "adds": 45470
+      "adds": 66195
     },
     {
       "id": "13293",
@@ -3855,7 +3855,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 147,
-      "adds": 42706
+      "adds": 49792
     },
     {
       "id": "PIT",
@@ -3866,29 +3866,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 37503
-    },
-    {
-      "id": "3286",
-      "name": "Demarcus Robinson",
-      "pos": "WR",
-      "team": "SF",
-      "injury": null,
-      "status": "Active",
-      "depth": 5,
-      "rank": 679,
-      "adds": 26130
-    },
-    {
-      "id": "12494",
-      "name": "Kyle McCord",
-      "pos": "QB",
-      "team": "MIA",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 608,
-      "adds": 25436
+      "adds": 43698
     },
     {
       "id": "11603",
@@ -3899,18 +3877,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 126,
-      "adds": 23586
-    },
-    {
-      "id": "5012",
-      "name": "Mark Andrews",
-      "pos": "TE",
-      "team": "BAL",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 96,
-      "adds": 20079
+      "adds": 28698
     },
     {
       "id": "4144",
@@ -3921,7 +3888,29 @@
       "status": "Active",
       "depth": 1,
       "rank": 695,
-      "adds": 19215
+      "adds": 27097
+    },
+    {
+      "id": "12494",
+      "name": "Kyle McCord",
+      "pos": "QB",
+      "team": "MIA",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 608,
+      "adds": 26036
+    },
+    {
+      "id": "3286",
+      "name": "Demarcus Robinson",
+      "pos": "WR",
+      "team": "SF",
+      "injury": null,
+      "status": "Active",
+      "depth": 5,
+      "rank": 679,
+      "adds": 26034
     },
     {
       "id": "5119",
@@ -3932,7 +3921,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 582,
-      "adds": 14705
+      "adds": 22525
     },
     {
       "id": "6828",
@@ -3943,7 +3932,18 @@
       "status": "Active",
       "depth": 3,
       "rank": 688,
-      "adds": 14600
+      "adds": 18120
+    },
+    {
+      "id": "5012",
+      "name": "Mark Andrews",
+      "pos": "TE",
+      "team": "BAL",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 96,
+      "adds": 17595
     },
     {
       "id": "4993",
@@ -3954,7 +3954,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 396,
-      "adds": 14600
+      "adds": 17228
     },
     {
       "id": "5189",
@@ -3965,29 +3965,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 174,
-      "adds": 14301
-    },
-    {
-      "id": "9230",
-      "name": "Tanner McKee",
-      "pos": "QB",
-      "team": "PHI",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 677,
-      "adds": 12776
-    },
-    {
-      "id": "11762",
-      "name": "Anthony Gould",
-      "pos": "WR",
-      "team": "IND",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 573,
-      "adds": 12432
+      "adds": 16644
     },
     {
       "id": "13424",
@@ -3998,7 +3976,29 @@
       "status": "Active",
       "depth": 2,
       "rank": 375,
-      "adds": 12432
+      "adds": 15208
+    },
+    {
+      "id": "9230",
+      "name": "Tanner McKee",
+      "pos": "QB",
+      "team": "PHI",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 677,
+      "adds": 13688
+    },
+    {
+      "id": "11762",
+      "name": "Anthony Gould",
+      "pos": "WR",
+      "team": "IND",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 573,
+      "adds": 12705
     }
   ]
 }
