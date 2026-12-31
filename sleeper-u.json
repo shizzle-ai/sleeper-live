@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-30T22:52:11.136Z",
+  "generated_at": "2026-12-31T03:10:21.547Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -1175,7 +1175,7 @@
           "name": "Tommy DeVito",
           "pos": "QB",
           "team": "NE",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 1,
           "rank": 656
@@ -1185,7 +1185,7 @@
           "name": "Emanuel Wilson",
           "pos": "RB",
           "team": "SEA",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 2,
           "rank": 161
@@ -1207,7 +1207,7 @@
           "team": "NYJ",
           "injury": null,
           "status": "Active",
-          "depth": 1,
+          "depth": 2,
           "rank": 398
         },
         {
@@ -1217,7 +1217,7 @@
           "team": "SF",
           "injury": "Questionable",
           "status": "Active",
-          "depth": 1,
+          "depth": 2,
           "rank": 60
         },
         {
@@ -1316,7 +1316,7 @@
           "team": "GB",
           "injury": null,
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 64
         },
         {
@@ -1578,7 +1578,7 @@
           "team": "SF",
           "injury": "Questionable",
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 130
         },
         {
@@ -2049,7 +2049,7 @@
           "team": "GB",
           "injury": null,
           "status": "Active",
-          "depth": 1,
+          "depth": 2,
           "rank": 118
         },
         {
@@ -2329,7 +2329,7 @@
           "name": "Sione Vaki",
           "pos": "RB",
           "team": "DET",
-          "injury": null,
+          "injury": "Questionable",
           "status": "Active",
           "depth": 2,
           "rank": 527
@@ -2811,7 +2811,7 @@
           "team": "NYJ",
           "injury": "Questionable",
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 210
         },
         {
@@ -3356,7 +3356,7 @@
         "name": "DeVonta Smith",
         "pos": "WR",
         "team": "PHI",
-        "injury": null,
+        "injury": "Questionable",
         "status": "Active",
         "depth": 1,
         "rank": 33
@@ -3368,7 +3368,7 @@
         "team": "JAX",
         "injury": "Questionable",
         "status": "Active",
-        "depth": 4,
+        "depth": 3,
         "rank": 75
       },
       {
@@ -3849,7 +3849,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 284886
+      "adds": 275202
     },
     {
       "id": "13289",
@@ -3860,7 +3860,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 362,
-      "adds": 142119
+      "adds": 128475
     },
     {
       "id": "1264",
@@ -3871,7 +3871,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 660,
-      "adds": 118842
+      "adds": 124344
     },
     {
       "id": "11655",
@@ -3882,18 +3882,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 110,
-      "adds": 116512
-    },
-    {
-      "id": "2306",
-      "name": "Jameis Winston",
-      "pos": "QB",
-      "team": "NYG",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 468,
-      "adds": 80965
+      "adds": 103224
     },
     {
       "id": "2747",
@@ -3904,7 +3893,29 @@
       "status": "Active",
       "depth": 1,
       "rank": 124,
-      "adds": 72550
+      "adds": 74620
+    },
+    {
+      "id": "2306",
+      "name": "Jameis Winston",
+      "pos": "QB",
+      "team": "NYG",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 468,
+      "adds": 71728
+    },
+    {
+      "id": "3286",
+      "name": "Demarcus Robinson",
+      "pos": "WR",
+      "team": "SF",
+      "injury": null,
+      "status": "Active",
+      "depth": 4,
+      "rank": 679,
+      "adds": 39180
     },
     {
       "id": "PIT",
@@ -3915,7 +3926,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 41178
+      "adds": 38343
     },
     {
       "id": "4144",
@@ -3926,18 +3937,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 695,
-      "adds": 33516
-    },
-    {
-      "id": "3286",
-      "name": "Demarcus Robinson",
-      "pos": "WR",
-      "team": "SF",
-      "injury": null,
-      "status": "Active",
-      "depth": 5,
-      "rank": 679,
-      "adds": 32250
+      "adds": 36316
     },
     {
       "id": "11603",
@@ -3948,7 +3948,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 126,
-      "adds": 32028
+      "adds": 34002
     },
     {
       "id": "5119",
@@ -3959,18 +3959,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 582,
-      "adds": 25775
-    },
-    {
-      "id": "12494",
-      "name": "Kyle McCord",
-      "pos": "QB",
-      "team": "MIA",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 608,
-      "adds": 21744
+      "adds": 26775
     },
     {
       "id": "6828",
@@ -3981,7 +3970,18 @@
       "status": "Active",
       "depth": 3,
       "rank": 688,
-      "adds": 20288
+      "adds": 19336
+    },
+    {
+      "id": "12494",
+      "name": "Kyle McCord",
+      "pos": "QB",
+      "team": "MIA",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 608,
+      "adds": 18648
     },
     {
       "id": "5189",
@@ -3992,7 +3992,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 174,
-      "adds": 17037
+      "adds": 16953
     },
     {
       "id": "13424",
@@ -4003,7 +4003,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 375,
-      "adds": 15400
+      "adds": 14960
     },
     {
       "id": "4993",
@@ -4014,29 +4014,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 396,
-      "adds": 15076
-    },
-    {
-      "id": "9230",
-      "name": "Tanner McKee",
-      "pos": "QB",
-      "team": "PHI",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 677,
-      "adds": 12136
-    },
-    {
-      "id": "5012",
-      "name": "Mark Andrews",
-      "pos": "TE",
-      "team": "BAL",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 96,
-      "adds": 12042
+      "adds": 13360
     },
     {
       "id": "13276",
@@ -4047,18 +4025,40 @@
       "status": "Active",
       "depth": 2,
       "rank": 151,
-      "adds": 11736
+      "adds": 11320
     },
     {
-      "id": "11762",
-      "name": "Anthony Gould",
-      "pos": "WR",
-      "team": "IND",
+      "id": "13545",
+      "name": "Trey Smack",
+      "pos": "K",
+      "team": "GB",
       "injury": null,
       "status": "Active",
       "depth": 1,
-      "rank": 573,
-      "adds": 11718
+      "rank": 194,
+      "adds": 11284
+    },
+    {
+      "id": "9230",
+      "name": "Tanner McKee",
+      "pos": "QB",
+      "team": "PHI",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 677,
+      "adds": 10880
+    },
+    {
+      "id": "5012",
+      "name": "Mark Andrews",
+      "pos": "TE",
+      "team": "BAL",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 96,
+      "adds": 10620
     }
   ]
 }
