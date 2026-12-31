@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-31T03:10:21.547Z",
+  "generated_at": "2026-12-31T10:42:01.398Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -1217,7 +1217,7 @@
           "team": "SF",
           "injury": "Questionable",
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 60
         },
         {
@@ -1316,7 +1316,7 @@
           "team": "GB",
           "injury": null,
           "status": "Active",
-          "depth": 1,
+          "depth": 2,
           "rank": 64
         },
         {
@@ -1578,7 +1578,7 @@
           "team": "SF",
           "injury": "Questionable",
           "status": "Active",
-          "depth": 1,
+          "depth": 2,
           "rank": 130
         },
         {
@@ -2049,7 +2049,7 @@
           "team": "GB",
           "injury": null,
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 118
         },
         {
@@ -3849,18 +3849,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 275202
-    },
-    {
-      "id": "13289",
-      "name": "Drew Allar",
-      "pos": "QB",
-      "team": "PIT",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 362,
-      "adds": 128475
+      "adds": 214290
     },
     {
       "id": "1264",
@@ -3871,7 +3860,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 660,
-      "adds": 124344
+      "adds": 109806
+    },
+    {
+      "id": "13289",
+      "name": "Drew Allar",
+      "pos": "QB",
+      "team": "PIT",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 362,
+      "adds": 91224
     },
     {
       "id": "11655",
@@ -3882,7 +3882,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 110,
-      "adds": 103224
+      "adds": 68656
     },
     {
       "id": "2747",
@@ -3893,7 +3893,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 124,
-      "adds": 74620
+      "adds": 63285
     },
     {
       "id": "2306",
@@ -3904,7 +3904,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 468,
-      "adds": 71728
+      "adds": 49486
     },
     {
       "id": "3286",
@@ -3915,18 +3915,7 @@
       "status": "Active",
       "depth": 4,
       "rank": 679,
-      "adds": 39180
-    },
-    {
-      "id": "PIT",
-      "name": "Pittsburgh Steelers",
-      "pos": "DEF",
-      "team": "PIT",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 38343
+      "adds": 39348
     },
     {
       "id": "4144",
@@ -3937,7 +3926,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 695,
-      "adds": 36316
+      "adds": 31955
     },
     {
       "id": "11603",
@@ -3948,7 +3937,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 126,
-      "adds": 34002
+      "adds": 29652
+    },
+    {
+      "id": "PIT",
+      "name": "Pittsburgh Steelers",
+      "pos": "DEF",
+      "team": "PIT",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 27660
     },
     {
       "id": "5119",
@@ -3959,7 +3959,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 582,
-      "adds": 26775
+      "adds": 23860
     },
     {
       "id": "6828",
@@ -3968,20 +3968,9 @@
       "team": "PHI",
       "injury": null,
       "status": "Active",
-      "depth": 3,
+      "depth": 2,
       "rank": 688,
-      "adds": 19336
-    },
-    {
-      "id": "12494",
-      "name": "Kyle McCord",
-      "pos": "QB",
-      "team": "MIA",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 608,
-      "adds": 18648
+      "adds": 14928
     },
     {
       "id": "5189",
@@ -3992,7 +3981,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 174,
-      "adds": 16953
+      "adds": 13563
+    },
+    {
+      "id": "12494",
+      "name": "Kyle McCord",
+      "pos": "QB",
+      "team": "MIA",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 608,
+      "adds": 11956
     },
     {
       "id": "13424",
@@ -4003,29 +4003,29 @@
       "status": "Active",
       "depth": 2,
       "rank": 375,
-      "adds": 14960
+      "adds": 11768
     },
     {
-      "id": "4993",
-      "name": "Mike Gesicki",
-      "pos": "TE",
-      "team": "CIN",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 396,
-      "adds": 13360
+      "id": "9226",
+      "name": "De'Von Achane",
+      "pos": "RB",
+      "team": "MIA",
+      "injury": "IR",
+      "status": "Inactive",
+      "depth": 5,
+      "rank": 8,
+      "adds": 10854
     },
     {
-      "id": "13276",
-      "name": "Omar Cooper Jr.",
-      "pos": "WR",
-      "team": "NYJ",
+      "id": "167",
+      "name": "Tom Brady",
+      "pos": "QB",
+      "team": null,
       "injury": null,
       "status": "Active",
-      "depth": 2,
-      "rank": 151,
-      "adds": 11320
+      "depth": null,
+      "rank": 74,
+      "adds": 10286
     },
     {
       "id": "13545",
@@ -4036,29 +4036,29 @@
       "status": "Active",
       "depth": 1,
       "rank": 194,
-      "adds": 11284
+      "adds": 9712
     },
     {
-      "id": "9230",
-      "name": "Tanner McKee",
-      "pos": "QB",
-      "team": "PHI",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 677,
-      "adds": 10880
-    },
-    {
-      "id": "5012",
-      "name": "Mark Andrews",
+      "id": "4993",
+      "name": "Mike Gesicki",
       "pos": "TE",
-      "team": "BAL",
+      "team": "CIN",
       "injury": null,
       "status": "Active",
       "depth": 1,
-      "rank": 96,
-      "adds": 10620
+      "rank": 396,
+      "adds": 9452
+    },
+    {
+      "id": "13276",
+      "name": "Omar Cooper Jr.",
+      "pos": "WR",
+      "team": "NYJ",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 151,
+      "adds": 8520
     }
   ]
 }
