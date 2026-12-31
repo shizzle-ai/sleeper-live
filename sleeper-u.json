@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-31T10:42:01.398Z",
+  "generated_at": "2026-12-31T18:13:00.479Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -243,7 +243,7 @@
         "name": "Brandon Aiyuk",
         "pos": "WR",
         "team": "WAS",
-        "injury": null,
+        "injury": "Out",
         "status": "Active",
         "depth": null,
         "rank": 177
@@ -1316,7 +1316,7 @@
           "team": "GB",
           "injury": null,
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 64
         },
         {
@@ -2049,7 +2049,7 @@
           "team": "GB",
           "injury": null,
           "status": "Active",
-          "depth": 1,
+          "depth": 2,
           "rank": 118
         },
         {
@@ -2311,7 +2311,7 @@
           "team": "PHI",
           "injury": "IR",
           "status": "Inactive",
-          "depth": 4,
+          "depth": 3,
           "rank": 503
         },
         {
@@ -2740,7 +2740,7 @@
           "name": "Brandon Aiyuk",
           "pos": "WR",
           "team": "WAS",
-          "injury": null,
+          "injury": "Out",
           "status": "Active",
           "depth": null,
           "rank": 177
@@ -3849,7 +3849,7 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 214290
+      "adds": 138972
     },
     {
       "id": "1264",
@@ -3860,7 +3860,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 660,
-      "adds": 109806
+      "adds": 80076
     },
     {
       "id": "13289",
@@ -3871,40 +3871,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 362,
-      "adds": 91224
-    },
-    {
-      "id": "11655",
-      "name": "Tyrone Tracy Jr.",
-      "pos": "RB",
-      "team": "NYG",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 110,
-      "adds": 68656
-    },
-    {
-      "id": "2747",
-      "name": "Jason Myers",
-      "pos": "K",
-      "team": "SEA",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 124,
-      "adds": 63285
-    },
-    {
-      "id": "2306",
-      "name": "Jameis Winston",
-      "pos": "QB",
-      "team": "NYG",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 468,
-      "adds": 49486
+      "adds": 64449
     },
     {
       "id": "3286",
@@ -3915,7 +3882,40 @@
       "status": "Active",
       "depth": 4,
       "rank": 679,
-      "adds": 39348
+      "adds": 51096
+    },
+    {
+      "id": "2747",
+      "name": "Jason Myers",
+      "pos": "K",
+      "team": "SEA",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 124,
+      "adds": 44005
+    },
+    {
+      "id": "2306",
+      "name": "Jameis Winston",
+      "pos": "QB",
+      "team": "NYG",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 468,
+      "adds": 33103
+    },
+    {
+      "id": "11655",
+      "name": "Tyrone Tracy Jr.",
+      "pos": "RB",
+      "team": "NYG",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 110,
+      "adds": 32246
     },
     {
       "id": "4144",
@@ -3926,7 +3926,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 695,
-      "adds": 31955
+      "adds": 29050
     },
     {
       "id": "11603",
@@ -3937,18 +3937,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 126,
-      "adds": 29652
-    },
-    {
-      "id": "PIT",
-      "name": "Pittsburgh Steelers",
-      "pos": "DEF",
-      "team": "PIT",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 27660
+      "adds": 25596
     },
     {
       "id": "5119",
@@ -3959,7 +3948,18 @@
       "status": "Active",
       "depth": 1,
       "rank": 582,
-      "adds": 23860
+      "adds": 18700
+    },
+    {
+      "id": "PIT",
+      "name": "Pittsburgh Steelers",
+      "pos": "DEF",
+      "team": "PIT",
+      "injury": null,
+      "status": null,
+      "depth": null,
+      "rank": null,
+      "adds": 18219
     },
     {
       "id": "6828",
@@ -3970,40 +3970,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 688,
-      "adds": 14928
-    },
-    {
-      "id": "5189",
-      "name": "Eddy Pineiro",
-      "pos": "K",
-      "team": "SF",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 174,
-      "adds": 13563
-    },
-    {
-      "id": "12494",
-      "name": "Kyle McCord",
-      "pos": "QB",
-      "team": "MIA",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 608,
-      "adds": 11956
-    },
-    {
-      "id": "13424",
-      "name": "Seth McGowan",
-      "pos": "RB",
-      "team": "IND",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 375,
-      "adds": 11768
+      "adds": 14536
     },
     {
       "id": "9226",
@@ -4014,7 +3981,7 @@
       "status": "Inactive",
       "depth": 5,
       "rank": 8,
-      "adds": 10854
+      "adds": 11460
     },
     {
       "id": "167",
@@ -4025,29 +3992,40 @@
       "status": "Active",
       "depth": null,
       "rank": 74,
-      "adds": 10286
+      "adds": 11346
     },
     {
-      "id": "13545",
-      "name": "Trey Smack",
+      "id": "5189",
+      "name": "Eddy Pineiro",
       "pos": "K",
-      "team": "GB",
+      "team": "SF",
       "injury": null,
       "status": "Active",
       "depth": 1,
-      "rank": 194,
-      "adds": 9712
+      "rank": 174,
+      "adds": 10278
     },
     {
-      "id": "4993",
-      "name": "Mike Gesicki",
-      "pos": "TE",
-      "team": "CIN",
+      "id": "13424",
+      "name": "Seth McGowan",
+      "pos": "RB",
+      "team": "IND",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 375,
+      "adds": 8368
+    },
+    {
+      "id": "12494",
+      "name": "Kyle McCord",
+      "pos": "QB",
+      "team": "MIA",
       "injury": null,
       "status": "Active",
       "depth": 1,
-      "rank": 396,
-      "adds": 9452
+      "rank": 608,
+      "adds": 8120
     },
     {
       "id": "13276",
@@ -4058,7 +4036,29 @@
       "status": "Active",
       "depth": 2,
       "rank": 151,
-      "adds": 8520
+      "adds": 6816
+    },
+    {
+      "id": "13545",
+      "name": "Trey Smack",
+      "pos": "K",
+      "team": "GB",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 194,
+      "adds": 6764
+    },
+    {
+      "id": "6865",
+      "name": "Colby Parkinson",
+      "pos": "TE",
+      "team": "LAR",
+      "injury": "Questionable",
+      "status": "Active",
+      "depth": 1,
+      "rank": 136,
+      "adds": 6252
     }
   ]
 }
