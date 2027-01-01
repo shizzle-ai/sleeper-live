@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-31T23:36:19.249Z",
+  "generated_at": "2027-01-01T03:59:16.169Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -273,7 +273,7 @@
       "team": "PimpShizzle",
       "is_me": true,
       "matchup_id": null,
-      "points": 0,
+      "points": 18.48,
       "starters": [
         {
           "id": "6770",
@@ -377,7 +377,7 @@
         }
       ],
       "starters_points": [
-        0,
+        18.48,
         0,
         0,
         0,
@@ -394,7 +394,7 @@
         "4046": 0,
         "4199": 0,
         "4217": 0,
-        "6770": 0,
+        "6770": 18.48,
         "6803": 0,
         "7567": 0,
         "8150": 0,
@@ -904,7 +904,7 @@
           "team": "KC",
           "injury": "Out",
           "status": "Active",
-          "depth": 3,
+          "depth": 7,
           "rank": 122
         },
         {
@@ -1159,10 +1159,10 @@
           "rank": 29
         },
         {
-          "id": "NO",
-          "name": "New Orleans Saints",
+          "id": "LV",
+          "name": "Las Vegas Raiders",
           "pos": "DEF",
-          "team": "NO",
+          "team": "LV",
           "injury": null,
           "status": null,
           "depth": null,
@@ -1185,10 +1185,20 @@
           "name": "Emanuel Wilson",
           "pos": "RB",
           "team": "SEA",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": 2,
           "rank": 161
+        },
+        {
+          "id": "11655",
+          "name": "Tyrone Tracy Jr.",
+          "pos": "RB",
+          "team": "NYG",
+          "injury": null,
+          "status": "Active",
+          "depth": 2,
+          "rank": 110
         },
         {
           "id": "12482",
@@ -1201,23 +1211,13 @@
           "rank": 679
         },
         {
-          "id": "13303",
-          "name": "Cade Klubnik",
-          "pos": "QB",
-          "team": "NYJ",
-          "injury": null,
-          "status": "Active",
-          "depth": 2,
-          "rank": 398
-        },
-        {
           "id": "2216",
           "name": "Mike Evans",
           "pos": "WR",
           "team": "SF",
           "injury": "Questionable",
           "status": "Active",
-          "depth": 1,
+          "depth": 2,
           "rank": 60
         },
         {
@@ -1316,7 +1316,7 @@
           "team": "GB",
           "injury": null,
           "status": "Active",
-          "depth": 1,
+          "depth": 2,
           "rank": 64
         },
         {
@@ -1460,6 +1460,26 @@
           "rank": 27
         },
         {
+          "id": "12490",
+          "name": "Bhayshul Tuten",
+          "pos": "RB",
+          "team": "JAX",
+          "injury": "Questionable",
+          "status": "Active",
+          "depth": 1,
+          "rank": 44
+        },
+        {
+          "id": "1264",
+          "name": "Justin Tucker",
+          "pos": "K",
+          "team": "KC",
+          "injury": null,
+          "status": "Active",
+          "depth": 1,
+          "rank": 660
+        },
+        {
           "id": "3257",
           "name": "Jacoby Brissett",
           "pos": "QB",
@@ -1470,16 +1490,6 @@
           "rank": 203
         },
         {
-          "id": "4034",
-          "name": "Christian McCaffrey",
-          "pos": "RB",
-          "team": "SF",
-          "injury": "Questionable",
-          "status": "Active",
-          "depth": 1,
-          "rank": 4
-        },
-        {
           "id": "5850",
           "name": "Josh Jacobs",
           "pos": "RB",
@@ -1488,16 +1498,6 @@
           "status": "Active",
           "depth": 1,
           "rank": 20
-        },
-        {
-          "id": "6650",
-          "name": "Chase McLaughlin",
-          "pos": "K",
-          "team": "TB",
-          "injury": null,
-          "status": "Active",
-          "depth": 1,
-          "rank": 199
         },
         {
           "id": "6801",
@@ -1552,14 +1552,14 @@
           "rank": 209
         },
         {
-          "id": "12490",
-          "name": "Bhayshul Tuten",
+          "id": "4034",
+          "name": "Christian McCaffrey",
           "pos": "RB",
-          "team": "JAX",
-          "injury": "Questionable",
+          "team": "SF",
+          "injury": "Doubtful",
           "status": "Active",
           "depth": 1,
-          "rank": 44
+          "rank": 4
         },
         {
           "id": "5001",
@@ -1578,7 +1578,7 @@
           "team": "SF",
           "injury": "Questionable",
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 130
         },
         {
@@ -2039,7 +2039,7 @@
           "team": "GB",
           "injury": null,
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 118
         },
         {
@@ -2956,6 +2956,132 @@
   ],
   "recent_transactions": [
     {
+      "transaction_id": "1444527834612633600",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798764783102,
+      "adds": [
+        {
+          "player": {
+            "id": "11655",
+            "name": "Tyrone Tracy Jr.",
+            "pos": "RB",
+            "team": "NYG",
+            "injury": null,
+            "status": "Active",
+            "depth": 2,
+            "rank": 110
+          },
+          "roster_id": 3,
+          "team": "D’s Nuts"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "id": "13303",
+            "name": "Cade Klubnik",
+            "pos": "QB",
+            "team": "NYJ",
+            "injury": null,
+            "status": "Active",
+            "depth": 2,
+            "rank": 398
+          },
+          "roster_id": 3,
+          "team": "D’s Nuts"
+        }
+      ],
+      "roster_ids": [
+        3
+      ],
+      "waiver_bid": null
+    },
+    {
+      "transaction_id": "1444526805787643904",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798764537811,
+      "adds": [
+        {
+          "player": {
+            "id": "LV",
+            "name": "Las Vegas Raiders",
+            "pos": "DEF",
+            "team": "LV",
+            "injury": null,
+            "status": null,
+            "depth": null,
+            "rank": null
+          },
+          "roster_id": 3,
+          "team": "D’s Nuts"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "id": "NO",
+            "name": "New Orleans Saints",
+            "pos": "DEF",
+            "team": "NO",
+            "injury": null,
+            "status": null,
+            "depth": null,
+            "rank": null
+          },
+          "roster_id": 3,
+          "team": "D’s Nuts"
+        }
+      ],
+      "roster_ids": [
+        3
+      ],
+      "waiver_bid": null
+    },
+    {
+      "transaction_id": "1444519408557916160",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798762774174,
+      "adds": [
+        {
+          "player": {
+            "id": "1264",
+            "name": "Justin Tucker",
+            "pos": "K",
+            "team": "KC",
+            "injury": null,
+            "status": "Active",
+            "depth": 1,
+            "rank": 660
+          },
+          "roster_id": 5,
+          "team": "Grass-fed Beef"
+        }
+      ],
+      "drops": [
+        {
+          "player": {
+            "id": "6650",
+            "name": "Chase McLaughlin",
+            "pos": "K",
+            "team": "TB",
+            "injury": null,
+            "status": "Active",
+            "depth": 1,
+            "rank": 199
+          },
+          "roster_id": 5,
+          "team": "Grass-fed Beef"
+        }
+      ],
+      "roster_ids": [
+        5
+      ],
+      "waiver_bid": null
+    },
+    {
       "transaction_id": "1444090830145990656",
       "type": "free_agent",
       "status": "complete",
@@ -3138,14 +3264,14 @@
         "rank": 371
       },
       {
-        "id": "7527",
-        "name": "Mac Jones",
+        "id": "13303",
+        "name": "Cade Klubnik",
         "pos": "QB",
-        "team": "SF",
+        "team": "NYJ",
         "injury": null,
         "status": "Active",
         "depth": 2,
-        "rank": 403
+        "rank": 398
       }
     ],
     "RB": [
@@ -3178,16 +3304,6 @@
         "status": "Active",
         "depth": 3,
         "rank": 98
-      },
-      {
-        "id": "11655",
-        "name": "Tyrone Tracy Jr.",
-        "pos": "RB",
-        "team": "NYG",
-        "injury": null,
-        "status": "Active",
-        "depth": 2,
-        "rank": 110
       },
       {
         "id": "4035",
@@ -3336,7 +3452,7 @@
         "team": "SF",
         "injury": null,
         "status": "Active",
-        "depth": 4,
+        "depth": 3,
         "rank": 222
       },
       {
@@ -3348,6 +3464,16 @@
         "status": "Active",
         "depth": null,
         "rank": 270
+      },
+      {
+        "id": "3309",
+        "name": "Wendell Smallwood",
+        "pos": "RB",
+        "team": "WAS",
+        "injury": null,
+        "status": "Active",
+        "depth": null,
+        "rank": 334
       }
     ],
     "WR": [
@@ -3368,7 +3494,7 @@
         "team": "JAX",
         "injury": "Out",
         "status": "Active",
-        "depth": 3,
+        "depth": 7,
         "rank": 75
       },
       {
@@ -3498,7 +3624,7 @@
         "team": "KC",
         "injury": null,
         "status": "Active",
-        "depth": 4,
+        "depth": 3,
         "rank": 181
       },
       {
@@ -3798,16 +3924,6 @@
         "rank": null
       },
       {
-        "id": "LV",
-        "name": "Las Vegas Raiders",
-        "pos": "DEF",
-        "team": "LV",
-        "injury": null,
-        "status": null,
-        "depth": null,
-        "rank": null
-      },
-      {
         "id": "NYJ",
         "name": "New York Jets",
         "pos": "DEF",
@@ -3836,32 +3952,20 @@
         "status": null,
         "depth": null,
         "rank": null
+      },
+      {
+        "id": "LAC",
+        "name": "Los Angeles Chargers",
+        "pos": "DEF",
+        "team": "LAC",
+        "injury": null,
+        "status": null,
+        "depth": null,
+        "rank": null
       }
     ]
   },
   "trending_unrostered_adds": [
-    {
-      "id": "LV",
-      "name": "Las Vegas Raiders",
-      "pos": "DEF",
-      "team": "LV",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 108258
-    },
-    {
-      "id": "1264",
-      "name": "Justin Tucker",
-      "pos": "K",
-      "team": "KC",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 660,
-      "adds": 65382
-    },
     {
       "id": "8205",
       "name": "Isiah Pacheco",
@@ -3871,7 +3975,7 @@
       "status": "Active",
       "depth": 3,
       "rank": 151,
-      "adds": 62232
+      "adds": 113904
     },
     {
       "id": "3286",
@@ -3882,7 +3986,7 @@
       "status": "Active",
       "depth": 4,
       "rank": 679,
-      "adds": 59982
+      "adds": 70404
     },
     {
       "id": "13289",
@@ -3893,7 +3997,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 362,
-      "adds": 52074
+      "adds": 52686
     },
     {
       "id": "2747",
@@ -3904,7 +4008,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 124,
-      "adds": 35690
+      "adds": 36635
     },
     {
       "id": "4144",
@@ -3915,7 +4019,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 695,
-      "adds": 27062
+      "adds": 29449
     },
     {
       "id": "2306",
@@ -3926,18 +4030,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 468,
-      "adds": 26812
-    },
-    {
-      "id": "11655",
-      "name": "Tyrone Tracy Jr.",
-      "pos": "RB",
-      "team": "NYG",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 110,
-      "adds": 25530
+      "adds": 27933
     },
     {
       "id": "11603",
@@ -3948,18 +4041,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 126,
-      "adds": 22212
-    },
-    {
-      "id": "167",
-      "name": "Tom Brady",
-      "pos": "QB",
-      "team": null,
-      "injury": null,
-      "status": "Active",
-      "depth": null,
-      "rank": 74,
-      "adds": 17802
+      "adds": 23904
     },
     {
       "id": "6828",
@@ -3970,7 +4052,40 @@
       "status": "Active",
       "depth": 2,
       "rank": 688,
-      "adds": 16464
+      "adds": 22856
+    },
+    {
+      "id": "13303",
+      "name": "Cade Klubnik",
+      "pos": "QB",
+      "team": "NYJ",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 398,
+      "adds": 18549
+    },
+    {
+      "id": "167",
+      "name": "Tom Brady",
+      "pos": "QB",
+      "team": null,
+      "injury": null,
+      "status": "Active",
+      "depth": null,
+      "rank": 74,
+      "adds": 18236
+    },
+    {
+      "id": "6650",
+      "name": "Chase McLaughlin",
+      "pos": "K",
+      "team": "TB",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 199,
+      "adds": 17624
     },
     {
       "id": "5119",
@@ -3981,7 +4096,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 582,
-      "adds": 15155
+      "adds": 15825
     },
     {
       "id": "PIT",
@@ -3992,7 +4107,29 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 14490
+      "adds": 15204
+    },
+    {
+      "id": "13324",
+      "name": "Matt Hibner",
+      "pos": "TE",
+      "team": "BAL",
+      "injury": null,
+      "status": "Active",
+      "depth": 3,
+      "rank": 504,
+      "adds": 13132
+    },
+    {
+      "id": "12467",
+      "name": "Jordan James",
+      "pos": "RB",
+      "team": "SF",
+      "injury": null,
+      "status": "Active",
+      "depth": 3,
+      "rank": 222,
+      "adds": 10920
     },
     {
       "id": "9226",
@@ -4003,18 +4140,7 @@
       "status": "Inactive",
       "depth": 5,
       "rank": 8,
-      "adds": 11298
-    },
-    {
-      "id": "5189",
-      "name": "Eddy Pineiro",
-      "pos": "K",
-      "team": "SF",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 174,
-      "adds": 8601
+      "adds": 8484
     },
     {
       "id": "13424",
@@ -4025,40 +4151,40 @@
       "status": "Active",
       "depth": 2,
       "rank": 375,
-      "adds": 7320
+      "adds": 8320
     },
     {
-      "id": "12494",
-      "name": "Kyle McCord",
-      "pos": "QB",
-      "team": "MIA",
+      "id": "5189",
+      "name": "Eddy Pineiro",
+      "pos": "K",
+      "team": "SF",
       "injury": null,
       "status": "Active",
       "depth": 1,
-      "rank": 608,
-      "adds": 6288
+      "rank": 174,
+      "adds": 8256
     },
     {
-      "id": "13276",
-      "name": "Omar Cooper Jr.",
-      "pos": "WR",
-      "team": "NYJ",
+      "id": "12491",
+      "name": "Corey Kiner",
+      "pos": "RB",
+      "team": "NE",
       "injury": null,
       "status": "Active",
       "depth": 2,
-      "rank": 151,
-      "adds": 5656
+      "rank": 487,
+      "adds": 7674
     },
     {
-      "id": "NE",
-      "name": "New England Patriots",
+      "id": "NO",
+      "name": "New Orleans Saints",
       "pos": "DEF",
-      "team": "NE",
+      "team": "NO",
       "injury": null,
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 5572
+      "adds": 7320
     }
   ]
 }
