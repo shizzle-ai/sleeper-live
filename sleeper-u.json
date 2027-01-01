@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2027-01-01T12:17:11.509Z",
+  "generated_at": "2027-01-01T19:57:43.509Z",
   "mode": "in-season",
   "version": "2026-09-16-chatgpt-1",
   "league": {
@@ -450,7 +450,7 @@
           "name": "CeeDee Lamb",
           "pos": "WR",
           "team": "DAL",
-          "injury": "Questionable",
+          "injury": "Doubtful",
           "status": "Active",
           "depth": 1,
           "rank": 10
@@ -711,7 +711,7 @@
           "name": "Carnell Tate",
           "pos": "WR",
           "team": "TEN",
-          "injury": "Questionable",
+          "injury": "Out",
           "status": "Active",
           "depth": 1,
           "rank": 61
@@ -823,7 +823,7 @@
           "name": "Denzel Boston",
           "pos": "WR",
           "team": "CLE",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": 1,
           "rank": 153
@@ -932,7 +932,7 @@
           "name": "Chris Boswell",
           "pos": "K",
           "team": "PIT",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": 1,
           "rank": 151
@@ -1316,7 +1316,7 @@
           "team": "GB",
           "injury": null,
           "status": "Active",
-          "depth": 2,
+          "depth": 1,
           "rank": 64
         },
         {
@@ -1514,7 +1514,7 @@
           "name": "Kyle Pitts Sr.",
           "pos": "TE",
           "team": "ATL",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": 1,
           "rank": 67
@@ -1685,7 +1685,7 @@
           "name": "CeeDee Lamb",
           "pos": "WR",
           "team": "DAL",
-          "injury": "Questionable",
+          "injury": "Doubtful",
           "status": "Active",
           "depth": 1,
           "rank": 10
@@ -1767,7 +1767,7 @@
           "name": "Drake London",
           "pos": "WR",
           "team": "ATL",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": 1,
           "rank": 19
@@ -2039,7 +2039,7 @@
           "team": "GB",
           "injury": null,
           "status": "Active",
-          "depth": 1,
+          "depth": 2,
           "rank": 118
         },
         {
@@ -2458,7 +2458,7 @@
           "name": "DJ Moore",
           "pos": "WR",
           "team": "BUF",
-          "injury": "Questionable",
+          "injury": "Out",
           "status": "Active",
           "depth": 1,
           "rank": 49
@@ -2839,7 +2839,7 @@
           "name": "Pat Freiermuth",
           "pos": "TE",
           "team": "PIT",
-          "injury": "Questionable",
+          "injury": null,
           "status": "Active",
           "depth": 1,
           "rank": 230
@@ -3878,7 +3878,7 @@
         "name": "Harrison Butker",
         "pos": "K",
         "team": "KC",
-        "injury": null,
+        "injury": "Out",
         "status": "Active",
         "depth": 2,
         "rank": 155
@@ -4017,7 +4017,7 @@
       "status": "Active",
       "depth": 3,
       "rank": 151,
-      "adds": 135112
+      "adds": 167928
     },
     {
       "id": "3286",
@@ -4028,7 +4028,7 @@
       "status": "Active",
       "depth": 4,
       "rank": 679,
-      "adds": 70056
+      "adds": 81882
     },
     {
       "id": "13289",
@@ -4039,7 +4039,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 362,
-      "adds": 49158
+      "adds": 40464
     },
     {
       "id": "2747",
@@ -4050,7 +4050,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 124,
-      "adds": 35240
+      "adds": 29890
     },
     {
       "id": "4144",
@@ -4061,7 +4061,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 695,
-      "adds": 29316
+      "adds": 26957
     },
     {
       "id": "2306",
@@ -4072,7 +4072,7 @@
       "status": "Active",
       "depth": 1,
       "rank": 468,
-      "adds": 26118
+      "adds": 23087
     },
     {
       "id": "6828",
@@ -4083,40 +4083,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 688,
-      "adds": 23400
-    },
-    {
-      "id": "11603",
-      "name": "AJ Barner",
-      "pos": "TE",
-      "team": "SEA",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 126,
-      "adds": 23280
-    },
-    {
-      "id": "167",
-      "name": "Tom Brady",
-      "pos": "QB",
-      "team": null,
-      "injury": null,
-      "status": "Active",
-      "depth": null,
-      "rank": 74,
-      "adds": 18748
-    },
-    {
-      "id": "6650",
-      "name": "Chase McLaughlin",
-      "pos": "K",
-      "team": "TB",
-      "injury": null,
-      "status": "Active",
-      "depth": 1,
-      "rank": 199,
-      "adds": 16376
+      "adds": 22560
     },
     {
       "id": "12467",
@@ -4127,29 +4094,18 @@
       "status": "Active",
       "depth": 3,
       "rank": 222,
-      "adds": 15600
+      "adds": 22174
     },
     {
-      "id": "13303",
-      "name": "Cade Klubnik",
-      "pos": "QB",
-      "team": "NYJ",
-      "injury": null,
-      "status": "Active",
-      "depth": 2,
-      "rank": 398,
-      "adds": 15480
-    },
-    {
-      "id": "5119",
-      "name": "Jason Sanders",
-      "pos": "K",
-      "team": "NYJ",
+      "id": "11603",
+      "name": "AJ Barner",
+      "pos": "TE",
+      "team": "SEA",
       "injury": null,
       "status": "Active",
       "depth": 1,
-      "rank": 582,
-      "adds": 15070
+      "rank": 126,
+      "adds": 20376
     },
     {
       "id": "13324",
@@ -4160,7 +4116,51 @@
       "status": "Active",
       "depth": 3,
       "rank": 504,
-      "adds": 14665
+      "adds": 17759
+    },
+    {
+      "id": "167",
+      "name": "Tom Brady",
+      "pos": "QB",
+      "team": null,
+      "injury": null,
+      "status": "Active",
+      "depth": null,
+      "rank": 74,
+      "adds": 16292
+    },
+    {
+      "id": "11637",
+      "name": "Keon Coleman",
+      "pos": "WR",
+      "team": "BUF",
+      "injury": null,
+      "status": "Active",
+      "depth": 3,
+      "rank": 206,
+      "adds": 14832
+    },
+    {
+      "id": "6650",
+      "name": "Chase McLaughlin",
+      "pos": "K",
+      "team": "TB",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 199,
+      "adds": 14600
+    },
+    {
+      "id": "5119",
+      "name": "Jason Sanders",
+      "pos": "K",
+      "team": "NYJ",
+      "injury": null,
+      "status": "Active",
+      "depth": 1,
+      "rank": 582,
+      "adds": 13045
     },
     {
       "id": "PIT",
@@ -4171,7 +4171,29 @@
       "status": null,
       "depth": null,
       "rank": null,
-      "adds": 14316
+      "adds": 11838
+    },
+    {
+      "id": "13303",
+      "name": "Cade Klubnik",
+      "pos": "QB",
+      "team": "NYJ",
+      "injury": null,
+      "status": "Active",
+      "depth": 2,
+      "rank": 398,
+      "adds": 10899
+    },
+    {
+      "id": "4981",
+      "name": "Calvin Ridley",
+      "pos": "WR",
+      "team": "TEN",
+      "injury": null,
+      "status": "Active",
+      "depth": 4,
+      "rank": 180,
+      "adds": 10832
     },
     {
       "id": "12491",
@@ -4182,7 +4204,7 @@
       "status": "Active",
       "depth": 2,
       "rank": 487,
-      "adds": 8490
+      "adds": 9480
     },
     {
       "id": "13424",
@@ -4193,40 +4215,18 @@
       "status": "Active",
       "depth": 2,
       "rank": 375,
-      "adds": 8224
+      "adds": 7856
     },
     {
-      "id": "5189",
-      "name": "Eddy Pineiro",
-      "pos": "K",
-      "team": "SF",
+      "id": "13276",
+      "name": "Omar Cooper Jr.",
+      "pos": "WR",
+      "team": "NYJ",
       "injury": null,
       "status": "Active",
-      "depth": 1,
-      "rank": 174,
-      "adds": 7446
-    },
-    {
-      "id": "9226",
-      "name": "De'Von Achane",
-      "pos": "RB",
-      "team": "MIA",
-      "injury": "IR",
-      "status": "Inactive",
-      "depth": 5,
-      "rank": 8,
-      "adds": 7230
-    },
-    {
-      "id": "NO",
-      "name": "New Orleans Saints",
-      "pos": "DEF",
-      "team": "NO",
-      "injury": null,
-      "status": null,
-      "depth": null,
-      "rank": null,
-      "adds": 6835
+      "depth": 2,
+      "rank": 151,
+      "adds": 7168
     }
   ]
 }
